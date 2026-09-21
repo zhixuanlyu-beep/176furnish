@@ -27,15 +27,36 @@ for n,f in C['furniture'].items():
   if f.get('rotation_deg'):ferrors[n]=err(list(ob.dimensions)[:2],f['box'][2:])
   else:ferrors[n]=err(rect(ob),f['box'])
 check('principal_furniture_1mm',max(ferrors.values())<=1,ferrors)
+from bed_geometry import parts as bed_parts
+bed_errors={n+'_'+part:err(rect(bpy.data.objects[n+'_'+part]),[v/1000 for v in b]) for n,f in D['furniture'].items() if f['kind']=='bed' for part,b in bed_parts(f['box'],f['head_direction']).items()}
+check('cardinal_bed_parts_1mm',max(bed_errors.values())<=1,bed_errors)
 check('D_bedside_shelf_height',abs(bounds(bpy.data.objects['D_bedside_body'])[2]-.65)<.001)
 special={}
-for n in ['shoe','entry_wardrobe','study_shallow','tower']:
+for n in ['shoe','entry_wardrobe','master_narrow','study_shallow','tower']:
  def descendants(o):
   return [child for c in o.children for child in [c,*descendants(c)]]
  obs=[o for o in descendants(bpy.data.objects[n]) if o.type=='MESH' and 'infill' not in o.name and 'recess' not in o.name and 'vent' not in o.name]
  bb=[bounds(o) for o in obs];actual=[min(b[0] for b in bb),min(b[1] for b in bb),max(b[3] for b in bb)-min(b[0] for b in bb),max(b[4] for b in bb)-min(b[1] for b in bb)]
  special[n]={'xy_error_mm':err(actual,C['furniture'][n]['box']),'top_error_mm':abs(max(b[5] for b in bb)-C['furniture'][n]['height'])*1000}
 check('special_cabinet_actual_bounds_1mm',all(max(v.values())<=1 for v in special.values()),special)
+from wardrobe_geometry import modules,leaves,rect as cabinet_rect
+cabinet_errors={}
+for n,f in C['furniture'].items():
+ if not isinstance(f.get('modules'),list):continue
+ for k,side,q,pivot,sign in leaves(f):
+  cabinet_errors[n+f'_module{k}_door{side}']=err(rect(bpy.data.objects[n+f'_module{k}_door{side}']),q)
+ expected_rails=sum({'double_short':2,'long':1,'drawers':0}[m['function']] for m in f['modules'])
+ rails=[o for o in bpy.data.objects if o.name.startswith(n+'_module') and '_rail' in o.name]
+ check(n+'_rail_count',len(rails)==expected_rails)
+ for k,u,m in modules(f):
+  for j in range({'double_short':2,'long':1,'drawers':0}[m['function']]):
+   depth=f['box'][3 if f['front'] in ('north','south') else 2]
+   cabinet_errors[n+f'_rail{k}_{j}']=err(rect(bpy.data.objects[n+f'_module{k}_rail{j}']),cabinet_rect(f,[u+f['side_panel'],depth/2,m['width']-2*f['side_panel'],.018]))
+check('cabinet_modules_fronts_and_rails_1mm',all(v<=1 for v in cabinet_errors.values()),cabinet_errors)
+closed_drawers={n:rect(bpy.data.objects[n]) for n in ['master_narrow_drawer0','master_narrow_drawer1','master_narrow_drawer2']}
+s.frame_set(90);bpy.context.view_layer.update()
+check('east_drawers_travel_450mm',all(err(rect(bpy.data.objects[n]),[q[0]+.45,*q[1:]])<=1 for n,q in closed_drawers.items()))
+s.frame_set(1);bpy.context.view_layer.update()
 check('island_top_matches_layout',abs(bounds(bpy.data.objects['island_counter'])[5]-C['furniture']['island']['height'])<.001)
 seat_errors={n:abs(bounds(bpy.data.objects[n+'_seat'])[5]-f['seat_height'])*1000 for n,f in C['furniture'].items() if f['kind']=='chair'}
 check('individual_seat_heights_1mm',max(seat_errors.values())<=1,seat_errors)

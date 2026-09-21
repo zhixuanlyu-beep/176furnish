@@ -41,9 +41,9 @@ class ReviewTests(unittest.TestCase):
     def test_frame_sensitivity_keeps_conflicts(self):
         result=review.dimension_review()
         child=next(r for r in result['beds'] if r['bed']=='bedB' and r['assumed_each_side_overhang_mm']==100)
-        self.assertEqual(child['child_bed_foot_to_stowed_chair_mm'],453)
+        self.assertEqual(child['child_bed_south_to_stowed_chair_mm'],1253)
         master=next(r for r in result['beds'] if r['bed']=='bedA' and r['assumed_each_side_overhang_mm']==50)
-        self.assertIn('A_bedside_west',master['fixed_hits'])
+        self.assertNotIn('A_bedside_west',master['fixed_hits'])
         laundry=next(r for r in result['robot_candidates'] if r['candidate']=='robot_laundry')
         self.assertIn('laundry_loading',laundry['operation_time_overlaps'])
 

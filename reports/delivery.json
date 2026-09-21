@@ -1,17 +1,65 @@
 {
   "revision": "R10.5",
   "passed": true,
-  "drawings": 58,
-  "tagged_geometry_count": 2722,
+  "drawings": 116,
+  "tagged_geometry_count": 2887,
   "max_svg_world_error_mm": 0.0697247706430062,
-  "furniture_rows": 48,
-  "table_count": 28,
+  "furniture_rows": 50,
+  "table_count": 35,
   "basket_states": 112,
-  "checked_local_links": 242,
+  "checked_local_links": 549,
   "errors": [],
   "limits": [
     "SVG annotations and actual geometry checked at 1mm; not a site survey.",
     "No 3D render or full-scene continuous collision certification.",
     "A-door hardware and operation conditions remain unresolved."
+  ],
+  "component_projection_checks": {
+    "errors": [],
+    "checked_component_polygons": 6007,
+    "max_error_mm": 0.07664220183505677
+  },
+  "usage_checks_passed": false,
+  "usage_conflicts": [
+    {
+      "state": "shallow_south_operator",
+      "fixed_hits": [],
+      "open_door_hits": [
+        "family_entry_main_leaf"
+      ]
+    },
+    {
+      "state": "shallow_north_operator",
+      "fixed_hits": [
+        "family_side_table"
+      ],
+      "open_door_hits": []
+    },
+    {
+      "state": "备餐就餐",
+      "seats": 4,
+      "width_mm": 900,
+      "classification": "完整流程移动未达",
+      "steps": [
+        "冰箱到洗菜",
+        "洗菜到备菜",
+        "备菜到灶台",
+        "烹饪到岛台",
+        "端餐到实际餐椅后入座点"
+      ]
+    },
+    {
+      "state": "备餐就餐",
+      "seats": 6,
+      "width_mm": 900,
+      "classification": "完整流程移动未达",
+      "steps": [
+        "冰箱到洗菜",
+        "洗菜到备菜",
+        "备菜到灶台",
+        "烹饪到岛台",
+        "端餐到实际餐椅后入座点"
+      ]
+    }
   ]
 }

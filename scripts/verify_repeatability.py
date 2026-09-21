@@ -12,7 +12,8 @@ def snapshot():
     paths = [p for directory in ('drawings/svg', 'drawings/png', 'tables')
              for p in (ROOT / directory).iterdir() if p.is_file()]
     paths += [ROOT / p for p in ('docs/方案册.html', 'reports/verification_2d.json',
-                                'reports/drawing_index.json', 'reports/png_state.json', 'reports/ventilation.json', 'reports/dimension_review.json')]
+                                'reports/drawing_index.json', 'reports/png_state.json', 'reports/ventilation.json', 'reports/dimension_review.json', 'reports/bedroom_study.json', 'docs/bedroom-study.md', 'reports/detail_coverage.json', 'docs/detail-coverage.md')]
+    paths += [ROOT/'reports/layout_comparison.json', ROOT/'docs/layout-comparison.md']
     return {p.relative_to(ROOT).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
             for p in sorted(paths)}
 

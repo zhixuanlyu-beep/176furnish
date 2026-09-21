@@ -1,6 +1,6 @@
 {
   "revision": "R10.5",
-  "status": "二维方案已生成；实体检查与条件项分列，非施工定稿",
+  "status": "存在使用冲突；几何与交付一致性检查不代表使用或施工通过",
   "hard_errors": [],
   "evidence": {
     "changed_floor_solids": [],
@@ -284,42 +284,38 @@
     },
     "wardrobe_leaves": [
       {
+        "cabinet": "entry_wardrobe",
         "module": 1,
         "leaf": 1,
         "hits": []
       },
       {
+        "cabinet": "entry_wardrobe",
         "module": 1,
         "leaf": 2,
         "hits": []
       },
       {
+        "cabinet": "entry_wardrobe",
         "module": 2,
         "leaf": 1,
         "hits": []
       },
       {
+        "cabinet": "entry_wardrobe",
         "module": 2,
         "leaf": 2,
         "hits": []
       },
       {
-        "module": 3,
+        "cabinet": "master_narrow",
+        "module": 1,
         "leaf": 1,
         "hits": []
       },
       {
-        "module": 3,
-        "leaf": 2,
-        "hits": []
-      },
-      {
-        "module": 4,
-        "leaf": 1,
-        "hits": []
-      },
-      {
-        "module": 4,
+        "cabinet": "master_narrow",
+        "module": 1,
         "leaf": 2,
         "hits": []
       }
@@ -327,6 +323,7 @@
     "new_service_zone_solid_hits": {
       "wardrobe_drawer": [],
       "wardrobe_operator": [],
+      "wardrobe_narrow_operator": [],
       "master_wc_operator": [],
       "master_basin_operator": [],
       "robot_approach": []
@@ -363,11 +360,11 @@
       "bath_before_m2": 3.757,
       "bath_after_m2": 2.38,
       "bath_released_m2": 1.377,
-      "wardrobe_external_mm": 3200,
-      "wardrobe_internal_sum_mm": 3056,
-      "hanging_module_width_sum_mm": 2292,
-      "nominal_hanging_rail_length_mm": 3820,
-      "wardrobe_to_bed_mm": 940,
+      "wardrobe_external_mm": 2240,
+      "wardrobe_internal_sum_mm": 2132,
+      "hanging_module_width_sum_mm": 1628,
+      "nominal_hanging_rail_length_mm": 2442,
+      "wardrobe_to_bed_mm": 2440.0,
       "bed_east_gap_mm": 1100,
       "entrance_to_wardrobe_mm": 1570,
       "fridge_to_island_nominal_mm": 1273,
@@ -375,6 +372,44 @@
       "six_chair_to_fridge_horizontal_mm": 250,
       "microwave_counter_released_mm": 520
     },
+    "wardrobe_capacity_modules": [
+      {
+        "cabinet": "entry_wardrobe",
+        "module": 1,
+        "front": "south",
+        "function": "double_short",
+        "label": "双层短衣",
+        "external_mm": 850,
+        "net_mm": 814,
+        "hanging_mm": 814,
+        "rail_mm": 1628,
+        "drawers": 0
+      },
+      {
+        "cabinet": "entry_wardrobe",
+        "module": 2,
+        "front": "south",
+        "function": "long",
+        "label": "长衣",
+        "external_mm": 850,
+        "net_mm": 814,
+        "hanging_mm": 814,
+        "rail_mm": 814,
+        "drawers": 0
+      },
+      {
+        "cabinet": "master_narrow",
+        "module": 1,
+        "front": "east",
+        "function": "drawers",
+        "label": "三抽屉／上部叠放",
+        "external_mm": 540,
+        "net_mm": 504,
+        "hanging_mm": 0,
+        "rail_mm": 0,
+        "drawers": 3
+      }
+    ],
     "limitations": [
       "主卧原西铰门50mm把手87–90°碰墙记录保留；东铰结果见A_door_revision，实际五金未获施工确认。",
       "固定实体、使用占位与候选路线结果分列；候选中心线受阻不等于整个房间不可达。",
@@ -4156,11 +4191,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -4197,11 +4232,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -4248,11 +4283,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -4289,11 +4324,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -4340,11 +4375,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -4381,11 +4416,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -4432,11 +4467,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -4473,11 +4508,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -4524,11 +4559,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -4565,11 +4600,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -4616,11 +4651,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -4657,11 +4692,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -4708,11 +4743,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -4749,11 +4784,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -4800,11 +4835,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -4841,11 +4876,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -4892,11 +4927,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -4933,11 +4968,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -4984,11 +5019,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -5025,11 +5060,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -5076,11 +5111,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -5117,11 +5152,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -5168,11 +5203,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -5209,11 +5244,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -5260,11 +5295,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -5301,11 +5336,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -5352,11 +5387,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -5393,11 +5428,11 @@
           ],
           [
             0,
-            3700
+            3760
           ],
           [
             1000,
-            3700
+            3760
           ]
         ],
         "width_mm": 600,
@@ -5505,7 +5540,7 @@
           "desk",
           "study_chair"
         ],
-        "seat_top_mm": 500,
+        "seat_top_mm": 450,
         "table_underside_mm": 705,
         "back_clear": true
       },
@@ -5514,8 +5549,8 @@
           "table4",
           "chair4_0"
         ],
-        "seat_top_mm": 500,
-        "table_underside_mm": 705,
+        "seat_top_mm": 450,
+        "table_underside_mm": 680,
         "back_clear": true
       },
       {
@@ -5523,8 +5558,8 @@
           "table4",
           "chair4_1"
         ],
-        "seat_top_mm": 500,
-        "table_underside_mm": 705,
+        "seat_top_mm": 450,
+        "table_underside_mm": 680,
         "back_clear": true
       },
       {
@@ -5532,8 +5567,8 @@
           "table4",
           "chair4_2"
         ],
-        "seat_top_mm": 500,
-        "table_underside_mm": 705,
+        "seat_top_mm": 450,
+        "table_underside_mm": 680,
         "back_clear": true
       },
       {
@@ -5541,8 +5576,8 @@
           "table4",
           "chair4_3"
         ],
-        "seat_top_mm": 500,
-        "table_underside_mm": 705,
+        "seat_top_mm": 450,
+        "table_underside_mm": 680,
         "back_clear": true
       },
       {
@@ -5550,7 +5585,7 @@
           "child_desk",
           "child_chair"
         ],
-        "seat_top_mm": 500,
+        "seat_top_mm": 380,
         "table_underside_mm": 705,
         "back_clear": true
       }
@@ -5588,11 +5623,11 @@
         "room": "Bedroom_B",
         "box": [
           1740,
-          2844,
+          3897,
           900,
           900
         ],
-        "state": "床尾活动",
+        "state": "床前活动，与照护错时",
         "owner": null,
         "fixed_hits": [],
         "open_door_hits": [],
@@ -5852,9 +5887,9 @@
         "room": "Bedroom_B",
         "box": [
           1240,
-          4547,
-          900,
-          1500
+          3444,
+          1500,
+          900
         ],
         "state": "移门取衣",
         "owner": "wardrobeB",
@@ -5903,6 +5938,34 @@
         "fixed_hits": [],
         "open_door_hits": [],
         "status": "矩形占位无固定命中；非人体工学认证"
+      },
+      "B_care": {
+        "room": "Bedroom_B",
+        "box": [
+          740,
+          4197,
+          2000,
+          650
+        ],
+        "state": "南侧照护，与活动取衣错时",
+        "owner": "bedB",
+        "fixed_hits": [],
+        "open_door_hits": [],
+        "status": "矩形占位无固定命中；非人体工学认证"
+      },
+      "A_narrow_access": {
+        "room": "Bedroom_A",
+        "box": [
+          2450,
+          9417,
+          600,
+          540
+        ],
+        "state": "窄柜抽屉前站人",
+        "owner": "master_narrow",
+        "fixed_hits": [],
+        "open_door_hits": [],
+        "status": "矩形占位无固定命中；非人体工学认证"
       }
     },
     "operation_state_overlaps": [
@@ -5910,6 +5973,20 @@
         "states": [
           "child_seated",
           "child_pull"
+        ],
+        "classification": "操作时间重叠，非固定家具碰撞"
+      },
+      {
+        "states": [
+          "child_play",
+          "B_wardrobe_access"
+        ],
+        "classification": "操作时间重叠，非固定家具碰撞"
+      },
+      {
+        "states": [
+          "child_play",
+          "B_care"
         ],
         "classification": "操作时间重叠，非固定家具碰撞"
       },
@@ -5980,6 +6057,13 @@
         "states": [
           "laundry_table_open",
           "laundry_hanging"
+        ],
+        "classification": "操作时间重叠，非固定家具碰撞"
+      },
+      {
+        "states": [
+          "B_wardrobe_access",
+          "B_care"
         ],
         "classification": "操作时间重叠，非固定家具碰撞"
       }
@@ -6112,27 +6196,20 @@
         "points": [
           [
             1000,
-            3700
+            3800
           ],
           [
-            1740,
-            3700
+            1700,
+            3800
           ],
           [
-            1740,
-            4300
-          ],
-          [
-            1740,
-            3700
-          ],
-          [
-            2350,
-            3700
+            1700,
+            4472
           ]
         ],
         "fixed_or_open_door_hits": [],
         "operation_overlaps": [
+          "B_care",
           "B_wardrobe_access",
           "child_play"
         ],
@@ -6144,27 +6221,20 @@
         "points": [
           [
             1000,
-            3700
+            3800
           ],
           [
-            1740,
-            3700
+            1700,
+            3800
           ],
           [
-            1740,
-            4300
-          ],
-          [
-            1740,
-            3700
-          ],
-          [
-            2350,
-            3700
+            1700,
+            4472
           ]
         ],
         "fixed_or_open_door_hits": [],
         "operation_overlaps": [
+          "B_care",
           "B_wardrobe_access",
           "child_play"
         ],
@@ -6176,27 +6246,20 @@
         "points": [
           [
             1000,
-            3700
+            3800
           ],
           [
-            1740,
-            3700
+            1700,
+            3800
           ],
           [
-            1740,
-            4300
-          ],
-          [
-            1740,
-            3700
-          ],
-          [
-            2350,
-            3700
+            1700,
+            4472
           ]
         ],
         "fixed_or_open_door_hits": [],
         "operation_overlaps": [
+          "B_care",
           "B_wardrobe_access",
           "child_play"
         ],
@@ -6208,34 +6271,25 @@
         "points": [
           [
             1000,
-            3700
+            3800
           ],
           [
-            1740,
-            3700
+            1700,
+            3800
           ],
           [
-            1740,
-            4300
-          ],
-          [
-            1740,
-            3700
-          ],
-          [
-            2350,
-            3700
+            1700,
+            4472
           ]
         ],
         "fixed_or_open_door_hits": [
-          "B_door_jamb_0",
           "B_door_jamb_1",
-          "B_door_leaf",
           "bedB",
-          "child_desk",
-          "wall_B_west1_0"
+          "wall_B_west1_0",
+          "wardrobeB"
         ],
         "operation_overlaps": [
+          "B_care",
           "B_wardrobe_access",
           "child_play"
         ],
@@ -6436,12 +6490,13 @@
         "fixed_or_open_door_hits": [
           "A_bedside_west",
           "Bath_A_basin",
-          "entry_wardrobe",
           "master_bath_door_jamb_0",
           "master_bath_door_jamb_1",
           "master_bath_door_leaf",
           "master_bath_door_leaf_handle_0",
           "master_bath_door_leaf_handle_1",
+          "master_filler",
+          "master_narrow",
           "wall_master_bath_east1_0",
           "wall_master_bath_east2_0"
         ],
@@ -6720,8 +6775,8 @@
             7400
           ],
           [
-            2000,
-            7400
+            850,
+            7300
           ]
         ],
         "fixed_or_open_door_hits": [],
@@ -6773,8 +6828,8 @@
             7400
           ],
           [
-            2000,
-            7400
+            850,
+            7300
           ]
         ],
         "fixed_or_open_door_hits": [],
@@ -6826,17 +6881,19 @@
             7400
           ],
           [
-            2000,
-            7400
+            850,
+            7300
           ]
         ],
-        "fixed_or_open_door_hits": [],
+        "fixed_or_open_door_hits": [
+          "A_door_leaf"
+        ],
         "operation_overlaps": [
           "basket_wait",
           "laundry_hanging",
           "laundry_table_open"
         ],
-        "status": "该宽度候选线无实体命中；操作重叠须错时"
+        "status": "候选中心线受阻；不作通行通过"
       },
       {
         "workflow": "洗烘归柜",
@@ -6879,8 +6936,8 @@
             7400
           ],
           [
-            2000,
-            7400
+            850,
+            7300
           ]
         ],
         "fixed_or_open_door_hits": [
@@ -6907,6 +6964,7 @@
           "family_entry_secondary_leaf_handle_1",
           "family_reading_chair",
           "family_side_table",
+          "master_filler",
           "shoe",
           "shoe_wall_door_return",
           "wall_A_west_0",
@@ -7267,12 +7325,13 @@
         "fixed_or_open_door_hits": [
           "A_bedside_west",
           "Bath_A_basin",
-          "entry_wardrobe",
           "master_bath_door_jamb_0",
           "master_bath_door_jamb_1",
           "master_bath_door_leaf",
           "master_bath_door_leaf_handle_0",
           "master_bath_door_leaf_handle_1",
+          "master_filler",
+          "master_narrow",
           "wall_master_bath_east1_0",
           "wall_master_bath_east2_0"
         ],
@@ -7287,12 +7346,20 @@
         "width_mm": 500,
         "points": [
           [
-            1740,
-            3770.5
+            1000,
+            3800
           ],
           [
-            3650,
-            3770.5
+            1700,
+            3800
+          ],
+          [
+            1700,
+            4472
+          ],
+          [
+            3500,
+            4472
           ],
           [
             3650,
@@ -7301,10 +7368,10 @@
         ],
         "fixed_or_open_door_hits": [],
         "operation_overlaps": [
+          "B_care",
+          "B_wardrobe_access",
           "child_bay_access",
-          "child_play",
-          "child_pull",
-          "child_seated"
+          "child_play"
         ],
         "status": "该宽度候选线无实体命中；操作重叠须错时"
       },
@@ -7313,70 +7380,88 @@
         "width_mm": 600,
         "points": [
           [
-            1740,
-            3770.5
+            1000,
+            3800
           ],
           [
-            3650,
-            3770.5
+            1700,
+            3800
+          ],
+          [
+            1700,
+            4472
+          ],
+          [
+            3500,
+            4472
           ],
           [
             3650,
             4700
           ]
         ],
-        "fixed_or_open_door_hits": [
-          "bedB",
-          "child_chair"
-        ],
+        "fixed_or_open_door_hits": [],
         "operation_overlaps": [
+          "B_care",
+          "B_wardrobe_access",
           "child_bay_access",
-          "child_play",
-          "child_pull",
-          "child_seated"
+          "child_play"
         ],
-        "status": "候选中心线受阻；不作通行通过"
+        "status": "该宽度候选线无实体命中；操作重叠须错时"
       },
       {
         "workflow": "儿童飘窗到达",
         "width_mm": 620,
         "points": [
           [
-            1740,
-            3770.5
+            1000,
+            3800
           ],
           [
-            3650,
-            3770.5
+            1700,
+            3800
+          ],
+          [
+            1700,
+            4472
+          ],
+          [
+            3500,
+            4472
           ],
           [
             3650,
             4700
           ]
         ],
-        "fixed_or_open_door_hits": [
-          "bedB",
-          "child_chair"
-        ],
+        "fixed_or_open_door_hits": [],
         "operation_overlaps": [
+          "B_care",
+          "B_wardrobe_access",
           "child_bay_access",
-          "child_play",
-          "child_pull",
-          "child_seated"
+          "child_play"
         ],
-        "status": "候选中心线受阻；不作通行通过"
+        "status": "该宽度候选线无实体命中；操作重叠须错时"
       },
       {
         "workflow": "儿童飘窗到达",
         "width_mm": 900,
         "points": [
           [
-            1740,
-            3770.5
+            1000,
+            3800
           ],
           [
-            3650,
-            3770.5
+            1700,
+            3800
+          ],
+          [
+            1700,
+            4472
+          ],
+          [
+            3500,
+            4472
           ],
           [
             3650,
@@ -7384,15 +7469,16 @@
           ]
         ],
         "fixed_or_open_door_hits": [
+          "B_door_jamb_1",
           "bedB",
-          "child_chair",
-          "child_desk",
-          "wall_B_east2_0"
+          "wall_B_west1_0",
+          "wardrobeB"
         ],
         "operation_overlaps": [
+          "B_care",
+          "B_wardrobe_access",
           "child_bay_access",
           "child_play",
-          "child_pull",
           "child_seated"
         ],
         "status": "候选中心线受阻；不作通行通过"
@@ -7423,27 +7509,29 @@
       },
       "Bedroom_A": {
         "functions": [
-          "双侧床头置物，壁灯和充电沿床头墙布置",
-          "入口衣柜西一模块下层：脏衣篮",
-          "东侧换铰内开，门框开关五金待核"
+          "主卧南柜两850模块：双层短衣与长衣均衡分配；门北窄柜三抽屉及上叠放",
+          "柜背、端面、120收口及门南220墙段统一饰面，不跨门洞封柜；接受容量减少",
+          "床位不动；两床头几分别外移120，灯具充电随动；床架外伸100尚余20概念间隔"
         ],
         "use_states": [
           "A_bed_west",
-          "A_bed_east"
+          "A_bed_east",
+          "A_narrow_access"
         ]
       },
       "Bedroom_B": {
         "functions": [
-          "东南南墙1200×600可调桌，书椅面南",
-          "书包挂东墙桌上侧；玩具在桌下西段低格",
-          "衣柜下部300–900常用衣物；床尾中央活动；窗帘操作与坐人拉椅错时"
+          "床头向西，南侧照护，北侧不作通路；西墙120深700长搁板底高1100",
+          "衣柜南墙1500×600朝北，柜桌36缝收口；1200×600书桌不动",
+          "床前活动、取衣与照护错时；三种书椅状态到窗及床架外伸另表核验"
         ],
         "use_states": [
           "child_seated",
           "child_pull",
           "child_play",
           "child_bay_access",
-          "B_wardrobe_access"
+          "B_wardrobe_access",
+          "B_care"
         ]
       },
       "Bedroom_D": {
@@ -7556,7 +7644,5404 @@
         "furniture_hits": {}
       },
       "status": "东铰内开逐度概念复算；门框与开关及真实五金仍待核"
-    }
+    },
+    "complete_food_workflow": [
+      {
+        "seats": 4,
+        "width_mm": 500,
+        "steps": [
+          {
+            "width_mm": 500,
+            "specified_hits": [
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "island"
+            ],
+            "specified_length_mm": 3918.3,
+            "path": [
+              [
+                2987.5,
+                -1998.0
+              ],
+              [
+                2987.5,
+                -1450.0
+              ],
+              [
+                600.0,
+                -1450.0
+              ],
+              [
+                600.0,
+                -1150.0
+              ],
+              [
+                450.0,
+                -1150.0
+              ],
+              [
+                450.0,
+                150.0
+              ],
+              [
+                495.0,
+                150.0
+              ],
+              [
+                495.0,
+                400.0
+              ],
+              [
+                1030.0,
+                400.0
+              ],
+              [
+                1030.0,
+                955.0
+              ],
+              [
+                1600.0,
+                955.0
+              ],
+              [
+                1600.0,
+                1000.0
+              ],
+              [
+                1970.0,
+                1000.0
+              ],
+              [
+                1970.0,
+                1590.0
+              ],
+              [
+                2990.0,
+                1590.0
+              ],
+              [
+                2990.0,
+                1594.0
+              ],
+              [
+                3008.5,
+                1594.0
+              ],
+              [
+                3008.5,
+                1639.0
+              ],
+              [
+                3470.0,
+                1639.0
+              ],
+              [
+                3470.0,
+                1874.0
+              ],
+              [
+                3588.0,
+                1874.0
+              ]
+            ],
+            "alternative_length_mm": 9547.5,
+            "status": "找到替代路径",
+            "step": "冰箱到洗菜"
+          },
+          {
+            "width_mm": 500,
+            "specified_hits": [],
+            "specified_length_mm": 788.0,
+            "path": [
+              [
+                3588.0,
+                1874.0
+              ],
+              [
+                2800.0,
+                1874.0
+              ]
+            ],
+            "alternative_length_mm": 788.0,
+            "status": "指定线无命中",
+            "step": "洗菜到备菜"
+          },
+          {
+            "width_mm": 500,
+            "specified_hits": [],
+            "specified_length_mm": 740.0,
+            "path": [
+              [
+                2800.0,
+                1874.0
+              ],
+              [
+                2060.0,
+                1874.0
+              ]
+            ],
+            "alternative_length_mm": 740.0,
+            "status": "指定线无命中",
+            "step": "备菜到灶台"
+          },
+          {
+            "width_mm": 500,
+            "specified_hits": [
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "chair4_1",
+              "table4"
+            ],
+            "specified_length_mm": 2121.4,
+            "path": [
+              [
+                2060.0,
+                1874.0
+              ],
+              [
+                2060.0,
+                650.0
+              ],
+              [
+                2400.0,
+                650.0
+              ],
+              [
+                2400.0,
+                145.00000000000006
+              ],
+              [
+                3008.5,
+                145.00000000000006
+              ],
+              [
+                3008.5,
+                130.0
+              ],
+              [
+                3028.5,
+                130.0
+              ],
+              [
+                3028.5,
+                100.0
+              ],
+              [
+                3100.0,
+                100.0
+              ],
+              [
+                3100.0,
+                25.0
+              ]
+            ],
+            "alternative_length_mm": 2889.0,
+            "status": "找到替代路径",
+            "step": "烹饪到岛台"
+          },
+          {
+            "width_mm": 500,
+            "specified_hits": [
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "chair4_0",
+              "chair4_1",
+              "table4"
+            ],
+            "specified_length_mm": 2034.9,
+            "path": [
+              [
+                3100.0,
+                25.0
+              ],
+              [
+                3100.0,
+                145.00000000000006
+              ],
+              [
+                3028.5,
+                145.00000000000006
+              ],
+              [
+                3028.5,
+                150.0
+              ],
+              [
+                2510.0,
+                150.0
+              ],
+              [
+                2510.0,
+                400.0
+              ],
+              [
+                1100.0,
+                400.0
+              ]
+            ],
+            "alternative_length_mm": 2375.0,
+            "status": "找到替代路径",
+            "step": "端餐到实际餐椅后入座点"
+          }
+        ],
+        "all_transfers_reachable": true,
+        "scope": "移动时关闭设备；取物开门及装卸单列；入座须本人拉椅，非端着方篮直接坐下"
+      },
+      {
+        "seats": 4,
+        "width_mm": 600,
+        "steps": [
+          {
+            "width_mm": 600,
+            "specified_hits": [
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "island"
+            ],
+            "specified_length_mm": 3819.5,
+            "path": [
+              [
+                2987.5,
+                -1948.0
+              ],
+              [
+                2987.5,
+                -1500.0
+              ],
+              [
+                550.0,
+                -1500.0
+              ],
+              [
+                550.0,
+                -1200.0
+              ],
+              [
+                400.0,
+                -1200.0
+              ],
+              [
+                400.0,
+                180.00000000000006
+              ],
+              [
+                550.0,
+                180.00000000000006
+              ],
+              [
+                550.0,
+                450.0
+              ],
+              [
+                870.0,
+                450.0
+              ],
+              [
+                870.0,
+                905.0
+              ],
+              [
+                2020.0,
+                905.0
+              ],
+              [
+                2020.0,
+                1550.0
+              ],
+              [
+                2987.5,
+                1550.0
+              ],
+              [
+                2987.5,
+                1624.0
+              ],
+              [
+                3076.0,
+                1624.0
+              ],
+              [
+                3076.0,
+                1724.0
+              ],
+              [
+                3588.0,
+                1724.0
+              ],
+              [
+                3588.0,
+                1824.0
+              ]
+            ],
+            "alternative_length_mm": 9547.5,
+            "status": "找到替代路径",
+            "step": "冰箱到洗菜"
+          },
+          {
+            "width_mm": 600,
+            "specified_hits": [],
+            "specified_length_mm": 788.0,
+            "path": [
+              [
+                3588.0,
+                1824.0
+              ],
+              [
+                2800.0,
+                1824.0
+              ]
+            ],
+            "alternative_length_mm": 788.0,
+            "status": "指定线无命中",
+            "step": "洗菜到备菜"
+          },
+          {
+            "width_mm": 600,
+            "specified_hits": [],
+            "specified_length_mm": 740.0,
+            "path": [
+              [
+                2800.0,
+                1824.0
+              ],
+              [
+                2060.0,
+                1824.0
+              ]
+            ],
+            "alternative_length_mm": 740.0,
+            "status": "指定线无命中",
+            "step": "备菜到灶台"
+          },
+          {
+            "width_mm": 600,
+            "specified_hits": [
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "chair4_1",
+              "table4"
+            ],
+            "specified_length_mm": 2034.8,
+            "path": [
+              [
+                2060.0,
+                1824.0
+              ],
+              [
+                2060.0,
+                745.0
+              ],
+              [
+                2100.0,
+                745.0
+              ],
+              [
+                2100.0,
+                600.0
+              ],
+              [
+                2300.0,
+                600.0
+              ],
+              [
+                2300.0,
+                450.0
+              ],
+              [
+                2450.0,
+                450.0
+              ],
+              [
+                2450.0,
+                180.0
+              ],
+              [
+                2476.0,
+                180.0
+              ],
+              [
+                2476.0,
+                150.0
+              ],
+              [
+                2600.0,
+                150.0
+              ],
+              [
+                2600.0,
+                95.00000000000006
+              ],
+              [
+                2958.5,
+                95.00000000000006
+              ],
+              [
+                2958.5,
+                75.0
+              ],
+              [
+                3100.0,
+                75.0
+              ]
+            ],
+            "alternative_length_mm": 2789.0,
+            "status": "找到替代路径",
+            "step": "烹饪到岛台"
+          },
+          {
+            "width_mm": 600,
+            "specified_hits": [
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "chair4_0",
+              "chair4_1",
+              "table4"
+            ],
+            "specified_length_mm": 2034.9,
+            "path": [
+              [
+                3100.0,
+                75.0
+              ],
+              [
+                3100.0,
+                95.00000000000006
+              ],
+              [
+                2978.5,
+                95.00000000000006
+              ],
+              [
+                2978.5,
+                100.0
+              ],
+              [
+                2958.5,
+                100.0
+              ],
+              [
+                2958.5,
+                180.00000000000006
+              ],
+              [
+                2450.0,
+                180.00000000000006
+              ],
+              [
+                2450.0,
+                450.0
+              ],
+              [
+                1100.0,
+                450.0
+              ]
+            ],
+            "alternative_length_mm": 2375.0,
+            "status": "找到替代路径",
+            "step": "端餐到实际餐椅后入座点"
+          }
+        ],
+        "all_transfers_reachable": true,
+        "scope": "移动时关闭设备；取物开门及装卸单列；入座须本人拉椅，非端着方篮直接坐下"
+      },
+      {
+        "seats": 4,
+        "width_mm": 620,
+        "steps": [
+          {
+            "width_mm": 620,
+            "specified_hits": [
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "island"
+            ],
+            "specified_length_mm": 3799.8,
+            "path": [
+              [
+                2987.5,
+                -1938.0
+              ],
+              [
+                2987.5,
+                -1510.0
+              ],
+              [
+                540.0,
+                -1510.0
+              ],
+              [
+                540.0,
+                -1210.0
+              ],
+              [
+                390.0,
+                -1210.0
+              ],
+              [
+                390.0,
+                190.0
+              ],
+              [
+                510.0,
+                190.0
+              ],
+              [
+                510.0,
+                460.0
+              ],
+              [
+                1090.0,
+                460.0
+              ],
+              [
+                1090.0,
+                895.0
+              ],
+              [
+                2030.0,
+                895.0
+              ],
+              [
+                2030.0,
+                1540.0
+              ],
+              [
+                3066.0,
+                1540.0
+              ],
+              [
+                3066.0,
+                1714.0
+              ],
+              [
+                3588.0,
+                1714.0
+              ],
+              [
+                3588.0,
+                1814.0
+              ]
+            ],
+            "alternative_length_mm": 9547.5,
+            "status": "找到替代路径",
+            "step": "冰箱到洗菜"
+          },
+          {
+            "width_mm": 620,
+            "specified_hits": [],
+            "specified_length_mm": 788.0,
+            "path": [
+              [
+                3588.0,
+                1814.0
+              ],
+              [
+                2800.0,
+                1814.0
+              ]
+            ],
+            "alternative_length_mm": 788.0,
+            "status": "指定线无命中",
+            "step": "洗菜到备菜"
+          },
+          {
+            "width_mm": 620,
+            "specified_hits": [],
+            "specified_length_mm": 740.0,
+            "path": [
+              [
+                2800.0,
+                1814.0
+              ],
+              [
+                2060.0,
+                1814.0
+              ]
+            ],
+            "alternative_length_mm": 740.0,
+            "status": "指定线无命中",
+            "step": "备菜到灶台"
+          },
+          {
+            "width_mm": 620,
+            "specified_hits": [
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "chair4_1",
+              "table4"
+            ],
+            "specified_length_mm": 2017.7,
+            "path": [
+              [
+                2060.0,
+                1814.0
+              ],
+              [
+                2060.0,
+                1529.0
+              ],
+              [
+                2466.0,
+                1529.0
+              ],
+              [
+                2466.0,
+                160.0
+              ],
+              [
+                2610.0,
+                160.0
+              ],
+              [
+                2610.0,
+                85.0
+              ],
+              [
+                3100.0,
+                85.0
+              ]
+            ],
+            "alternative_length_mm": 2769.0,
+            "status": "找到替代路径",
+            "step": "烹饪到岛台"
+          },
+          {
+            "width_mm": 620,
+            "specified_hits": [
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "chair4_0",
+              "chair4_1",
+              "table4"
+            ],
+            "specified_length_mm": 2034.9,
+            "path": [
+              [
+                3100.0,
+                85.0
+              ],
+              [
+                3100.0,
+                85.00000000000006
+              ],
+              [
+                2968.5,
+                85.00000000000006
+              ],
+              [
+                2968.5,
+                90.0
+              ],
+              [
+                2786.0,
+                90.0
+              ],
+              [
+                2786.0,
+                160.0
+              ],
+              [
+                2460.0,
+                160.0
+              ],
+              [
+                2460.0,
+                460.0
+              ],
+              [
+                1100.0,
+                460.0
+              ]
+            ],
+            "alternative_length_mm": 2375.0,
+            "status": "找到替代路径",
+            "step": "端餐到实际餐椅后入座点"
+          }
+        ],
+        "all_transfers_reachable": true,
+        "scope": "移动时关闭设备；取物开门及装卸单列；入座须本人拉椅，非端着方篮直接坐下"
+      },
+      {
+        "seats": 4,
+        "width_mm": 900,
+        "steps": [
+          {
+            "width_mm": 900,
+            "specified_hits": [
+              "balconyB_door_jamb0",
+              "balconyB_door_jamb1",
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "island",
+              "wall_C_east1_0",
+              "wall_C_east2_0",
+              "wall_balconyB_div1_0",
+              "wall_balconyB_div2_0"
+            ],
+            "specified_length_mm": 3523.5,
+            "path": null,
+            "alternative_length_mm": null,
+            "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+            "step": "冰箱到洗菜"
+          },
+          {
+            "width_mm": 900,
+            "specified_hits": [
+              "balconyB_door_jamb1",
+              "wall_balconyB_div1_0"
+            ],
+            "specified_length_mm": 788.0,
+            "path": null,
+            "alternative_length_mm": null,
+            "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+            "step": "洗菜到备菜"
+          },
+          {
+            "width_mm": 900,
+            "specified_hits": [
+              "wall_bath_east_0"
+            ],
+            "specified_length_mm": 740.0,
+            "path": null,
+            "alternative_length_mm": null,
+            "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+            "step": "备菜到灶台"
+          },
+          {
+            "width_mm": 900,
+            "specified_hits": [
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "chair4_1",
+              "table4",
+              "wall_bath_east_0"
+            ],
+            "specified_length_mm": 1783.6,
+            "path": null,
+            "alternative_length_mm": null,
+            "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+            "step": "烹饪到岛台"
+          },
+          {
+            "width_mm": 900,
+            "specified_hits": [
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "chair4_0",
+              "chair4_1",
+              "table4"
+            ],
+            "specified_length_mm": 2034.9,
+            "path": null,
+            "alternative_length_mm": null,
+            "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+            "step": "端餐到实际餐椅后入座点"
+          }
+        ],
+        "all_transfers_reachable": false,
+        "scope": "移动时关闭设备；取物开门及装卸单列；入座须本人拉椅，非端着方篮直接坐下"
+      },
+      {
+        "seats": 6,
+        "width_mm": 500,
+        "steps": [
+          {
+            "width_mm": 500,
+            "specified_hits": [
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "island"
+            ],
+            "specified_length_mm": 3918.3,
+            "path": [
+              [
+                2987.5,
+                -1998.0
+              ],
+              [
+                2987.5,
+                -1450.0
+              ],
+              [
+                300.0,
+                -1450.0
+              ],
+              [
+                300.0,
+                -1150.0
+              ],
+              [
+                250.0,
+                -1150.0
+              ],
+              [
+                250.0,
+                150.0
+              ],
+              [
+                280.0,
+                150.0
+              ],
+              [
+                280.0,
+                250.0
+              ],
+              [
+                300.0,
+                250.0
+              ],
+              [
+                300.0,
+                400.0
+              ],
+              [
+                1030.0,
+                400.0
+              ],
+              [
+                1030.0,
+                955.0
+              ],
+              [
+                1572.5,
+                955.0
+              ],
+              [
+                1572.5,
+                1000.0
+              ],
+              [
+                1970.0,
+                1000.0
+              ],
+              [
+                1970.0,
+                1590.0
+              ],
+              [
+                2990.0,
+                1590.0
+              ],
+              [
+                2990.0,
+                1594.0
+              ],
+              [
+                3008.5,
+                1594.0
+              ],
+              [
+                3008.5,
+                1639.0
+              ],
+              [
+                3470.0,
+                1639.0
+              ],
+              [
+                3470.0,
+                1874.0
+              ],
+              [
+                3588.0,
+                1874.0
+              ]
+            ],
+            "alternative_length_mm": 9947.5,
+            "status": "找到替代路径",
+            "step": "冰箱到洗菜"
+          },
+          {
+            "width_mm": 500,
+            "specified_hits": [],
+            "specified_length_mm": 788.0,
+            "path": [
+              [
+                3588.0,
+                1874.0
+              ],
+              [
+                2800.0,
+                1874.0
+              ]
+            ],
+            "alternative_length_mm": 788.0,
+            "status": "指定线无命中",
+            "step": "洗菜到备菜"
+          },
+          {
+            "width_mm": 500,
+            "specified_hits": [],
+            "specified_length_mm": 740.0,
+            "path": [
+              [
+                2800.0,
+                1874.0
+              ],
+              [
+                2060.0,
+                1874.0
+              ]
+            ],
+            "alternative_length_mm": 740.0,
+            "status": "指定线无命中",
+            "step": "备菜到灶台"
+          },
+          {
+            "width_mm": 500,
+            "specified_hits": [
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "chair6_2",
+              "table6"
+            ],
+            "specified_length_mm": 2121.4,
+            "path": [
+              [
+                2060.0,
+                1874.0
+              ],
+              [
+                2060.0,
+                650.0
+              ],
+              [
+                2250.0,
+                650.0
+              ],
+              [
+                2250.0,
+                400.0
+              ],
+              [
+                2500.0,
+                400.0
+              ],
+              [
+                2500.0,
+                145.00000000000006
+              ],
+              [
+                3008.5,
+                145.00000000000006
+              ],
+              [
+                3008.5,
+                130.0
+              ],
+              [
+                3028.5,
+                130.0
+              ],
+              [
+                3028.5,
+                100.0
+              ],
+              [
+                3100.0,
+                100.0
+              ],
+              [
+                3100.0,
+                25.0
+              ]
+            ],
+            "alternative_length_mm": 2889.0,
+            "status": "找到替代路径",
+            "step": "烹饪到岛台"
+          },
+          {
+            "width_mm": 500,
+            "specified_hits": [
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "chair6_0",
+              "chair6_1",
+              "chair6_2",
+              "table6"
+            ],
+            "specified_length_mm": 2330.4,
+            "path": [
+              [
+                3100.0,
+                25.0
+              ],
+              [
+                3100.0,
+                145.00000000000006
+              ],
+              [
+                3028.5,
+                145.00000000000006
+              ],
+              [
+                3028.5,
+                150.0
+              ],
+              [
+                2500.0,
+                150.0
+              ],
+              [
+                2500.0,
+                400.0
+              ],
+              [
+                800.0,
+                400.0
+              ]
+            ],
+            "alternative_length_mm": 2675.0,
+            "status": "找到替代路径",
+            "step": "端餐到实际餐椅后入座点"
+          }
+        ],
+        "all_transfers_reachable": true,
+        "scope": "移动时关闭设备；取物开门及装卸单列；入座须本人拉椅，非端着方篮直接坐下"
+      },
+      {
+        "seats": 6,
+        "width_mm": 600,
+        "steps": [
+          {
+            "width_mm": 600,
+            "specified_hits": [
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "island"
+            ],
+            "specified_length_mm": 3819.5,
+            "path": [
+              [
+                2987.5,
+                -1948.0
+              ],
+              [
+                2987.5,
+                -1500.0
+              ],
+              [
+                250.0,
+                -1500.0
+              ],
+              [
+                250.0,
+                -1200.0
+              ],
+              [
+                200.0,
+                -1200.0
+              ],
+              [
+                200.0,
+                -420.0
+              ],
+              [
+                -420.0,
+                -420.0
+              ],
+              [
+                -420.0,
+                300.0
+              ],
+              [
+                250.0,
+                300.0
+              ],
+              [
+                250.0,
+                450.0
+              ],
+              [
+                870.0,
+                450.0
+              ],
+              [
+                870.0,
+                905.0
+              ],
+              [
+                2020.0,
+                905.0
+              ],
+              [
+                2020.0,
+                1550.0
+              ],
+              [
+                2987.5,
+                1550.0
+              ],
+              [
+                2987.5,
+                1624.0
+              ],
+              [
+                3076.0,
+                1624.0
+              ],
+              [
+                3076.0,
+                1724.0
+              ],
+              [
+                3588.0,
+                1724.0
+              ],
+              [
+                3588.0,
+                1824.0
+              ]
+            ],
+            "alternative_length_mm": 11187.5,
+            "status": "找到替代路径",
+            "step": "冰箱到洗菜"
+          },
+          {
+            "width_mm": 600,
+            "specified_hits": [],
+            "specified_length_mm": 788.0,
+            "path": [
+              [
+                3588.0,
+                1824.0
+              ],
+              [
+                2800.0,
+                1824.0
+              ]
+            ],
+            "alternative_length_mm": 788.0,
+            "status": "指定线无命中",
+            "step": "洗菜到备菜"
+          },
+          {
+            "width_mm": 600,
+            "specified_hits": [],
+            "specified_length_mm": 740.0,
+            "path": [
+              [
+                2800.0,
+                1824.0
+              ],
+              [
+                2060.0,
+                1824.0
+              ]
+            ],
+            "alternative_length_mm": 740.0,
+            "status": "指定线无命中",
+            "step": "备菜到灶台"
+          },
+          {
+            "width_mm": 600,
+            "specified_hits": [
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "chair6_2",
+              "table6"
+            ],
+            "specified_length_mm": 2034.8,
+            "path": [
+              [
+                2060.0,
+                1824.0
+              ],
+              [
+                2060.0,
+                895.0
+              ],
+              [
+                2476.0,
+                895.0
+              ],
+              [
+                2476.0,
+                700.0
+              ],
+              [
+                2550.0,
+                700.0
+              ],
+              [
+                2550.0,
+                150.0
+              ],
+              [
+                2600.0,
+                150.0
+              ],
+              [
+                2600.0,
+                95.00000000000006
+              ],
+              [
+                2958.5,
+                95.00000000000006
+              ],
+              [
+                2958.5,
+                75.0
+              ],
+              [
+                3100.0,
+                75.0
+              ]
+            ],
+            "alternative_length_mm": 2789.0,
+            "status": "找到替代路径",
+            "step": "烹饪到岛台"
+          },
+          {
+            "width_mm": 600,
+            "specified_hits": [
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "chair6_0",
+              "chair6_1",
+              "chair6_2",
+              "table6"
+            ],
+            "specified_length_mm": 2330.4,
+            "path": [
+              [
+                3100.0,
+                75.0
+              ],
+              [
+                3100.0,
+                95.00000000000006
+              ],
+              [
+                2978.5,
+                95.00000000000006
+              ],
+              [
+                2978.5,
+                100.0
+              ],
+              [
+                2958.5,
+                100.0
+              ],
+              [
+                2958.5,
+                180.00000000000006
+              ],
+              [
+                2776.0,
+                180.00000000000006
+              ],
+              [
+                2776.0,
+                450.0
+              ],
+              [
+                800.0,
+                450.0
+              ]
+            ],
+            "alternative_length_mm": 2675.0,
+            "status": "找到替代路径",
+            "step": "端餐到实际餐椅后入座点"
+          }
+        ],
+        "all_transfers_reachable": true,
+        "scope": "移动时关闭设备；取物开门及装卸单列；入座须本人拉椅，非端着方篮直接坐下"
+      },
+      {
+        "seats": 6,
+        "width_mm": 620,
+        "steps": [
+          {
+            "width_mm": 620,
+            "specified_hits": [
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "island"
+            ],
+            "specified_length_mm": 3799.8,
+            "path": [
+              [
+                2987.5,
+                -1938.0
+              ],
+              [
+                2987.5,
+                -1510.0
+              ],
+              [
+                240.0,
+                -1510.0
+              ],
+              [
+                240.0,
+                -1210.0
+              ],
+              [
+                190.0,
+                -1210.0
+              ],
+              [
+                190.0,
+                -430.0
+              ],
+              [
+                -430.0,
+                -430.0
+              ],
+              [
+                -430.0,
+                310.0
+              ],
+              [
+                240.0,
+                310.0
+              ],
+              [
+                240.0,
+                460.0
+              ],
+              [
+                1090.0,
+                460.0
+              ],
+              [
+                1090.0,
+                895.0
+              ],
+              [
+                2030.0,
+                895.0
+              ],
+              [
+                2030.0,
+                1540.0
+              ],
+              [
+                3066.0,
+                1540.0
+              ],
+              [
+                3066.0,
+                1714.0
+              ],
+              [
+                3588.0,
+                1714.0
+              ],
+              [
+                3588.0,
+                1814.0
+              ]
+            ],
+            "alternative_length_mm": 11187.5,
+            "status": "找到替代路径",
+            "step": "冰箱到洗菜"
+          },
+          {
+            "width_mm": 620,
+            "specified_hits": [],
+            "specified_length_mm": 788.0,
+            "path": [
+              [
+                3588.0,
+                1814.0
+              ],
+              [
+                2800.0,
+                1814.0
+              ]
+            ],
+            "alternative_length_mm": 788.0,
+            "status": "指定线无命中",
+            "step": "洗菜到备菜"
+          },
+          {
+            "width_mm": 620,
+            "specified_hits": [],
+            "specified_length_mm": 740.0,
+            "path": [
+              [
+                2800.0,
+                1814.0
+              ],
+              [
+                2060.0,
+                1814.0
+              ]
+            ],
+            "alternative_length_mm": 740.0,
+            "status": "指定线无命中",
+            "step": "备菜到灶台"
+          },
+          {
+            "width_mm": 620,
+            "specified_hits": [
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "chair6_2",
+              "table6"
+            ],
+            "specified_length_mm": 2017.7,
+            "path": [
+              [
+                2060.0,
+                1814.0
+              ],
+              [
+                2060.0,
+                885.0
+              ],
+              [
+                2466.0,
+                885.0
+              ],
+              [
+                2466.0,
+                710.0
+              ],
+              [
+                2560.0,
+                710.0
+              ],
+              [
+                2560.0,
+                160.0
+              ],
+              [
+                2610.0,
+                160.0
+              ],
+              [
+                2610.0,
+                85.0
+              ],
+              [
+                3100.0,
+                85.0
+              ]
+            ],
+            "alternative_length_mm": 2769.0,
+            "status": "找到替代路径",
+            "step": "烹饪到岛台"
+          },
+          {
+            "width_mm": 620,
+            "specified_hits": [
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "chair6_0",
+              "chair6_1",
+              "chair6_2",
+              "table6"
+            ],
+            "specified_length_mm": 2330.4,
+            "path": [
+              [
+                3100.0,
+                85.0
+              ],
+              [
+                3100.0,
+                85.00000000000006
+              ],
+              [
+                2968.5,
+                85.00000000000006
+              ],
+              [
+                2968.5,
+                90.0
+              ],
+              [
+                2940.0,
+                90.0
+              ],
+              [
+                2940.0,
+                190.0
+              ],
+              [
+                2786.0,
+                190.0
+              ],
+              [
+                2786.0,
+                460.0
+              ],
+              [
+                800.0,
+                460.0
+              ]
+            ],
+            "alternative_length_mm": 2675.0,
+            "status": "找到替代路径",
+            "step": "端餐到实际餐椅后入座点"
+          }
+        ],
+        "all_transfers_reachable": true,
+        "scope": "移动时关闭设备；取物开门及装卸单列；入座须本人拉椅，非端着方篮直接坐下"
+      },
+      {
+        "seats": 6,
+        "width_mm": 900,
+        "steps": [
+          {
+            "width_mm": 900,
+            "specified_hits": [
+              "balconyB_door_jamb0",
+              "balconyB_door_jamb1",
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "island",
+              "wall_C_east1_0",
+              "wall_C_east2_0",
+              "wall_balconyB_div1_0",
+              "wall_balconyB_div2_0"
+            ],
+            "specified_length_mm": 3523.5,
+            "path": null,
+            "alternative_length_mm": null,
+            "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+            "step": "冰箱到洗菜"
+          },
+          {
+            "width_mm": 900,
+            "specified_hits": [
+              "balconyB_door_jamb1",
+              "wall_balconyB_div1_0"
+            ],
+            "specified_length_mm": 788.0,
+            "path": null,
+            "alternative_length_mm": null,
+            "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+            "step": "洗菜到备菜"
+          },
+          {
+            "width_mm": 900,
+            "specified_hits": [
+              "wall_bath_east_0"
+            ],
+            "specified_length_mm": 740.0,
+            "path": null,
+            "alternative_length_mm": null,
+            "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+            "step": "备菜到灶台"
+          },
+          {
+            "width_mm": 900,
+            "specified_hits": [
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "chair6_1",
+              "chair6_2",
+              "table6",
+              "wall_bath_east_0"
+            ],
+            "specified_length_mm": 1783.6,
+            "path": null,
+            "alternative_length_mm": null,
+            "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+            "step": "烹饪到岛台"
+          },
+          {
+            "width_mm": 900,
+            "specified_hits": [
+              "balconyB_door_leaf",
+              "balconyB_door_leaf_handle0",
+              "balconyB_door_leaf_handle1",
+              "chair6_0",
+              "chair6_1",
+              "chair6_2",
+              "table6"
+            ],
+            "specified_length_mm": 2330.4,
+            "path": null,
+            "alternative_length_mm": null,
+            "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+            "step": "端餐到实际餐椅后入座点"
+          }
+        ],
+        "all_transfers_reachable": false,
+        "scope": "移动时关闭设备；取物开门及装卸单列；入座须本人拉椅，非端着方篮直接坐下"
+      }
+    ],
+    "alternative_laundry_routes": [
+      {
+        "width_mm": 500,
+        "specified_hits": [],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            200,
+            875
+          ],
+          [
+            200,
+            200
+          ],
+          [
+            -2600,
+            200
+          ],
+          [
+            -2600,
+            2300
+          ],
+          [
+            -1950,
+            2300
+          ],
+          [
+            -1950,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7400
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 18430.9,
+        "status": "指定线无命中",
+        "seats": 4,
+        "state": "正常",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "basket_wait",
+          "laundry_hanging",
+          "laundry_table_open"
+        ]
+      },
+      {
+        "width_mm": 600,
+        "specified_hits": [],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            200,
+            875
+          ],
+          [
+            200,
+            200
+          ],
+          [
+            -2600,
+            200
+          ],
+          [
+            -2600,
+            2300
+          ],
+          [
+            -1950,
+            2300
+          ],
+          [
+            -1950,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7400
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 18430.9,
+        "status": "指定线无命中",
+        "seats": 4,
+        "state": "正常",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "basket_wait",
+          "laundry_hanging",
+          "laundry_table_open"
+        ]
+      },
+      {
+        "width_mm": 620,
+        "specified_hits": [
+          "A_door_leaf"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            850,
+            875
+          ],
+          [
+            850,
+            885.0
+          ],
+          [
+            -1060.0,
+            885.0
+          ],
+          [
+            -1060.0,
+            940.0
+          ],
+          [
+            -1210.0,
+            940.0
+          ],
+          [
+            -1210.0,
+            2414.0
+          ],
+          [
+            -1255.0,
+            2414.0
+          ],
+          [
+            -1255.0,
+            3009.0
+          ],
+          [
+            -1292.5,
+            3009.0
+          ],
+          [
+            -1292.5,
+            3807.0
+          ],
+          [
+            -1000.0,
+            3807.0
+          ],
+          [
+            -1000.0,
+            4044.0
+          ],
+          [
+            -457.5,
+            4044.0
+          ],
+          [
+            -457.5,
+            4687.0
+          ],
+          [
+            -270.0,
+            4687.0
+          ],
+          [
+            -270.0,
+            5837.0
+          ],
+          [
+            -65.0,
+            5837.0
+          ],
+          [
+            -65.0,
+            7300
+          ],
+          [
+            125.0,
+            7300
+          ],
+          [
+            125.0,
+            7309.5
+          ],
+          [
+            780.0,
+            7309.5
+          ],
+          [
+            780.0,
+            7300
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 14379.0,
+        "status": "找到替代路径",
+        "seats": 4,
+        "state": "正常",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "laundry_hanging",
+          "laundry_table_open",
+          "study_pull"
+        ]
+      },
+      {
+        "width_mm": 900,
+        "specified_hits": [
+          "A_door_jamb0",
+          "A_door_jamb1",
+          "A_door_leaf",
+          "A_door_leaf_handle0",
+          "A_door_leaf_handle1",
+          "balconyB_door_jamb0",
+          "balconyB_door_jamb1",
+          "balconyB_door_leaf",
+          "balconyB_door_leaf_handle0",
+          "balconyB_door_leaf_handle1",
+          "bath_door_jamb0",
+          "bath_door_jamb1",
+          "bath_door_leaf",
+          "entry_wardrobe",
+          "family_entry_jamb0",
+          "family_entry_main_leaf",
+          "family_entry_main_leaf_handle0",
+          "family_entry_main_leaf_handle1",
+          "family_entry_secondary_leaf",
+          "family_entry_secondary_leaf_handle0",
+          "family_entry_secondary_leaf_handle1",
+          "family_reading_chair",
+          "family_side_table",
+          "master_filler",
+          "shoe",
+          "shoe_wall_door_return",
+          "wall_A_west_0",
+          "wall_balconyB_div1_0",
+          "wall_bath_east_0",
+          "wall_bath_south1_0",
+          "wall_bath_south2_0",
+          "wall_family_north_0"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": null,
+        "alternative_length_mm": null,
+        "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+        "seats": 4,
+        "state": "正常",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": []
+      },
+      {
+        "width_mm": 500,
+        "specified_hits": [
+          "chair4_0"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            3725.0,
+            875
+          ],
+          [
+            3725.0,
+            880.0
+          ],
+          [
+            2510.0,
+            880.0
+          ],
+          [
+            2510.0,
+            900.0
+          ],
+          [
+            850,
+            900.0
+          ],
+          [
+            850,
+            945.0
+          ],
+          [
+            -1000.0,
+            945.0
+          ],
+          [
+            -1000.0,
+            1000.0
+          ],
+          [
+            -1150.0,
+            1000.0
+          ],
+          [
+            -1150.0,
+            2474.0
+          ],
+          [
+            -1195.0,
+            2474.0
+          ],
+          [
+            -1195.0,
+            3069.0
+          ],
+          [
+            -1232.5,
+            3069.0
+          ],
+          [
+            -1232.5,
+            3694.0
+          ],
+          [
+            -1117.5,
+            3694.0
+          ],
+          [
+            -1117.5,
+            3867.0
+          ],
+          [
+            -1060.0,
+            3867.0
+          ],
+          [
+            -1060.0,
+            4600.0
+          ],
+          [
+            134.99999999999994,
+            4600.0
+          ],
+          [
+            134.99999999999994,
+            7229.5
+          ],
+          [
+            185.0,
+            7229.5
+          ],
+          [
+            185.0,
+            7249.5
+          ],
+          [
+            850,
+            7249.5
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 14240.0,
+        "status": "找到替代路径",
+        "seats": 4,
+        "state": "chair4_0",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "laundry_hanging",
+          "laundry_table_open",
+          "study_pull"
+        ]
+      },
+      {
+        "width_mm": 600,
+        "specified_hits": [
+          "chair4_0"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            2450.0,
+            875
+          ],
+          [
+            2450.0,
+            905.0
+          ],
+          [
+            2000.0,
+            905.0
+          ],
+          [
+            2000.0,
+            950.0
+          ],
+          [
+            545.0,
+            950.0
+          ],
+          [
+            545.0,
+            895.0
+          ],
+          [
+            -1050.0,
+            895.0
+          ],
+          [
+            -1050.0,
+            950.0
+          ],
+          [
+            -1200.0,
+            950.0
+          ],
+          [
+            -1200.0,
+            2424.0
+          ],
+          [
+            -1245.0,
+            2424.0
+          ],
+          [
+            -1245.0,
+            3019.0
+          ],
+          [
+            -1282.5,
+            3019.0
+          ],
+          [
+            -1282.5,
+            3744.0
+          ],
+          [
+            -467.5,
+            3744.0
+          ],
+          [
+            -467.5,
+            4050.0
+          ],
+          [
+            -75.0,
+            4050.0
+          ],
+          [
+            -75.0,
+            7300
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 14450.0,
+        "status": "找到替代路径",
+        "seats": 4,
+        "state": "chair4_0",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "laundry_hanging",
+          "laundry_table_open"
+        ]
+      },
+      {
+        "width_mm": 620,
+        "specified_hits": [
+          "A_door_leaf",
+          "chair4_0"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": null,
+        "alternative_length_mm": null,
+        "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+        "seats": 4,
+        "state": "chair4_0",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": []
+      },
+      {
+        "width_mm": 900,
+        "specified_hits": [
+          "A_door_jamb0",
+          "A_door_jamb1",
+          "A_door_leaf",
+          "A_door_leaf_handle0",
+          "A_door_leaf_handle1",
+          "balconyB_door_jamb0",
+          "balconyB_door_jamb1",
+          "balconyB_door_leaf",
+          "balconyB_door_leaf_handle0",
+          "balconyB_door_leaf_handle1",
+          "bath_door_jamb0",
+          "bath_door_jamb1",
+          "bath_door_leaf",
+          "chair4_0",
+          "entry_wardrobe",
+          "family_entry_jamb0",
+          "family_entry_main_leaf",
+          "family_entry_main_leaf_handle0",
+          "family_entry_main_leaf_handle1",
+          "family_entry_secondary_leaf",
+          "family_entry_secondary_leaf_handle0",
+          "family_entry_secondary_leaf_handle1",
+          "family_reading_chair",
+          "family_side_table",
+          "master_filler",
+          "shoe",
+          "shoe_wall_door_return",
+          "wall_A_west_0",
+          "wall_balconyB_div1_0",
+          "wall_bath_east_0",
+          "wall_bath_south1_0",
+          "wall_bath_south2_0",
+          "wall_family_north_0"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": null,
+        "alternative_length_mm": null,
+        "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+        "seats": 4,
+        "state": "chair4_0",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": []
+      },
+      {
+        "width_mm": 500,
+        "specified_hits": [
+          "chair4_1"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            3725.0,
+            875
+          ],
+          [
+            3725.0,
+            880.0
+          ],
+          [
+            2510.0,
+            880.0
+          ],
+          [
+            2510.0,
+            900.0
+          ],
+          [
+            850,
+            900.0
+          ],
+          [
+            850,
+            945.0
+          ],
+          [
+            -1000.0,
+            945.0
+          ],
+          [
+            -1000.0,
+            1000.0
+          ],
+          [
+            -1150.0,
+            1000.0
+          ],
+          [
+            -1150.0,
+            2474.0
+          ],
+          [
+            -1195.0,
+            2474.0
+          ],
+          [
+            -1195.0,
+            3069.0
+          ],
+          [
+            -1232.5,
+            3069.0
+          ],
+          [
+            -1232.5,
+            3694.0
+          ],
+          [
+            -1117.5,
+            3694.0
+          ],
+          [
+            -1117.5,
+            3867.0
+          ],
+          [
+            -1060.0,
+            3867.0
+          ],
+          [
+            -1060.0,
+            4600.0
+          ],
+          [
+            134.99999999999994,
+            4600.0
+          ],
+          [
+            134.99999999999994,
+            7229.5
+          ],
+          [
+            185.0,
+            7229.5
+          ],
+          [
+            185.0,
+            7249.5
+          ],
+          [
+            850,
+            7249.5
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 14240.0,
+        "status": "找到替代路径",
+        "seats": 4,
+        "state": "chair4_1",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "laundry_hanging",
+          "laundry_table_open",
+          "study_pull"
+        ]
+      },
+      {
+        "width_mm": 600,
+        "specified_hits": [
+          "chair4_1"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            2450.0,
+            875
+          ],
+          [
+            2450.0,
+            950.0
+          ],
+          [
+            545.0,
+            950.0
+          ],
+          [
+            545.0,
+            895.0
+          ],
+          [
+            -1050.0,
+            895.0
+          ],
+          [
+            -1050.0,
+            950.0
+          ],
+          [
+            -1200.0,
+            950.0
+          ],
+          [
+            -1200.0,
+            2424.0
+          ],
+          [
+            -1245.0,
+            2424.0
+          ],
+          [
+            -1245.0,
+            3019.0
+          ],
+          [
+            -1282.5,
+            3019.0
+          ],
+          [
+            -1282.5,
+            3744.0
+          ],
+          [
+            -467.5,
+            3744.0
+          ],
+          [
+            -467.5,
+            4050.0
+          ],
+          [
+            -75.0,
+            4050.0
+          ],
+          [
+            -75.0,
+            7300
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 14450.0,
+        "status": "找到替代路径",
+        "seats": 4,
+        "state": "chair4_1",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "laundry_hanging",
+          "laundry_table_open"
+        ]
+      },
+      {
+        "width_mm": 620,
+        "specified_hits": [
+          "A_door_leaf",
+          "chair4_1"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": null,
+        "alternative_length_mm": null,
+        "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+        "seats": 4,
+        "state": "chair4_1",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": []
+      },
+      {
+        "width_mm": 900,
+        "specified_hits": [
+          "A_door_jamb0",
+          "A_door_jamb1",
+          "A_door_leaf",
+          "A_door_leaf_handle0",
+          "A_door_leaf_handle1",
+          "balconyB_door_jamb0",
+          "balconyB_door_jamb1",
+          "balconyB_door_leaf",
+          "balconyB_door_leaf_handle0",
+          "balconyB_door_leaf_handle1",
+          "bath_door_jamb0",
+          "bath_door_jamb1",
+          "bath_door_leaf",
+          "chair4_1",
+          "entry_wardrobe",
+          "family_entry_jamb0",
+          "family_entry_main_leaf",
+          "family_entry_main_leaf_handle0",
+          "family_entry_main_leaf_handle1",
+          "family_entry_secondary_leaf",
+          "family_entry_secondary_leaf_handle0",
+          "family_entry_secondary_leaf_handle1",
+          "family_reading_chair",
+          "family_side_table",
+          "master_filler",
+          "shoe",
+          "shoe_wall_door_return",
+          "wall_A_west_0",
+          "wall_balconyB_div1_0",
+          "wall_bath_east_0",
+          "wall_bath_south1_0",
+          "wall_bath_south2_0",
+          "wall_family_north_0"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": null,
+        "alternative_length_mm": null,
+        "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+        "seats": 4,
+        "state": "chair4_1",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": []
+      },
+      {
+        "width_mm": 500,
+        "specified_hits": [],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            200,
+            875
+          ],
+          [
+            200,
+            200
+          ],
+          [
+            -2600,
+            200
+          ],
+          [
+            -2600,
+            2300
+          ],
+          [
+            -1950,
+            2300
+          ],
+          [
+            -1950,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7400
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 18430.9,
+        "status": "指定线无命中",
+        "seats": 4,
+        "state": "chair4_2",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "basket_wait",
+          "laundry_hanging",
+          "laundry_table_open"
+        ]
+      },
+      {
+        "width_mm": 600,
+        "specified_hits": [],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            200,
+            875
+          ],
+          [
+            200,
+            200
+          ],
+          [
+            -2600,
+            200
+          ],
+          [
+            -2600,
+            2300
+          ],
+          [
+            -1950,
+            2300
+          ],
+          [
+            -1950,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7400
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 18430.9,
+        "status": "指定线无命中",
+        "seats": 4,
+        "state": "chair4_2",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "basket_wait",
+          "laundry_hanging",
+          "laundry_table_open"
+        ]
+      },
+      {
+        "width_mm": 620,
+        "specified_hits": [
+          "A_door_leaf"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            850,
+            875
+          ],
+          [
+            850,
+            885.0
+          ],
+          [
+            -1060.0,
+            885.0
+          ],
+          [
+            -1060.0,
+            940.0
+          ],
+          [
+            -1210.0,
+            940.0
+          ],
+          [
+            -1210.0,
+            2414.0
+          ],
+          [
+            -1255.0,
+            2414.0
+          ],
+          [
+            -1255.0,
+            3009.0
+          ],
+          [
+            -1292.5,
+            3009.0
+          ],
+          [
+            -1292.5,
+            3807.0
+          ],
+          [
+            -1000.0,
+            3807.0
+          ],
+          [
+            -1000.0,
+            4044.0
+          ],
+          [
+            -457.5,
+            4044.0
+          ],
+          [
+            -457.5,
+            4687.0
+          ],
+          [
+            -270.0,
+            4687.0
+          ],
+          [
+            -270.0,
+            5837.0
+          ],
+          [
+            -65.0,
+            5837.0
+          ],
+          [
+            -65.0,
+            7300
+          ],
+          [
+            125.0,
+            7300
+          ],
+          [
+            125.0,
+            7309.5
+          ],
+          [
+            780.0,
+            7309.5
+          ],
+          [
+            780.0,
+            7300
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 14379.0,
+        "status": "找到替代路径",
+        "seats": 4,
+        "state": "chair4_2",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "laundry_hanging",
+          "laundry_table_open",
+          "study_pull"
+        ]
+      },
+      {
+        "width_mm": 900,
+        "specified_hits": [
+          "A_door_jamb0",
+          "A_door_jamb1",
+          "A_door_leaf",
+          "A_door_leaf_handle0",
+          "A_door_leaf_handle1",
+          "balconyB_door_jamb0",
+          "balconyB_door_jamb1",
+          "balconyB_door_leaf",
+          "balconyB_door_leaf_handle0",
+          "balconyB_door_leaf_handle1",
+          "bath_door_jamb0",
+          "bath_door_jamb1",
+          "bath_door_leaf",
+          "entry_wardrobe",
+          "family_entry_jamb0",
+          "family_entry_main_leaf",
+          "family_entry_main_leaf_handle0",
+          "family_entry_main_leaf_handle1",
+          "family_entry_secondary_leaf",
+          "family_entry_secondary_leaf_handle0",
+          "family_entry_secondary_leaf_handle1",
+          "family_reading_chair",
+          "family_side_table",
+          "master_filler",
+          "shoe",
+          "shoe_wall_door_return",
+          "wall_A_west_0",
+          "wall_balconyB_div1_0",
+          "wall_bath_east_0",
+          "wall_bath_south1_0",
+          "wall_bath_south2_0",
+          "wall_family_north_0"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": null,
+        "alternative_length_mm": null,
+        "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+        "seats": 4,
+        "state": "chair4_2",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": []
+      },
+      {
+        "width_mm": 500,
+        "specified_hits": [],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            200,
+            875
+          ],
+          [
+            200,
+            200
+          ],
+          [
+            -2600,
+            200
+          ],
+          [
+            -2600,
+            2300
+          ],
+          [
+            -1950,
+            2300
+          ],
+          [
+            -1950,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7400
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 18430.9,
+        "status": "指定线无命中",
+        "seats": 4,
+        "state": "chair4_3",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "basket_wait",
+          "laundry_hanging",
+          "laundry_table_open"
+        ]
+      },
+      {
+        "width_mm": 600,
+        "specified_hits": [],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            200,
+            875
+          ],
+          [
+            200,
+            200
+          ],
+          [
+            -2600,
+            200
+          ],
+          [
+            -2600,
+            2300
+          ],
+          [
+            -1950,
+            2300
+          ],
+          [
+            -1950,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7400
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 18430.9,
+        "status": "指定线无命中",
+        "seats": 4,
+        "state": "chair4_3",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "basket_wait",
+          "laundry_hanging",
+          "laundry_table_open"
+        ]
+      },
+      {
+        "width_mm": 620,
+        "specified_hits": [
+          "A_door_leaf"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            850,
+            875
+          ],
+          [
+            850,
+            885.0
+          ],
+          [
+            -1060.0,
+            885.0
+          ],
+          [
+            -1060.0,
+            940.0
+          ],
+          [
+            -1210.0,
+            940.0
+          ],
+          [
+            -1210.0,
+            2414.0
+          ],
+          [
+            -1255.0,
+            2414.0
+          ],
+          [
+            -1255.0,
+            3009.0
+          ],
+          [
+            -1292.5,
+            3009.0
+          ],
+          [
+            -1292.5,
+            3807.0
+          ],
+          [
+            -1000.0,
+            3807.0
+          ],
+          [
+            -1000.0,
+            4044.0
+          ],
+          [
+            -457.5,
+            4044.0
+          ],
+          [
+            -457.5,
+            4687.0
+          ],
+          [
+            -270.0,
+            4687.0
+          ],
+          [
+            -270.0,
+            5837.0
+          ],
+          [
+            -65.0,
+            5837.0
+          ],
+          [
+            -65.0,
+            7300
+          ],
+          [
+            125.0,
+            7300
+          ],
+          [
+            125.0,
+            7309.5
+          ],
+          [
+            780.0,
+            7309.5
+          ],
+          [
+            780.0,
+            7300
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 14379.0,
+        "status": "找到替代路径",
+        "seats": 4,
+        "state": "chair4_3",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "laundry_hanging",
+          "laundry_table_open",
+          "study_pull"
+        ]
+      },
+      {
+        "width_mm": 900,
+        "specified_hits": [
+          "A_door_jamb0",
+          "A_door_jamb1",
+          "A_door_leaf",
+          "A_door_leaf_handle0",
+          "A_door_leaf_handle1",
+          "balconyB_door_jamb0",
+          "balconyB_door_jamb1",
+          "balconyB_door_leaf",
+          "balconyB_door_leaf_handle0",
+          "balconyB_door_leaf_handle1",
+          "bath_door_jamb0",
+          "bath_door_jamb1",
+          "bath_door_leaf",
+          "entry_wardrobe",
+          "family_entry_jamb0",
+          "family_entry_main_leaf",
+          "family_entry_main_leaf_handle0",
+          "family_entry_main_leaf_handle1",
+          "family_entry_secondary_leaf",
+          "family_entry_secondary_leaf_handle0",
+          "family_entry_secondary_leaf_handle1",
+          "family_reading_chair",
+          "family_side_table",
+          "master_filler",
+          "shoe",
+          "shoe_wall_door_return",
+          "wall_A_west_0",
+          "wall_balconyB_div1_0",
+          "wall_bath_east_0",
+          "wall_bath_south1_0",
+          "wall_bath_south2_0",
+          "wall_family_north_0"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": null,
+        "alternative_length_mm": null,
+        "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+        "seats": 4,
+        "state": "chair4_3",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": []
+      },
+      {
+        "width_mm": 500,
+        "specified_hits": [
+          "chair4_0",
+          "chair4_1"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            3725.0,
+            875
+          ],
+          [
+            3725.0,
+            880.0
+          ],
+          [
+            2510.0,
+            880.0
+          ],
+          [
+            2510.0,
+            900.0
+          ],
+          [
+            850,
+            900.0
+          ],
+          [
+            850,
+            945.0
+          ],
+          [
+            -1000.0,
+            945.0
+          ],
+          [
+            -1000.0,
+            1000.0
+          ],
+          [
+            -1150.0,
+            1000.0
+          ],
+          [
+            -1150.0,
+            2474.0
+          ],
+          [
+            -1195.0,
+            2474.0
+          ],
+          [
+            -1195.0,
+            3069.0
+          ],
+          [
+            -1232.5,
+            3069.0
+          ],
+          [
+            -1232.5,
+            3694.0
+          ],
+          [
+            -1117.5,
+            3694.0
+          ],
+          [
+            -1117.5,
+            3867.0
+          ],
+          [
+            -1060.0,
+            3867.0
+          ],
+          [
+            -1060.0,
+            4600.0
+          ],
+          [
+            134.99999999999994,
+            4600.0
+          ],
+          [
+            134.99999999999994,
+            7229.5
+          ],
+          [
+            185.0,
+            7229.5
+          ],
+          [
+            185.0,
+            7249.5
+          ],
+          [
+            850,
+            7249.5
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 14240.0,
+        "status": "找到替代路径",
+        "seats": 4,
+        "state": "全部拉出",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "laundry_hanging",
+          "laundry_table_open",
+          "study_pull"
+        ]
+      },
+      {
+        "width_mm": 600,
+        "specified_hits": [
+          "chair4_0",
+          "chair4_1"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            2450.0,
+            875
+          ],
+          [
+            2450.0,
+            950.0
+          ],
+          [
+            545.0,
+            950.0
+          ],
+          [
+            545.0,
+            895.0
+          ],
+          [
+            -1050.0,
+            895.0
+          ],
+          [
+            -1050.0,
+            950.0
+          ],
+          [
+            -1200.0,
+            950.0
+          ],
+          [
+            -1200.0,
+            2424.0
+          ],
+          [
+            -1245.0,
+            2424.0
+          ],
+          [
+            -1245.0,
+            3019.0
+          ],
+          [
+            -1282.5,
+            3019.0
+          ],
+          [
+            -1282.5,
+            3744.0
+          ],
+          [
+            -467.5,
+            3744.0
+          ],
+          [
+            -467.5,
+            4050.0
+          ],
+          [
+            -75.0,
+            4050.0
+          ],
+          [
+            -75.0,
+            7300
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 14450.0,
+        "status": "找到替代路径",
+        "seats": 4,
+        "state": "全部拉出",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "laundry_hanging",
+          "laundry_table_open"
+        ]
+      },
+      {
+        "width_mm": 620,
+        "specified_hits": [
+          "A_door_leaf",
+          "chair4_0",
+          "chair4_1"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": null,
+        "alternative_length_mm": null,
+        "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+        "seats": 4,
+        "state": "全部拉出",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": []
+      },
+      {
+        "width_mm": 900,
+        "specified_hits": [
+          "A_door_jamb0",
+          "A_door_jamb1",
+          "A_door_leaf",
+          "A_door_leaf_handle0",
+          "A_door_leaf_handle1",
+          "balconyB_door_jamb0",
+          "balconyB_door_jamb1",
+          "balconyB_door_leaf",
+          "balconyB_door_leaf_handle0",
+          "balconyB_door_leaf_handle1",
+          "bath_door_jamb0",
+          "bath_door_jamb1",
+          "bath_door_leaf",
+          "chair4_0",
+          "chair4_1",
+          "entry_wardrobe",
+          "family_entry_jamb0",
+          "family_entry_main_leaf",
+          "family_entry_main_leaf_handle0",
+          "family_entry_main_leaf_handle1",
+          "family_entry_secondary_leaf",
+          "family_entry_secondary_leaf_handle0",
+          "family_entry_secondary_leaf_handle1",
+          "family_reading_chair",
+          "family_side_table",
+          "master_filler",
+          "shoe",
+          "shoe_wall_door_return",
+          "wall_A_west_0",
+          "wall_balconyB_div1_0",
+          "wall_bath_east_0",
+          "wall_bath_south1_0",
+          "wall_bath_south2_0",
+          "wall_family_north_0"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": null,
+        "alternative_length_mm": null,
+        "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+        "seats": 4,
+        "state": "全部拉出",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": []
+      },
+      {
+        "width_mm": 500,
+        "specified_hits": [],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            200,
+            875
+          ],
+          [
+            200,
+            200
+          ],
+          [
+            -2600,
+            200
+          ],
+          [
+            -2600,
+            2300
+          ],
+          [
+            -1950,
+            2300
+          ],
+          [
+            -1950,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7400
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 18430.9,
+        "status": "指定线无命中",
+        "seats": 6,
+        "state": "正常",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "basket_wait",
+          "laundry_hanging",
+          "laundry_table_open"
+        ]
+      },
+      {
+        "width_mm": 600,
+        "specified_hits": [],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            200,
+            875
+          ],
+          [
+            200,
+            200
+          ],
+          [
+            -2600,
+            200
+          ],
+          [
+            -2600,
+            2300
+          ],
+          [
+            -1950,
+            2300
+          ],
+          [
+            -1950,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7400
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 18430.9,
+        "status": "指定线无命中",
+        "seats": 6,
+        "state": "正常",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "basket_wait",
+          "laundry_hanging",
+          "laundry_table_open"
+        ]
+      },
+      {
+        "width_mm": 620,
+        "specified_hits": [
+          "A_door_leaf"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            850,
+            875
+          ],
+          [
+            850,
+            885.0
+          ],
+          [
+            -1060.0,
+            885.0
+          ],
+          [
+            -1060.0,
+            940.0
+          ],
+          [
+            -1210.0,
+            940.0
+          ],
+          [
+            -1210.0,
+            2414.0
+          ],
+          [
+            -1255.0,
+            2414.0
+          ],
+          [
+            -1255.0,
+            3009.0
+          ],
+          [
+            -1292.5,
+            3009.0
+          ],
+          [
+            -1292.5,
+            3807.0
+          ],
+          [
+            -1000.0,
+            3807.0
+          ],
+          [
+            -1000.0,
+            4044.0
+          ],
+          [
+            -457.5,
+            4044.0
+          ],
+          [
+            -457.5,
+            4687.0
+          ],
+          [
+            -270.0,
+            4687.0
+          ],
+          [
+            -270.0,
+            5837.0
+          ],
+          [
+            -65.0,
+            5837.0
+          ],
+          [
+            -65.0,
+            7300
+          ],
+          [
+            125.0,
+            7300
+          ],
+          [
+            125.0,
+            7309.5
+          ],
+          [
+            780.0,
+            7309.5
+          ],
+          [
+            780.0,
+            7300
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 14379.0,
+        "status": "找到替代路径",
+        "seats": 6,
+        "state": "正常",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "laundry_hanging",
+          "laundry_table_open",
+          "study_pull"
+        ]
+      },
+      {
+        "width_mm": 900,
+        "specified_hits": [
+          "A_door_jamb0",
+          "A_door_jamb1",
+          "A_door_leaf",
+          "A_door_leaf_handle0",
+          "A_door_leaf_handle1",
+          "balconyB_door_jamb0",
+          "balconyB_door_jamb1",
+          "balconyB_door_leaf",
+          "balconyB_door_leaf_handle0",
+          "balconyB_door_leaf_handle1",
+          "bath_door_jamb0",
+          "bath_door_jamb1",
+          "bath_door_leaf",
+          "chair6_0",
+          "entry_wardrobe",
+          "family_entry_jamb0",
+          "family_entry_main_leaf",
+          "family_entry_main_leaf_handle0",
+          "family_entry_main_leaf_handle1",
+          "family_entry_secondary_leaf",
+          "family_entry_secondary_leaf_handle0",
+          "family_entry_secondary_leaf_handle1",
+          "family_reading_chair",
+          "family_side_table",
+          "master_filler",
+          "shoe",
+          "shoe_wall_door_return",
+          "table6",
+          "wall_A_west_0",
+          "wall_balconyB_div1_0",
+          "wall_bath_east_0",
+          "wall_bath_south1_0",
+          "wall_bath_south2_0",
+          "wall_family_north_0"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": null,
+        "alternative_length_mm": null,
+        "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+        "seats": 6,
+        "state": "正常",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": []
+      },
+      {
+        "width_mm": 500,
+        "specified_hits": [
+          "chair6_0"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            3725.0,
+            875
+          ],
+          [
+            3725.0,
+            880.0
+          ],
+          [
+            1350.0,
+            880.0
+          ],
+          [
+            1350.0,
+            900.0
+          ],
+          [
+            850,
+            900.0
+          ],
+          [
+            850,
+            945.0
+          ],
+          [
+            -1000.0,
+            945.0
+          ],
+          [
+            -1000.0,
+            1000.0
+          ],
+          [
+            -1150.0,
+            1000.0
+          ],
+          [
+            -1150.0,
+            2474.0
+          ],
+          [
+            -1195.0,
+            2474.0
+          ],
+          [
+            -1195.0,
+            3069.0
+          ],
+          [
+            -1232.5,
+            3069.0
+          ],
+          [
+            -1232.5,
+            3694.0
+          ],
+          [
+            -1117.5,
+            3694.0
+          ],
+          [
+            -1117.5,
+            3867.0
+          ],
+          [
+            -1060.0,
+            3867.0
+          ],
+          [
+            -1060.0,
+            4600.0
+          ],
+          [
+            134.99999999999994,
+            4600.0
+          ],
+          [
+            134.99999999999994,
+            7229.5
+          ],
+          [
+            185.0,
+            7229.5
+          ],
+          [
+            185.0,
+            7249.5
+          ],
+          [
+            850,
+            7249.5
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 14240.0,
+        "status": "找到替代路径",
+        "seats": 6,
+        "state": "chair6_0",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "laundry_hanging",
+          "laundry_table_open",
+          "study_pull"
+        ]
+      },
+      {
+        "width_mm": 600,
+        "specified_hits": [
+          "chair6_0"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": null,
+        "alternative_length_mm": null,
+        "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+        "seats": 6,
+        "state": "chair6_0",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": []
+      },
+      {
+        "width_mm": 620,
+        "specified_hits": [
+          "A_door_leaf",
+          "chair6_0"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": null,
+        "alternative_length_mm": null,
+        "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+        "seats": 6,
+        "state": "chair6_0",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": []
+      },
+      {
+        "width_mm": 900,
+        "specified_hits": [
+          "A_door_jamb0",
+          "A_door_jamb1",
+          "A_door_leaf",
+          "A_door_leaf_handle0",
+          "A_door_leaf_handle1",
+          "balconyB_door_jamb0",
+          "balconyB_door_jamb1",
+          "balconyB_door_leaf",
+          "balconyB_door_leaf_handle0",
+          "balconyB_door_leaf_handle1",
+          "bath_door_jamb0",
+          "bath_door_jamb1",
+          "bath_door_leaf",
+          "chair6_0",
+          "entry_wardrobe",
+          "family_entry_jamb0",
+          "family_entry_main_leaf",
+          "family_entry_main_leaf_handle0",
+          "family_entry_main_leaf_handle1",
+          "family_entry_secondary_leaf",
+          "family_entry_secondary_leaf_handle0",
+          "family_entry_secondary_leaf_handle1",
+          "family_reading_chair",
+          "family_side_table",
+          "master_filler",
+          "shoe",
+          "shoe_wall_door_return",
+          "table6",
+          "wall_A_west_0",
+          "wall_balconyB_div1_0",
+          "wall_bath_east_0",
+          "wall_bath_south1_0",
+          "wall_bath_south2_0",
+          "wall_family_north_0"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": null,
+        "alternative_length_mm": null,
+        "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+        "seats": 6,
+        "state": "chair6_0",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": []
+      },
+      {
+        "width_mm": 500,
+        "specified_hits": [
+          "chair6_1"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            3725.0,
+            875
+          ],
+          [
+            3725.0,
+            880.0
+          ],
+          [
+            2500.0,
+            880.0
+          ],
+          [
+            2500.0,
+            900.0
+          ],
+          [
+            850,
+            900.0
+          ],
+          [
+            850,
+            945.0
+          ],
+          [
+            -1000.0,
+            945.0
+          ],
+          [
+            -1000.0,
+            1000.0
+          ],
+          [
+            -1150.0,
+            1000.0
+          ],
+          [
+            -1150.0,
+            2474.0
+          ],
+          [
+            -1195.0,
+            2474.0
+          ],
+          [
+            -1195.0,
+            3069.0
+          ],
+          [
+            -1232.5,
+            3069.0
+          ],
+          [
+            -1232.5,
+            3694.0
+          ],
+          [
+            -1117.5,
+            3694.0
+          ],
+          [
+            -1117.5,
+            3867.0
+          ],
+          [
+            -1060.0,
+            3867.0
+          ],
+          [
+            -1060.0,
+            4600.0
+          ],
+          [
+            134.99999999999994,
+            4600.0
+          ],
+          [
+            134.99999999999994,
+            7229.5
+          ],
+          [
+            185.0,
+            7229.5
+          ],
+          [
+            185.0,
+            7249.5
+          ],
+          [
+            850,
+            7249.5
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 14240.0,
+        "status": "找到替代路径",
+        "seats": 6,
+        "state": "chair6_1",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "laundry_hanging",
+          "laundry_table_open",
+          "study_pull"
+        ]
+      },
+      {
+        "width_mm": 600,
+        "specified_hits": [
+          "chair6_1"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            2950.0,
+            875
+          ],
+          [
+            2950.0,
+            905.0
+          ],
+          [
+            2000.0,
+            905.0
+          ],
+          [
+            2000.0,
+            950.0
+          ],
+          [
+            770.0,
+            950.0
+          ],
+          [
+            770.0,
+            895.0
+          ],
+          [
+            -1050.0,
+            895.0
+          ],
+          [
+            -1050.0,
+            950.0
+          ],
+          [
+            -1200.0,
+            950.0
+          ],
+          [
+            -1200.0,
+            2424.0
+          ],
+          [
+            -1245.0,
+            2424.0
+          ],
+          [
+            -1245.0,
+            3019.0
+          ],
+          [
+            -1282.5,
+            3019.0
+          ],
+          [
+            -1282.5,
+            3744.0
+          ],
+          [
+            -467.5,
+            3744.0
+          ],
+          [
+            -467.5,
+            4050.0
+          ],
+          [
+            -75.0,
+            4050.0
+          ],
+          [
+            -75.0,
+            7300
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 14450.0,
+        "status": "找到替代路径",
+        "seats": 6,
+        "state": "chair6_1",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "laundry_hanging",
+          "laundry_table_open"
+        ]
+      },
+      {
+        "width_mm": 620,
+        "specified_hits": [
+          "A_door_leaf",
+          "chair6_1"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": null,
+        "alternative_length_mm": null,
+        "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+        "seats": 6,
+        "state": "chair6_1",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": []
+      },
+      {
+        "width_mm": 900,
+        "specified_hits": [
+          "A_door_jamb0",
+          "A_door_jamb1",
+          "A_door_leaf",
+          "A_door_leaf_handle0",
+          "A_door_leaf_handle1",
+          "balconyB_door_jamb0",
+          "balconyB_door_jamb1",
+          "balconyB_door_leaf",
+          "balconyB_door_leaf_handle0",
+          "balconyB_door_leaf_handle1",
+          "bath_door_jamb0",
+          "bath_door_jamb1",
+          "bath_door_leaf",
+          "chair6_0",
+          "chair6_1",
+          "entry_wardrobe",
+          "family_entry_jamb0",
+          "family_entry_main_leaf",
+          "family_entry_main_leaf_handle0",
+          "family_entry_main_leaf_handle1",
+          "family_entry_secondary_leaf",
+          "family_entry_secondary_leaf_handle0",
+          "family_entry_secondary_leaf_handle1",
+          "family_reading_chair",
+          "family_side_table",
+          "master_filler",
+          "shoe",
+          "shoe_wall_door_return",
+          "table6",
+          "wall_A_west_0",
+          "wall_balconyB_div1_0",
+          "wall_bath_east_0",
+          "wall_bath_south1_0",
+          "wall_bath_south2_0",
+          "wall_family_north_0"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": null,
+        "alternative_length_mm": null,
+        "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+        "seats": 6,
+        "state": "chair6_1",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": []
+      },
+      {
+        "width_mm": 500,
+        "specified_hits": [
+          "chair6_2"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            3725.0,
+            875
+          ],
+          [
+            3725.0,
+            880.0
+          ],
+          [
+            2500.0,
+            880.0
+          ],
+          [
+            2500.0,
+            900.0
+          ],
+          [
+            850,
+            900.0
+          ],
+          [
+            850,
+            945.0
+          ],
+          [
+            -1000.0,
+            945.0
+          ],
+          [
+            -1000.0,
+            1000.0
+          ],
+          [
+            -1150.0,
+            1000.0
+          ],
+          [
+            -1150.0,
+            2474.0
+          ],
+          [
+            -1195.0,
+            2474.0
+          ],
+          [
+            -1195.0,
+            3069.0
+          ],
+          [
+            -1232.5,
+            3069.0
+          ],
+          [
+            -1232.5,
+            3694.0
+          ],
+          [
+            -1117.5,
+            3694.0
+          ],
+          [
+            -1117.5,
+            3867.0
+          ],
+          [
+            -1060.0,
+            3867.0
+          ],
+          [
+            -1060.0,
+            4600.0
+          ],
+          [
+            134.99999999999994,
+            4600.0
+          ],
+          [
+            134.99999999999994,
+            7229.5
+          ],
+          [
+            185.0,
+            7229.5
+          ],
+          [
+            185.0,
+            7249.5
+          ],
+          [
+            850,
+            7249.5
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 14240.0,
+        "status": "找到替代路径",
+        "seats": 6,
+        "state": "chair6_2",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "laundry_hanging",
+          "laundry_table_open",
+          "study_pull"
+        ]
+      },
+      {
+        "width_mm": 600,
+        "specified_hits": [
+          "chair6_2"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            2950.0,
+            875
+          ],
+          [
+            2950.0,
+            905.0
+          ],
+          [
+            2776.0,
+            905.0
+          ],
+          [
+            2776.0,
+            950.0
+          ],
+          [
+            770.0,
+            950.0
+          ],
+          [
+            770.0,
+            895.0
+          ],
+          [
+            -1050.0,
+            895.0
+          ],
+          [
+            -1050.0,
+            950.0
+          ],
+          [
+            -1200.0,
+            950.0
+          ],
+          [
+            -1200.0,
+            2424.0
+          ],
+          [
+            -1245.0,
+            2424.0
+          ],
+          [
+            -1245.0,
+            3019.0
+          ],
+          [
+            -1282.5,
+            3019.0
+          ],
+          [
+            -1282.5,
+            3744.0
+          ],
+          [
+            -467.5,
+            3744.0
+          ],
+          [
+            -467.5,
+            4050.0
+          ],
+          [
+            -75.0,
+            4050.0
+          ],
+          [
+            -75.0,
+            7300
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 14450.0,
+        "status": "找到替代路径",
+        "seats": 6,
+        "state": "chair6_2",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "laundry_hanging",
+          "laundry_table_open"
+        ]
+      },
+      {
+        "width_mm": 620,
+        "specified_hits": [
+          "A_door_leaf",
+          "chair6_2"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": null,
+        "alternative_length_mm": null,
+        "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+        "seats": 6,
+        "state": "chair6_2",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": []
+      },
+      {
+        "width_mm": 900,
+        "specified_hits": [
+          "A_door_jamb0",
+          "A_door_jamb1",
+          "A_door_leaf",
+          "A_door_leaf_handle0",
+          "A_door_leaf_handle1",
+          "balconyB_door_jamb0",
+          "balconyB_door_jamb1",
+          "balconyB_door_leaf",
+          "balconyB_door_leaf_handle0",
+          "balconyB_door_leaf_handle1",
+          "bath_door_jamb0",
+          "bath_door_jamb1",
+          "bath_door_leaf",
+          "chair6_0",
+          "chair6_2",
+          "entry_wardrobe",
+          "family_entry_jamb0",
+          "family_entry_main_leaf",
+          "family_entry_main_leaf_handle0",
+          "family_entry_main_leaf_handle1",
+          "family_entry_secondary_leaf",
+          "family_entry_secondary_leaf_handle0",
+          "family_entry_secondary_leaf_handle1",
+          "family_reading_chair",
+          "family_side_table",
+          "master_filler",
+          "shoe",
+          "shoe_wall_door_return",
+          "table6",
+          "wall_A_west_0",
+          "wall_balconyB_div1_0",
+          "wall_bath_east_0",
+          "wall_bath_south1_0",
+          "wall_bath_south2_0",
+          "wall_family_north_0"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": null,
+        "alternative_length_mm": null,
+        "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+        "seats": 6,
+        "state": "chair6_2",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": []
+      },
+      {
+        "width_mm": 500,
+        "specified_hits": [],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            200,
+            875
+          ],
+          [
+            200,
+            200
+          ],
+          [
+            -2600,
+            200
+          ],
+          [
+            -2600,
+            2300
+          ],
+          [
+            -1950,
+            2300
+          ],
+          [
+            -1950,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7400
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 18430.9,
+        "status": "指定线无命中",
+        "seats": 6,
+        "state": "chair6_3",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "basket_wait",
+          "laundry_hanging",
+          "laundry_table_open"
+        ]
+      },
+      {
+        "width_mm": 600,
+        "specified_hits": [],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            200,
+            875
+          ],
+          [
+            200,
+            200
+          ],
+          [
+            -2600,
+            200
+          ],
+          [
+            -2600,
+            2300
+          ],
+          [
+            -1950,
+            2300
+          ],
+          [
+            -1950,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7400
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 18430.9,
+        "status": "指定线无命中",
+        "seats": 6,
+        "state": "chair6_3",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "basket_wait",
+          "laundry_hanging",
+          "laundry_table_open"
+        ]
+      },
+      {
+        "width_mm": 620,
+        "specified_hits": [
+          "A_door_leaf"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            850,
+            875
+          ],
+          [
+            850,
+            885.0
+          ],
+          [
+            -1060.0,
+            885.0
+          ],
+          [
+            -1060.0,
+            940.0
+          ],
+          [
+            -1210.0,
+            940.0
+          ],
+          [
+            -1210.0,
+            2414.0
+          ],
+          [
+            -1255.0,
+            2414.0
+          ],
+          [
+            -1255.0,
+            3009.0
+          ],
+          [
+            -1292.5,
+            3009.0
+          ],
+          [
+            -1292.5,
+            3807.0
+          ],
+          [
+            -1000.0,
+            3807.0
+          ],
+          [
+            -1000.0,
+            4044.0
+          ],
+          [
+            -457.5,
+            4044.0
+          ],
+          [
+            -457.5,
+            4687.0
+          ],
+          [
+            -270.0,
+            4687.0
+          ],
+          [
+            -270.0,
+            5837.0
+          ],
+          [
+            -65.0,
+            5837.0
+          ],
+          [
+            -65.0,
+            7300
+          ],
+          [
+            125.0,
+            7300
+          ],
+          [
+            125.0,
+            7309.5
+          ],
+          [
+            780.0,
+            7309.5
+          ],
+          [
+            780.0,
+            7300
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 14379.0,
+        "status": "找到替代路径",
+        "seats": 6,
+        "state": "chair6_3",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "laundry_hanging",
+          "laundry_table_open",
+          "study_pull"
+        ]
+      },
+      {
+        "width_mm": 900,
+        "specified_hits": [
+          "A_door_jamb0",
+          "A_door_jamb1",
+          "A_door_leaf",
+          "A_door_leaf_handle0",
+          "A_door_leaf_handle1",
+          "balconyB_door_jamb0",
+          "balconyB_door_jamb1",
+          "balconyB_door_leaf",
+          "balconyB_door_leaf_handle0",
+          "balconyB_door_leaf_handle1",
+          "bath_door_jamb0",
+          "bath_door_jamb1",
+          "bath_door_leaf",
+          "chair6_0",
+          "entry_wardrobe",
+          "family_entry_jamb0",
+          "family_entry_main_leaf",
+          "family_entry_main_leaf_handle0",
+          "family_entry_main_leaf_handle1",
+          "family_entry_secondary_leaf",
+          "family_entry_secondary_leaf_handle0",
+          "family_entry_secondary_leaf_handle1",
+          "family_reading_chair",
+          "family_side_table",
+          "master_filler",
+          "shoe",
+          "shoe_wall_door_return",
+          "table6",
+          "wall_A_west_0",
+          "wall_balconyB_div1_0",
+          "wall_bath_east_0",
+          "wall_bath_south1_0",
+          "wall_bath_south2_0",
+          "wall_family_north_0"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": null,
+        "alternative_length_mm": null,
+        "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+        "seats": 6,
+        "state": "chair6_3",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": []
+      },
+      {
+        "width_mm": 500,
+        "specified_hits": [],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            200,
+            875
+          ],
+          [
+            200,
+            200
+          ],
+          [
+            -2600,
+            200
+          ],
+          [
+            -2600,
+            2300
+          ],
+          [
+            -1950,
+            2300
+          ],
+          [
+            -1950,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7400
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 18430.9,
+        "status": "指定线无命中",
+        "seats": 6,
+        "state": "chair6_4",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "basket_wait",
+          "laundry_hanging",
+          "laundry_table_open"
+        ]
+      },
+      {
+        "width_mm": 600,
+        "specified_hits": [],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            200,
+            875
+          ],
+          [
+            200,
+            200
+          ],
+          [
+            -2600,
+            200
+          ],
+          [
+            -2600,
+            2300
+          ],
+          [
+            -1950,
+            2300
+          ],
+          [
+            -1950,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7400
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 18430.9,
+        "status": "指定线无命中",
+        "seats": 6,
+        "state": "chair6_4",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "basket_wait",
+          "laundry_hanging",
+          "laundry_table_open"
+        ]
+      },
+      {
+        "width_mm": 620,
+        "specified_hits": [
+          "A_door_leaf"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            850,
+            875
+          ],
+          [
+            850,
+            885.0
+          ],
+          [
+            -1060.0,
+            885.0
+          ],
+          [
+            -1060.0,
+            940.0
+          ],
+          [
+            -1210.0,
+            940.0
+          ],
+          [
+            -1210.0,
+            2414.0
+          ],
+          [
+            -1255.0,
+            2414.0
+          ],
+          [
+            -1255.0,
+            3009.0
+          ],
+          [
+            -1292.5,
+            3009.0
+          ],
+          [
+            -1292.5,
+            3807.0
+          ],
+          [
+            -1000.0,
+            3807.0
+          ],
+          [
+            -1000.0,
+            4044.0
+          ],
+          [
+            -457.5,
+            4044.0
+          ],
+          [
+            -457.5,
+            4687.0
+          ],
+          [
+            -270.0,
+            4687.0
+          ],
+          [
+            -270.0,
+            5837.0
+          ],
+          [
+            -65.0,
+            5837.0
+          ],
+          [
+            -65.0,
+            7300
+          ],
+          [
+            125.0,
+            7300
+          ],
+          [
+            125.0,
+            7309.5
+          ],
+          [
+            780.0,
+            7309.5
+          ],
+          [
+            780.0,
+            7300
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 14379.0,
+        "status": "找到替代路径",
+        "seats": 6,
+        "state": "chair6_4",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "laundry_hanging",
+          "laundry_table_open",
+          "study_pull"
+        ]
+      },
+      {
+        "width_mm": 900,
+        "specified_hits": [
+          "A_door_jamb0",
+          "A_door_jamb1",
+          "A_door_leaf",
+          "A_door_leaf_handle0",
+          "A_door_leaf_handle1",
+          "balconyB_door_jamb0",
+          "balconyB_door_jamb1",
+          "balconyB_door_leaf",
+          "balconyB_door_leaf_handle0",
+          "balconyB_door_leaf_handle1",
+          "bath_door_jamb0",
+          "bath_door_jamb1",
+          "bath_door_leaf",
+          "chair6_0",
+          "entry_wardrobe",
+          "family_entry_jamb0",
+          "family_entry_main_leaf",
+          "family_entry_main_leaf_handle0",
+          "family_entry_main_leaf_handle1",
+          "family_entry_secondary_leaf",
+          "family_entry_secondary_leaf_handle0",
+          "family_entry_secondary_leaf_handle1",
+          "family_reading_chair",
+          "family_side_table",
+          "master_filler",
+          "shoe",
+          "shoe_wall_door_return",
+          "table6",
+          "wall_A_west_0",
+          "wall_balconyB_div1_0",
+          "wall_bath_east_0",
+          "wall_bath_south1_0",
+          "wall_bath_south2_0",
+          "wall_family_north_0"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": null,
+        "alternative_length_mm": null,
+        "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+        "seats": 6,
+        "state": "chair6_4",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": []
+      },
+      {
+        "width_mm": 500,
+        "specified_hits": [],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            200,
+            875
+          ],
+          [
+            200,
+            200
+          ],
+          [
+            -2600,
+            200
+          ],
+          [
+            -2600,
+            2300
+          ],
+          [
+            -1950,
+            2300
+          ],
+          [
+            -1950,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7400
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 18430.9,
+        "status": "指定线无命中",
+        "seats": 6,
+        "state": "chair6_5",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "basket_wait",
+          "laundry_hanging",
+          "laundry_table_open"
+        ]
+      },
+      {
+        "width_mm": 600,
+        "specified_hits": [],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            200,
+            875
+          ],
+          [
+            200,
+            200
+          ],
+          [
+            -2600,
+            200
+          ],
+          [
+            -2600,
+            2300
+          ],
+          [
+            -1950,
+            2300
+          ],
+          [
+            -1950,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7400
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 18430.9,
+        "status": "指定线无命中",
+        "seats": 6,
+        "state": "chair6_5",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "basket_wait",
+          "laundry_hanging",
+          "laundry_table_open"
+        ]
+      },
+      {
+        "width_mm": 620,
+        "specified_hits": [
+          "A_door_leaf"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            850,
+            875
+          ],
+          [
+            850,
+            885.0
+          ],
+          [
+            -1060.0,
+            885.0
+          ],
+          [
+            -1060.0,
+            940.0
+          ],
+          [
+            -1210.0,
+            940.0
+          ],
+          [
+            -1210.0,
+            2414.0
+          ],
+          [
+            -1255.0,
+            2414.0
+          ],
+          [
+            -1255.0,
+            3009.0
+          ],
+          [
+            -1292.5,
+            3009.0
+          ],
+          [
+            -1292.5,
+            3807.0
+          ],
+          [
+            -1000.0,
+            3807.0
+          ],
+          [
+            -1000.0,
+            4044.0
+          ],
+          [
+            -457.5,
+            4044.0
+          ],
+          [
+            -457.5,
+            4687.0
+          ],
+          [
+            -270.0,
+            4687.0
+          ],
+          [
+            -270.0,
+            5837.0
+          ],
+          [
+            -65.0,
+            5837.0
+          ],
+          [
+            -65.0,
+            7300
+          ],
+          [
+            125.0,
+            7300
+          ],
+          [
+            125.0,
+            7309.5
+          ],
+          [
+            780.0,
+            7309.5
+          ],
+          [
+            780.0,
+            7300
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 14379.0,
+        "status": "找到替代路径",
+        "seats": 6,
+        "state": "chair6_5",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "laundry_hanging",
+          "laundry_table_open",
+          "study_pull"
+        ]
+      },
+      {
+        "width_mm": 900,
+        "specified_hits": [
+          "A_door_jamb0",
+          "A_door_jamb1",
+          "A_door_leaf",
+          "A_door_leaf_handle0",
+          "A_door_leaf_handle1",
+          "balconyB_door_jamb0",
+          "balconyB_door_jamb1",
+          "balconyB_door_leaf",
+          "balconyB_door_leaf_handle0",
+          "balconyB_door_leaf_handle1",
+          "bath_door_jamb0",
+          "bath_door_jamb1",
+          "bath_door_leaf",
+          "chair6_0",
+          "entry_wardrobe",
+          "family_entry_jamb0",
+          "family_entry_main_leaf",
+          "family_entry_main_leaf_handle0",
+          "family_entry_main_leaf_handle1",
+          "family_entry_secondary_leaf",
+          "family_entry_secondary_leaf_handle0",
+          "family_entry_secondary_leaf_handle1",
+          "family_reading_chair",
+          "family_side_table",
+          "master_filler",
+          "shoe",
+          "shoe_wall_door_return",
+          "table6",
+          "wall_A_west_0",
+          "wall_balconyB_div1_0",
+          "wall_bath_east_0",
+          "wall_bath_south1_0",
+          "wall_bath_south2_0",
+          "wall_family_north_0"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": null,
+        "alternative_length_mm": null,
+        "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+        "seats": 6,
+        "state": "chair6_5",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": []
+      },
+      {
+        "width_mm": 500,
+        "specified_hits": [
+          "chair6_0",
+          "chair6_1",
+          "chair6_2"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": [
+          [
+            4500,
+            875
+          ],
+          [
+            3725.0,
+            875
+          ],
+          [
+            3725.0,
+            880.0
+          ],
+          [
+            2500.0,
+            880.0
+          ],
+          [
+            2500.0,
+            900.0
+          ],
+          [
+            850,
+            900.0
+          ],
+          [
+            850,
+            945.0
+          ],
+          [
+            -1000.0,
+            945.0
+          ],
+          [
+            -1000.0,
+            1000.0
+          ],
+          [
+            -1150.0,
+            1000.0
+          ],
+          [
+            -1150.0,
+            2474.0
+          ],
+          [
+            -1195.0,
+            2474.0
+          ],
+          [
+            -1195.0,
+            3069.0
+          ],
+          [
+            -1232.5,
+            3069.0
+          ],
+          [
+            -1232.5,
+            3694.0
+          ],
+          [
+            -1117.5,
+            3694.0
+          ],
+          [
+            -1117.5,
+            3867.0
+          ],
+          [
+            -1060.0,
+            3867.0
+          ],
+          [
+            -1060.0,
+            4600.0
+          ],
+          [
+            134.99999999999994,
+            4600.0
+          ],
+          [
+            134.99999999999994,
+            7229.5
+          ],
+          [
+            185.0,
+            7229.5
+          ],
+          [
+            185.0,
+            7249.5
+          ],
+          [
+            850,
+            7249.5
+          ],
+          [
+            850,
+            7300
+          ]
+        ],
+        "alternative_length_mm": 14240.0,
+        "status": "找到替代路径",
+        "seats": 6,
+        "state": "全部拉出",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": [
+          "laundry_hanging",
+          "laundry_table_open",
+          "study_pull"
+        ]
+      },
+      {
+        "width_mm": 600,
+        "specified_hits": [
+          "chair6_0",
+          "chair6_1",
+          "chair6_2"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": null,
+        "alternative_length_mm": null,
+        "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+        "seats": 6,
+        "state": "全部拉出",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": []
+      },
+      {
+        "width_mm": 620,
+        "specified_hits": [
+          "A_door_leaf",
+          "chair6_0",
+          "chair6_1",
+          "chair6_2"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": null,
+        "alternative_length_mm": null,
+        "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+        "seats": 6,
+        "state": "全部拉出",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": []
+      },
+      {
+        "width_mm": 900,
+        "specified_hits": [
+          "A_door_jamb0",
+          "A_door_jamb1",
+          "A_door_leaf",
+          "A_door_leaf_handle0",
+          "A_door_leaf_handle1",
+          "balconyB_door_jamb0",
+          "balconyB_door_jamb1",
+          "balconyB_door_leaf",
+          "balconyB_door_leaf_handle0",
+          "balconyB_door_leaf_handle1",
+          "bath_door_jamb0",
+          "bath_door_jamb1",
+          "bath_door_leaf",
+          "chair6_0",
+          "chair6_1",
+          "chair6_2",
+          "entry_wardrobe",
+          "family_entry_jamb0",
+          "family_entry_main_leaf",
+          "family_entry_main_leaf_handle0",
+          "family_entry_main_leaf_handle1",
+          "family_entry_secondary_leaf",
+          "family_entry_secondary_leaf_handle0",
+          "family_entry_secondary_leaf_handle1",
+          "family_reading_chair",
+          "family_side_table",
+          "master_filler",
+          "shoe",
+          "shoe_wall_door_return",
+          "table6",
+          "wall_A_west_0",
+          "wall_balconyB_div1_0",
+          "wall_bath_east_0",
+          "wall_bath_south1_0",
+          "wall_bath_south2_0",
+          "wall_family_north_0"
+        ],
+        "specified_length_mm": 18430.9,
+        "path": null,
+        "alternative_length_mm": null,
+        "status": "未找到；限固定方形与当前端点，不代表任意人体不可达",
+        "seats": 6,
+        "state": "全部拉出",
+        "workflow": "洗烘归柜",
+        "operation_overlaps": []
+      }
+    ],
+    "comparison_report": "reports/layout_comparison.json"
   },
-  "layout_sha256": "648af6731dbfac2487d3537d9a7eb6f1ba420dcf596605b2daebfba47c47e72c"
+  "usage_conflicts": [
+    {
+      "state": "shallow_south_operator",
+      "fixed_hits": [],
+      "open_door_hits": [
+        "family_entry_main_leaf"
+      ]
+    },
+    {
+      "state": "shallow_north_operator",
+      "fixed_hits": [
+        "family_side_table"
+      ],
+      "open_door_hits": []
+    },
+    {
+      "state": "备餐就餐",
+      "seats": 4,
+      "width_mm": 900,
+      "classification": "完整流程移动未达",
+      "steps": [
+        "冰箱到洗菜",
+        "洗菜到备菜",
+        "备菜到灶台",
+        "烹饪到岛台",
+        "端餐到实际餐椅后入座点"
+      ]
+    },
+    {
+      "state": "备餐就餐",
+      "seats": 6,
+      "width_mm": 900,
+      "classification": "完整流程移动未达",
+      "steps": [
+        "冰箱到洗菜",
+        "洗菜到备菜",
+        "备菜到灶台",
+        "烹饪到岛台",
+        "端餐到实际餐椅后入座点"
+      ]
+    }
+  ],
+  "usage_checks_passed": false,
+  "layout_sha256": "43d05041bb114d46940afd5bd437956f020de4da9d7da26662963cc46629ba45"
 }

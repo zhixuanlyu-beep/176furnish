@@ -1,5 +1,7 @@
 # 接手与重建
 
+卧室研究由 `scripts/bedroom_study.py` 随 `build_2d.py` 生成，当前儿童床转向、衣柜南移及主卧分段柜保存在 furniture；`layout.bedroom_study.before_furniture` 为调整前参考，候选以该参考为基准，不能冒充当前模型。日照专业输入为 `data/schedules/bedroom_solar.json`；床头方向及床部件共用 `scripts/bed_geometry.py`。当前增加21张研究图，现总116张（含14张全屋独立候选对照）。回归命令：`python -m unittest discover -s scripts -p test_bedroom_study.py`。研究结果见[卧室比较](bedroom-study.md)。
+
 仓库已归并为当前 R10.5。Git 历史保留旧版；工作树无需旧文件、Blender 快照或外部效果图即可重建。
 
 ## 环境
@@ -61,9 +63,23 @@ reports/delivery.json 记录 SVG 实际坐标与配置误差、CSV／面积一�
 
 新增 scripts/room_validation.py 和 scripts/room_drawings.py；layout.json 中 room_functions、use_zones、workflow_routes、accessories 和 historical_issues 分别保存功能、状态、过程路径、壁面/柜内设施与旧问题记录。模型配置统一换算这些坐标到米，使用包络默认隐藏。推拉门用线性位移动画，不能按铰链弧处理。
 
-58张二维图包括12张逐室功能与状态局部图。逐室路线同时报告500单人、600方篮、620带余量方篮和900目标；不把路径失败删去。主卫585保守门口净距与客卫条件方案在constraints.md公开。未运行render_3d.py。
+116张二维图包括14张独立候选对照、12张逐室功能局部图及21张独立卧室研究图。逐室路线同时报告500单人、600方篮、620带余量方篮和900目标；不把路径失败删去。主卫585保守门口净距与客卫条件方案在constraints.md公开。未运行render_3d.py。
 
 
 ## 当前投影与深化
 
 先build_3d生成model/projection_snapshot.json，再validate_3d、build_2d、preview_2d、verify_repeatability、validate_delivery。纯二维排版可复用快照；layout、style3d或三维生成工具更改后会拒绝旧快照。data/schedules中的dimension_sources、product_installation和ventilation为专业输入；scripts/design_review.py由build_2d调用生成计算和表格。禁止运行render_3d.py。产品资料不足项见[深化说明](design-review.md)。
+
+主卧柜生成与二维门扇、容量共用 `scripts/wardrobe_geometry.py`；模块宽度、功能及朝向读取layout。三维配置统一转换板厚、模块宽度、抽屉行程到米。门北窄柜单列三抽屉及操作状态；七个相机、材质和灯光保持，未渲染。
+
+## 分层绘图接手
+
+projection_snapshot schema 2 收集全部网格，记录类别、所属对象、表达层级、毫米平面／立面及帧1／90端点。plan2d 按字段绘制，不再按名称关键词过滤。drawing_details 生成20张构件内视图及34家庭厅门立面，detail_coverage 逐项记录图纸去向或仅核验原因。
+
+新增回归：python -m unittest discover -s scripts -p test_drawing_details.py。交付检查验证SVG实际构件坐标、材质、门窗、状态和覆盖。历史版本文字仅允许出现在[差异说明](drawing-history.md)，不得成为当前生成依赖。纯二维修改仍可复用来源一致快照。
+
+## 全屋独立候选比较
+
+data/schedules/layout_comparison.json 以当前 layout SHA256 绑定基线；scripts/layout_comparison.py 由 build_2d 调用，输出独立候选报告、CSV和同尺度图。不改正式布局，不调用三维渲染。基线变化须显式复核候选，不能自动重绑校验值。
+
+二维报告 usage_checks_passed 与交付一致性分列；浅柜北段实体命中和完整备餐流程失败不得作为通过项。回归命令：python -m unittest discover -s scripts -p test_layout_comparison.py。详见[候选比较](layout-comparison.md)。

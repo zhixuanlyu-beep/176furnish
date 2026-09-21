@@ -1,7 +1,7 @@
 {
   "revision": "R10.5",
   "checks_passed": true,
-  "check_count": 75,
+  "check_count": 82,
   "checks": {
     "configuration_current": true,
     "metric_units": true,
@@ -54,9 +54,16 @@
     "layout_root_A_bedside_west": true,
     "layout_root_A_bedside_east": true,
     "layout_root_D_bedside": true,
+    "layout_root_master_narrow": true,
+    "layout_root_master_filler": true,
     "principal_furniture_1mm": true,
+    "cardinal_bed_parts_1mm": true,
     "D_bedside_shelf_height": true,
     "special_cabinet_actual_bounds_1mm": true,
+    "entry_wardrobe_rail_count": true,
+    "master_narrow_rail_count": true,
+    "cabinet_modules_fronts_and_rails_1mm": true,
+    "east_drawers_travel_450mm": true,
     "island_top_matches_layout": true,
     "individual_seat_heights_1mm": true,
     "no_robot_opening_in_island": true,
@@ -171,11 +178,13 @@
     "layout_root_A_bedside_west": null,
     "layout_root_A_bedside_east": null,
     "layout_root_D_bedside": null,
+    "layout_root_master_narrow": null,
+    "layout_root_master_filler": null,
     "principal_furniture_1mm": {
       "bedA": 0.00033569335933236744,
-      "bedB": 0.0002861022949662839,
+      "bedB": 0.00019073486323684108,
       "bedD": 0.00011920928955078125,
-      "wardrobeB": 6.866455048992748e-05,
+      "wardrobeB": 0.00010108947767761833,
       "wardrobeD": 0.00016593933116482162,
       "sofa": 0.00019073486345888568,
       "desk": 0.00019073486323684108,
@@ -210,7 +219,22 @@
       "family_side_table": 0.00014305114748314196,
       "A_bedside_west": 0.00038146972658470446,
       "A_bedside_east": 0.00038146972658470446,
-      "D_bedside": 0.00011444091796430911
+      "D_bedside": 0.00011444091796430911,
+      "master_filler": 0.00038146972658470446
+    },
+    "cardinal_bed_parts_1mm": {
+      "bedA_headboard": 0.00025939941394881316,
+      "bedA_cover": 0.0002861022949662839,
+      "bedA_pillow0": 0.0006103515625133227,
+      "bedA_pillow1": 0.0006103515625133227,
+      "bedB_headboard": 0.00019073486323684108,
+      "bedB_cover": 0.00019073486323684108,
+      "bedB_pillow0": 0.00045776367185723643,
+      "bedB_pillow1": 0.00045776367185723643,
+      "bedD_headboard": 0.00011920928955078125,
+      "bedD_cover": 0.00019073486323684108,
+      "bedD_pillow0": 0.00013351440431019768,
+      "bedD_pillow1": 0.00013351440431019768
     },
     "D_bedside_shelf_height": null,
     "special_cabinet_actual_bounds_1mm": {
@@ -222,6 +246,10 @@
         "xy_error_mm": 0.00038146972658470446,
         "top_error_mm": 9.536743172944284e-05
       },
+      "master_narrow": {
+        "xy_error_mm": 0.0009155273437144729,
+        "top_error_mm": 9.536743172944284e-05
+      },
       "study_shallow": {
         "xy_error_mm": 0.0001201629638014623,
         "top_error_mm": 0.00019073486345888568
@@ -231,6 +259,20 @@
         "top_error_mm": 4.7683715642676816e-05
       }
     },
+    "entry_wardrobe_rail_count": null,
+    "master_narrow_rail_count": null,
+    "cabinet_modules_fronts_and_rails_1mm": {
+      "entry_wardrobe_module0_door0": 0.0003700256350214204,
+      "entry_wardrobe_module0_door1": 0.0003700256350214204,
+      "entry_wardrobe_module1_door0": 0.0003700256350214204,
+      "entry_wardrobe_module1_door1": 0.0003700256350214204,
+      "entry_wardrobe_rail0_0": 0.0003509521473432642,
+      "entry_wardrobe_rail0_1": 0.0003509521473432642,
+      "entry_wardrobe_rail1_0": 0.0003509521473432642,
+      "master_narrow_module0_door0": 0.00045776367230132564,
+      "master_narrow_module0_door1": 0.0006790161126701832
+    },
+    "east_drawers_travel_450mm": null,
     "island_top_matches_layout": null,
     "individual_seat_heights_1mm": {
       "study_chair": 1.1920928966180355e-05,
@@ -282,7 +324,7 @@
     "whole_home_use_zones_1mm": {
       "child_seated": 0.00019073486323684108,
       "child_pull": 7.247924793674088e-05,
-      "child_play": 0.00013732910142394417,
+      "child_play": 0.00014305114748314196,
       "child_bay_access": 0.0004234313966122727,
       "family_legs": 0.00038146972658470446,
       "study_pull": 0.00021743774425431184,
@@ -300,10 +342,12 @@
       "balconyA_hanging": 0.00019073486323684108,
       "screen_down": 7.629394531416533e-05,
       "lounge_legs": 0.00038146972658470446,
-      "B_wardrobe_access": 9.536743161842054e-05,
+      "B_wardrobe_access": 0.00014305114748314196,
       "D_wardrobe_access": 0.00014305114737211966,
       "A_bed_west": 0.00033569335933236744,
-      "A_bed_east": 0.00038146972658470446
+      "A_bed_east": 0.00038146972658470446,
+      "B_care": 0.00038146972658470446,
+      "A_narrow_access": 0.0009155273437144729
     },
     "accessory_positions_1mm": {
       "entry_hooks": 0.00015258789076710855,
@@ -313,7 +357,6 @@
       "A_east_light": 0.0009155273437491673,
       "D_charge": 0.00015258789076710855,
       "D_light": 0.00015258789076710855,
-      "A_dirty_linen": 0.00038146972658470446,
       "child_bag": 0.00017166137694646366,
       "child_toys": 9.536743161842054e-05,
       "family_low_books": 0.00019073486345888568,
@@ -321,7 +364,12 @@
       "master_mirror": 0.0009155273437491673,
       "master_towel": 0.0007629394531138978,
       "public_mirror": 6.675720221060999e-05,
-      "laundry_detergent": 0.00019073486329235223
+      "laundry_detergent": 0.00019073486329235223,
+      "B_head_shelf": 0.00019073486323684108,
+      "B_charge": 0.0003814697265569489,
+      "B_light": 0.0003814697265569489,
+      "B_desk_filler": 0.00022506713866915495,
+      "A_bath_finish": 0.0006866455078136102
     },
     "public_shower_700mm_entry": null,
     "shallow_sliding_travel_inside_450mm": [],
@@ -340,7 +388,7 @@
     "未生成或检查三维渲染图；灯光、材质观感、曝光和相机构图待后续渲染验收。"
   ],
   "blender": "5.2.1 LTS",
-  "layout_sha256": "648af6731dbfac2487d3537d9a7eb6f1ba420dcf596605b2daebfba47c47e72c",
-  "blend_sha256": "3b47b2e12489c35eee726a2c01f5761d79ee1c5b45fb68968eb71b0f765b359a",
-  "glb_sha256": "85d63e3a1ad6f5464d5c9c4df02fdbe4752be3fe0de41cbb4f7283745da17a59"
+  "layout_sha256": "43d05041bb114d46940afd5bd437956f020de4da9d7da26662963cc46629ba45",
+  "blend_sha256": "c21a8f05bc7b4e51b3618d4f87e414e2a86a2d22dc00539ed2cc796178d30d38",
+  "glb_sha256": "618912acdd721b10758a8fad1fe5aef0563ad6e55ac78f46f5b3726138760350"
 }

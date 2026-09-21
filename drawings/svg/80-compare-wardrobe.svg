@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="930" viewBox="0 0 1440 930" data-comparison="layout" data-layout-sha256="43d05041bb114d46940afd5bd437956f020de4da9d7da26662963cc46629ba45">
+<rect width="1440" height="930" fill="#fbfaf5"/>
+<text x="30" y="40" font-family="Microsoft YaHei,sans-serif" font-size="25" fill="#233e38">R10.5 候选比较 · 仅迁主卧1700柜 · 4人组</text>
+<text x="30" y="85" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#233e38">当前正式基线</text>
+<defs><clipPath id="panel0"><rect x="30" y="115" width="640.0" height="356.45569620253167"/></clipPath></defs><g clip-path="url(#panel0)">
+<rect x="631.1139240506329" y="141.16708860759493" width="19.443037974683545" height="328.1012658227848" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="41.34177215189874" y="131.44556962025317" width="609.2151898734178" height="19.443037974683545" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="133.69620253164555" y="449.8253164556962" width="342.6835443037975" height="9.721518987341772" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="598.7088607594936" y="449.8253164556962" width="32.40506329113924" height="9.721518987341772" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="41.34177215189874" y="141.1671696202532" width="19.443037974683545" height="308.658146835443" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="416.91645569620255" y="459.546835443038" width="19.443037974683545" height="60.516455696202534" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="136.9367088607595" y="459.546835443038" width="9.721518987341772" height="164.45569620253164" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="-200.8860759493671" y="440.10379746835446" width="261.6708860759494" height="19.443037974683545" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="198.50632911392407" y="141.16708860759493" width="9.721518987341772" height="53.46835443037975" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="198.50632911392407" y="256.20506329113925" width="9.721518987341772" height="17.82278481012658" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="60.78481012658228" y="264.30632911392405" width="137.72151898734177" height="9.721518987341772" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="396.17721518987344" y="181.673417721519" width="145.8227848101266" height="162.0253164556962" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="399.17721518987344" y="196.673417721519" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">主卧床</text>
+<rect x="154.75949367088606" y="467.6481012658228" width="162.0253164556962" height="97.21518987341773" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="157.75949367088606" y="482.6481012658228" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">B床</text>
+<rect x="-89.89873417721519" y="459.546835443038" width="137.72151898734177" height="56.708860759493675" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="-86.89873417721519" y="474.546835443038" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">书桌</text>
+<rect x="137.74683544303798" y="153.0759493670886" width="56.708860759493675" height="34.835443037974684" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="140.74683544303798" y="168.0759493670886" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">主卫洗手盆</text>
+<rect x="72.12658227848101" y="159.55696202531647" width="32.40506329113924" height="52.65822784810127" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="75.12658227848101" y="174.55696202531647" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">主卫马桶</text>
+<rect x="60.78481012658228" y="274.0278481012658" width="137.72151898734177" height="48.607594936708864" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="63.78481012658228" y="289.0278481012658" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">主卧南柜</text>
+<rect x="358.1012658227848" y="181.673417721519" width="28.354430379746837" height="28.354430379746837" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="361.1012658227848" y="196.673417721519" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">床头置物</text>
+<rect x="551.7215189873418" y="181.673417721519" width="28.354430379746837" height="28.354430379746837" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="554.7215189873418" y="196.673417721519" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">床头置物</text>
+<rect x="208.22784810126583" y="150.8886075949367" width="48.607594936708864" height="43.74683544303797" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="211.22784810126583" y="165.8886075949367" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">主卧窄柜</text>
+<rect x="198.50632911392407" y="274.0278481012658" width="9.721518987341772" height="48.607594936708864" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<rect x="130.05063291139243" y="390.4835443037975" width="2.8354430379746836" height="65.62025316455696" fill="#f5d3ad" fill-opacity="0.6" stroke="#b36b36" stroke-dasharray="0"/>
+<rect x="147.67088607594937" y="249.7240506329114" width="54.278481012658226" height="2.8354430379746836" fill="#f5d3ad" fill-opacity="0.6" stroke="#b36b36" stroke-dasharray="0"/>
+<rect x="60.78481012658228" y="322.6354430379747" width="137.72151898734177" height="48.607594936708864" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<text x="63.78481012658228" y="337.6354430379747" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">取衣600</text>
+<rect x="256.8354430379747" y="150.8886075949367" width="48.607594936708864" height="43.74683544303797" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<text x="259.8354430379747" y="165.8886075949367" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">取衣600</text>
+<polyline points="459.36708860759495,886.6455696202531 111.0126582278481,886.6455696202531 111.0126582278481,941.3291139240506 -115.82278481012659,941.3291139240506 -115.82278481012659,771.2025316455696 -63.164556962025316,771.2025316455696 -63.164556962025316,649.6835443037975 94.81012658227849,649.6835443037975 94.81012658227849,358.03797468354435 163.67088607594937,366.1392405063291" fill="none" stroke="#467896" stroke-width="2"/>
+</g>
+<path d="M 30.0 495.45569620253167 h 81.0126582278481" stroke="#233e38" stroke-width="3"/>
+<text x="30.0" y="517.4556962025317" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#233e38">1000 mm · X东 / Y北</text>
+<text x="740" y="85" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#233e38">独立候选 · 未采用</text>
+<defs><clipPath id="panel1"><rect x="740" y="115" width="640.0" height="356.45569620253167"/></clipPath></defs><g clip-path="url(#panel1)">
+<rect x="1341.113924050633" y="141.16708860759493" width="19.443037974683545" height="328.1012658227848" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="751.3417721518987" y="131.44556962025317" width="609.2151898734178" height="19.443037974683545" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="843.6962025316456" y="449.8253164556962" width="342.6835443037975" height="9.721518987341772" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="1308.7088607594937" y="449.8253164556962" width="32.40506329113924" height="9.721518987341772" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="751.3417721518987" y="141.1671696202532" width="19.443037974683545" height="308.658146835443" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="1126.9164556962025" y="459.546835443038" width="19.443037974683545" height="60.516455696202534" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="846.9367088607595" y="459.546835443038" width="9.721518987341772" height="164.45569620253164" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="509.11392405063293" y="440.10379746835446" width="261.6708860759494" height="19.443037974683545" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="908.506329113924" y="141.16708860759493" width="9.721518987341772" height="53.46835443037975" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="908.506329113924" y="256.20506329113925" width="9.721518987341772" height="17.82278481012658" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="770.7848101265823" y="264.30632911392405" width="137.72151898734177" height="9.721518987341772" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="1106.1772151898736" y="181.673417721519" width="145.8227848101266" height="162.0253164556962" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="1109.1772151898736" y="196.673417721519" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">主卧床</text>
+<rect x="864.7594936708861" y="467.6481012658228" width="162.0253164556962" height="97.21518987341773" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="867.7594936708861" y="482.6481012658228" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">B床</text>
+<rect x="620.1012658227849" y="459.546835443038" width="137.72151898734177" height="56.708860759493675" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="623.1012658227849" y="474.546835443038" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">书桌</text>
+<rect x="847.746835443038" y="153.0759493670886" width="56.708860759493675" height="34.835443037974684" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="850.746835443038" y="168.0759493670886" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">主卫洗手盆</text>
+<rect x="782.126582278481" y="159.55696202531647" width="32.40506329113924" height="52.65822784810127" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="785.126582278481" y="174.55696202531647" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">主卫马桶</text>
+<rect x="877.7215189873418" y="401.21772151898733" width="137.72151898734177" height="48.607594936708864" fill="#ecc098" fill-opacity="0.6" stroke="#a15b2e" stroke-dasharray="0"/>
+<text x="880.7215189873418" y="416.21772151898733" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">主卧南柜</text>
+<rect x="1068.1012658227849" y="181.673417721519" width="28.354430379746837" height="28.354430379746837" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="1071.1012658227849" y="196.673417721519" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">床头置物</text>
+<rect x="1261.7215189873418" y="181.673417721519" width="28.354430379746837" height="28.354430379746837" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="1264.7215189873418" y="196.673417721519" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">床头置物</text>
+<rect x="918.2278481012659" y="150.8886075949367" width="48.607594936708864" height="43.74683544303797" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="921.2278481012659" y="165.8886075949367" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">主卧窄柜</text>
+<rect x="840.0506329113924" y="390.4835443037975" width="2.8354430379746836" height="65.62025316455696" fill="#f5d3ad" fill-opacity="0.6" stroke="#b36b36" stroke-dasharray="0"/>
+<rect x="857.6708860759494" y="249.7240506329114" width="54.278481012658226" height="2.8354430379746836" fill="#f5d3ad" fill-opacity="0.6" stroke="#b36b36" stroke-dasharray="0"/>
+<rect x="877.7215189873418" y="352.6101265822785" width="137.72151898734177" height="48.607594936708864" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<text x="880.7215189873418" y="367.6101265822785" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">取衣600</text>
+<rect x="966.8354430379748" y="150.8886075949367" width="48.607594936708864" height="43.74683544303797" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<text x="969.8354430379748" y="165.8886075949367" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">取衣600</text>
+<polyline points="1169.367088607595,886.6455696202531 1003.2911392405063,886.6455696202531 1003.2911392405063,885.8354430379746 718.9367088607595,885.8354430379746 718.9367088607595,881.379746835443 706.7848101265823,881.379746835443 706.7848101265823,761.967088607595 703.1392405063291,761.967088607595 703.1392405063291,713.7645569620254 700.1012658227849,713.7645569620254 700.1012658227849,649.1164556962026 723.7974683544304,649.1164556962026 723.7974683544304,629.9164556962025 767.746835443038,629.9164556962025 767.746835443038,577.8253164556962 782.9367088607595,577.8253164556962 782.9367088607595,484.66075949367087 799.5443037974684,484.66075949367087 799.5443037974684,414.9898734177215 810.8860759493671,414.9898734177215 810.8860759493671,366.9898734177215 814.9367088607595,366.9898734177215 814.9367088607595,365.36962025316456 893.1139240506329,365.36962025316456 893.1139240506329,366.9898734177215 920.6582278481012,366.9898734177215 920.6582278481012,368.81265822784815 946.5822784810126,368.81265822784815 946.5822784810126,376.10379746835446" fill="none" stroke="#467896" stroke-width="2"/>
+</g>
+<path d="M 740.0 495.45569620253167 h 81.0126582278481" stroke="#233e38" stroke-width="3"/>
+<text x="740.0" y="517.4556962025317" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#233e38">1000 mm · X东 / Y北</text>
+<text x="30" y="850" font-family="Microsoft YaHei,sans-serif" font-size="16" fill="#233e38">橙色为候选变动；红虚线为操作包络；蓝线为620路线。两栏同尺度；未通过项见报告。</text>
+<text x="30" y="880" font-family="Microsoft YaHei,sans-serif" font-size="16" fill="#233e38">门板/把手按1°采样；现场结构、设备、排水及新风未知。概念比较不等于施工通过。</text>
+</svg>

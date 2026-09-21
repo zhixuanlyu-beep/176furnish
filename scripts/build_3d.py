@@ -184,11 +184,13 @@ for name,f in C['furniture'].items():
     if special_cabinet(name,f,globals()):
         pass
     elif kind=='bed':
+        from bed_geometry import parts as bed_parts
+        bp={k:[v/1000 for v in q] for k,q in bed_parts([v*1000 for v in b],f['head_direction']).items()}
         box(name+'_base',b,.10,.2,'walnut',room,.035)
         box(name+'_mattress',b,.3,.25,'linen',room,.07)
-        box(name+'_headboard',[x,y+d-.08,w,.08],.2,h-.2,'walnut',room,.03)
-        box(name+'_cover',[x,y,w,d*.65],.53,.035,'olive' if name=='bedB' else 'linen',room,.02)
-        for i in range(2):box(name+f'_pillow{i}',[x+.08+i*w/2,y+d-.48,w/2-.12,.36],.56,.12,'warm_white',room,.05)
+        box(name+'_headboard',bp['headboard'],.2,h-.2,'walnut',room,.03)
+        box(name+'_cover',bp['cover'],.53,.035,'olive' if name=='bedB' else 'linen',room,.02)
+        for i in range(2):box(name+f'_pillow{i}',bp[f'pillow{i}'],.56,.12,'warm_white',room,.05)
     elif kind=='sofa':
         box(name+'_base',b,.12,.22,mat,room,.09)
         box(name+'_back',[x,y,.2,d],.32,.53,mat,room,.09)
@@ -211,13 +213,11 @@ for name,f in C['furniture'].items():
         box(name+'_back',back,f['back_bottom'],h-f['back_bottom'],'walnut',room,.02)
     elif kind=='sliding_wardrobe':
         box(name+'_carcass',b,.10,h-.1,mat,room,.006)
-        east=f['front']=='east'
+        from wardrobe_geometry import rect as cabinet_rect
+        span=d if f['front'] in ('east','west') else w
         for i in range(2):
-            xx=x+w-.024-i*.022 if east else x+.004+i*.022
-            dd=(d-.024)/2
-            panel=box(name+f'_front{i}',[xx,y+.018+i*(d/2-.024),.018,dd],.13,h-.16,mat,room,.003)
-            # Recessed dark handle remains within the nominal wardrobe footprint.
-            box(name+f'_recess{i}',[xx+.016 if east else xx-.001,y+.10+i*(d/2-.024),.002,.12],1.05,.14,'black',room,.001)
+            panel=box(name+f'_front{i}',cabinet_rect(f,[.018+i*(span/2-.024),.004+i*.022,(span-.024)/2,.018]),.13,h-.16,mat,room,.003)
+            box(name+f'_recess{i}',cabinet_rect(f,[.10+i*(span/2-.024),.003+i*.022,.12,.002]),1.05,.14,'black',room,.001)
     elif kind=='floor_lamp':
         cylinder(name+'_base',(x+w/2,y+d/2,.035),w/2,.05,'black',room)
         cylinder(name+'_pole',(x+w/2,y+d/2,.72),.012,1.38,'metal',room)

@@ -76,7 +76,7 @@ def dimension_review():
             doors=[k for k,v in g.DOORS.items() if g.collision(p,g.rectpoly(v['open_box']))]
             beds.append(dict(bed=n,mattress_mm=f['mattress_size_mm'],actual_frame_mm=f['frame_external_size_mm'],
                 assumed_each_side_overhang_mm=extra,envelope_mm=envelope,fixed_hits=fixed,open_door_hits=doors,
-                child_bed_foot_to_stowed_chair_mm=round(y-extra-(g.F['child_chair']['box'][1]+g.F['child_chair']['box'][3])) if n=='bedB' else None,
+                child_bed_south_to_stowed_chair_mm=round(y-extra-(g.F['child_chair']['box'][1]+g.F['child_chair']['box'][3])) if n=='bedB' else None,
                 conclusion='实体冲突（敏感性算例）' if fixed else '仍待真实床架；算例不代表适配通过'))
     candidates=[]
     for n,v in g.D['installation_candidates'].items():
@@ -101,7 +101,7 @@ def publish(table):
     table('新风逐设备缺口.csv',['工况','房间','设备','需求m3h','标称m3h','夜间m3h','标称最小缺口m3h','夜间缺口m3h','判断'],[[r[k] for k in ['scenario','room','device','required_m3h','advertised_m3h','night_m3h','advertised_minimum_deficit_m3h','night_deficit_m3h','conclusion']] for r in air['device_comparisons']])
     table('冬季新风热负荷.csv',['风量m3h','室内℃','室外℃_敏感性','假设显热回收效率','显热负荷W','回收后送风℃'],[[r[k] for k in ['flow_m3h','indoor_c','outdoor_c','assumed_sensible_efficiency','sensible_load_w','supply_after_recovery_c']] for r in air['winter_sensitivity']])
     table('尺寸来源依据.csv',['来源ID','类别','名称','版本','适用依据与限制','证据状态','链接'],[[s[k] for k in ['id','kind','title','version','evidence','status','url']] for s in load('dimension_sources.json')['sources']])
-    table('床架外伸复算.csv',['床','床垫mm','真实床架mm','各侧假设外伸mm','复算外包络mm','固定命中','开门命中','儿童床尾净距mm','判断'],[[r['bed'],r['mattress_mm'],r['actual_frame_mm'],r['assumed_each_side_overhang_mm'],r['envelope_mm'],'；'.join(r['fixed_hits']),'；'.join(r['open_door_hits']),r['child_bed_foot_to_stowed_chair_mm'],r['conclusion']] for r in dims['beds']])
+    table('床架外伸复算.csv',['床','床垫mm','真实床架mm','各侧假设外伸mm','复算外包络mm','固定命中','开门命中','儿童床南沿至收椅北沿轴向参考mm','判断'],[[r['bed'],r['mattress_mm'],r['actual_frame_mm'],r['assumed_each_side_overhang_mm'],r['envelope_mm'],'；'.join(r['fixed_hits']),'；'.join(r['open_door_hits']),r['child_bed_south_to_stowed_chair_mm'],r['conclusion']] for r in dims['beds']])
     table('家具使用高度.csv',['编号','总高mm','座高mm','桌下净高mm','靠背起点mm','调节范围mm','依据'],[[n,f['height'],f.get('seat_height_mm'),f.get('under_table_clear_height_mm'),f.get('back_bottom_mm'),f.get('seat_adjustment_range_mm',f.get('height_adjustment_range_mm')),f.get('status',f['dimension_status'])] for n,f in g.F.items() if f['kind'] in ['bed','chair','table']])
     table('设备安装证据.csv',['编号','型号','机身mm','开孔mm','散热mm','接管mm','完整开门拆机mm','状态'],[[r[k] for k in ['id','model','body_mm','cutout_mm','heat_clearance_mm','connections_mm','full_open_removal_mm','status']] for r in dims['installation']['items']])
     table('基站迁移复核.csv',['候选','机身控制区mm_非产品','前场算例mm','固定实体命中','操作错时重叠','全开门重叠','结论'],[[r['candidate'],r['body_mm'],r['approach_mm'],'；'.join(r['fixed_hits']),'；'.join(r['operation_time_overlaps']),'；'.join(r['open_door_overlaps']),r['conclusion']] for r in dims['robot_candidates']])
@@ -124,8 +124,8 @@ def drawings():
     pt,r,s=q.plan([1850,2750,2350,3500],[35,120,700,670],labels=False)
     b=g.F['bedB']['box'];e=50
     q.p.append(q.box(r([b[0]-e,b[1]-e,b[2]+2*e,b[3]+2*e]),'none',g.C['red'],True))
-    q.dim(pt((3376,3494)),pt((3376,4047-e)),'503',30)
-    for i,t in enumerate(['床垫 ≠ 床架最大外尺寸','红虚线：假设外伸50，非选型','床尾名义553；外伸50后503','只余3mm，不构成舒适通路','餐椅座高450；休闲椅430','儿童座高380仅绘图假设','儿童身高及产品调节范围待核','餐桌高750，梁底净高680','岛台/厨房850为试用起点','床架敏感性25/50/100另表','真实尺寸缺失不作安装通过']):q.p.append(q.text(770,150+48*i,t,18))
+    q.dim(pt((2740,3444)),pt((2740,4847-e)),str(4847-e-3444),30)
+    for i,t in enumerate(['床垫 ≠ 床架最大外尺寸','红虚线：假设外伸50，非选型','儿童床已转向，床头朝西','南侧照护，北侧不作通路','餐椅座高450；休闲椅430','儿童座高380仅绘图假设','儿童身高及产品调节范围待核','餐桌高750，梁底净高680','岛台/厨房850为试用起点','床架敏感性25/50/100另表','真实尺寸缺失不作安装通过']):q.p.append(q.text(770,150+48*i,t,18))
     q.notes(['真实床架未锁定；原床位不移动，外伸算例公开床头置物与床架可能冲突，详见床架外伸复算。','模型座高来自layout逐项输入；总高、座高、桌下净高分列，不再把椅子全设500mm座高。','儿童桌椅仍待官方产品尺寸及调节范围；不把暂定座高或桌高当作已适配孩子。'])
     q.save('32-dimension-review.svg');items.append(('32-dimension-review.svg','家具真实外尺寸与使用高度校核'))
     q=g.Drawing('常规厨房850台面 · 设备安装证据与操作')

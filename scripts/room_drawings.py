@@ -19,8 +19,7 @@ def room_drawings():
    x,y,w,h=f['box'];a=pt((x+w/2+dx*w*.18,y+h/2+dy*h*.18));b=pt((x+w/2+dx*w*.38,y+h/2+dy*h*.38))
    q.p.append(f'<path d="M{a[0]},{a[1]} L{b[0]},{b[1]}" stroke="#b36b36" stroke-width="3"/>')
    q.p.append(q.text(b[0],b[1],{'north':'↑','south':'↓','east':'→','west':'←'}[direction],18,g.C['orange'],'middle'))
-  for n,v in g.D['accessories'].items():
-   if v['room']==room:q.p.append(q.box(r(v['box']),'#90568140','#905681',True))
+  # Accessory meshes already appear in the classified projection; do not overpaint labels.
   if room=='Bath_Public':
    x,y,w,h=g.F['shower_public']['box'];gap=g.F['shower_public']['entry_gap_mm']
    q.p.append(q.box(r([x+w-25,y+gap,25,h-gap]),'#467896','#467896'))
@@ -29,8 +28,8 @@ def room_drawings():
   n=f'{i:02d}-room-{room}.svg';q.save(n);out.append((n,g.name(room)+'正常布置与功能'))
   for n,z in relevant:
    sq=g.Drawing(g.name(room)+' · '+z['state']+'（单状态）')
-   pt,sr,ss=sq.plan(bounds,[50,120,900,650],labels=False)
-   sq.p.append(sq.box(sr(z['box']),'#46789618',g.C['blue'],True))
+   pt,sr,ss=sq.plan(bounds,[50,120,900,650],labels=False,door_state='open',state_id=n)
+   sq.p.append(sq.box(sr(z['box']),'#46789618',g.C['blue'],True,attrs=f'data-layer="operator" data-state-source="{n}"'))
    for j,t in enumerate([z['state'],f"{z['box'][2]}×{z['box'][3]}mm",'蓝框仅表示此状态','固定碰撞与错时分列','不证明其他状态可同时使用']):sq.p.append(sq.text(980,160+j*52,t,16))
    result=g.REPORT['evidence']['room_use_states'][n]
    sq.notes(['固定命中：'+('、'.join(result['fixed_hits']) or '当前算例无'),'全开门命中：'+('、'.join(result['open_door_hits']) or '当前算例无'),result['status']+'；真实家具外尺寸、五金与设备安装图仍待核。'])

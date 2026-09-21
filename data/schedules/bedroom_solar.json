@@ -1,0 +1,17 @@
+{
+  "latitude_deg": 40.0,
+  "longitude_deg": 116.5,
+  "utc_offset_hours": 8,
+  "year": 2026,
+  "dates": {"春分": "2026-03-20", "夏至": "2026-06-21", "秋分": "2026-09-23", "冬至": "2026-12-22"},
+  "hours_beijing": [6,7,8,9,10,11,12,13,14,15,16,17,18],
+  "north": "图示Y正北；朝向未实测",
+  "external_obstructions": "未知；无遮挡条件分析（仍计建筑自身和家具遮挡）",
+  "pillow_plane_mm": 680,
+  "floor_grid_mm": 100,
+  "bed_grid_mm": 50,
+  "route_resolution_mm": 25,
+  "operator_depth_mm": 600,
+  "sliding_drawer_assumption_mm": 450,
+  "limits": "窗台与窗高读取style3d概念值，未实测；假设窗帘完全收起、玻璃透明，窗框按现有模型；逐小时离散时刻不表示连续时段边界；不计算照度、过热或日照合规。"
+}

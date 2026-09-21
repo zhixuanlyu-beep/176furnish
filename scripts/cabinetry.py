@@ -2,7 +2,7 @@
 import bpy,math
 from mathutils import Vector
 def special_cabinet(n,f,g):
- if n not in ['shoe','study_shallow','entry_wardrobe','tower','island']:return False
+ if n not in ['shoe','study_shallow','tower','island','master_filler'] and not isinstance(f.get('modules'),list):return False
  box,C,collection=g['box'],g['C'],g['collection'];x,y,w,d=f['box'];h=f['height'];room=f['room'];mat=f['material']
  def b(s,q,z,height,material=None):return box(n+'_'+s,q,z,height,material or mat,room,.002)
  def hinge(o,p,angle):
@@ -10,7 +10,9 @@ def special_cabinet(n,f,g):
   for v in o.data.vertices:v.co+=delta
   o.location=pivot;o.keyframe_insert('rotation_euler',frame=1);o.rotation_euler.z=angle;o.keyframe_insert('rotation_euler',frame=90);o.rotation_euler.z=0
   o['operation']='hinged';o['opening_angle_degrees']=math.degrees(angle)
- if n=='island':
+ if n=='master_filler':
+  b('carcass',f['box'],0,h)
+ elif n=='island':
   body=b('carcass',[x,y,w,d],0,h-.03);b('counter',[x,y,w,d],h-.03,.03,'stone')
   # Unspecified system cabinet: no fabricated Cleanup module or robot cutout.
   for i in range(3):
@@ -40,19 +42,26 @@ def special_cabinet(n,f,g):
   for i in range(2):
    q=[x+w-.04+i*.022,y+(0 if i==0 else .558),.018,.618];o=b('sliding_door'+str(i),q,.12,h-.14)
    o['operation']='sliding';o.keyframe_insert('location',frame=1);o.location.y+=.558 if i==0 else -.558;o.keyframe_insert('location',frame=90);o.location.y-=.558 if i==0 else -.558
- elif n=='entry_wardrobe':
-  for k in range(4):
-   xx=x+k*.8
-   for j,q in enumerate([[xx,y,.018,d],[xx+.782,y,.018,d],[xx,y+d-.018,.8,.018]]):b(f'module{k}_side{j}',q,.1,h-.1)
-   for j,z in enumerate([.1,h-.018]):b(f'module{k}_shelf{j}',[xx+.018,y+.018,.764,d-.036],z,.018)
+ elif isinstance(f.get('modules'),list):
+  from wardrobe_geometry import modules,rect,point
+  depth=d if f['front'] in ('south','north') else w
+  t=f['side_panel'];travel=f['drawer_travel']
+  def local(s,q,z,height,material=None):return b(s,rect(f,q),z,height,material)
+  for k,u,m in modules(f):
+   width=m['width'];net=width-2*t
+   for j,q in enumerate([[u,0,t,depth],[u+width-t,0,t,depth],[u,depth-t,width,t]]):local(f'module{k}_side{j}',q,.1,h-.1)
+   for j,z in enumerate([.1,h-t]):local(f'module{k}_shelf{j}',[u+t,t,net,depth-2*t],z,t)
    for side in range(2):
-    left=xx+side*.4;o=b(f'module{k}_door{side}',[left,y,.4,.018],.1,h-.1);hinge(o,(left if side==0 else left+.4,y),(-1 if side==0 else 1)*math.pi/2)
-   if k<3:
-    for j,z in enumerate([1.05,1.95] if k<2 else [1.95]):b(f'module{k}_rail{j}',[xx+.018,y+.3,.764,.018],z,.018,'metal')
-   else:
+    left=u+side*width/2;o=local(f'module{k}_door{side}',[left,0,width/2,t],.1,h-.1)
+    hinge(o,point(f,left if side==0 else left+width/2,0),(-1 if side==0 else 1)*math.pi/2)
+   rails={'double_short':[1.05,1.95],'long':[1.95],'drawers':[]}[m['function']]
+   for j,z in enumerate(rails):local(f'module{k}_rail{j}',[u+t,depth/2,net,.018],z,.018,'metal')
+   if m['function']=='drawers':
     for j,z in enumerate([.3,.6,.9]):
-     o=b(f'drawer{j}',[xx+.025,y+.03,.75,.5],z,.22);o['operation']='drawer';o.keyframe_insert('location',frame=1);o.location.y-=.45;o.keyframe_insert('location',frame=90);o.location.y+=.45
-    for j,z in enumerate([1.3,1.7,2.0]):b(f'module3_shelf{j+2}',[xx+.018,y+.018,.764,d-.036],z,.018)
+     o=local(f'drawer{j}',[u+t+.007,.03,net-.014,depth-.1],z,.22);o['operation']='drawer'
+     closed=o.location.copy();a=point(f,0,0);beyond=point(f,0,-travel)
+     o.keyframe_insert('location',frame=1);o.location.x+=beyond[0]-a[0];o.location.y+=beyond[1]-a[1];o.keyframe_insert('location',frame=90);o.location=closed
+    for j,z in enumerate([1.3,1.7,2.0]):local(f'module{k}_shelf{j+2}',[u+t,t,net,depth-2*t],z,t)
  elif n=='tower':
   for i,q in enumerate([[x,y,.018,d-.02],[x+w-.018,y,.018,d-.02],[x,y,w,.018]]):b('side'+str(i),q,.1,h-.1)
   for i,z in enumerate([.1,.632,1.182,1.62,h-.018]):b('shelf'+str(i),[x+.018,y+.018,w-.036,d-.038],z,.018)

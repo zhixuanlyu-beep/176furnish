@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "baseline_sha256": "43d05041bb114d46940afd5bd437956f020de4da9d7da26662963cc46629ba45",
+  "status": "独立候选输入；不替换正式布局；单位mm，X东Y北",
+  "widths_mm": [500, 600, 620, 900],
+  "candidates": [
+    {"id":"baseline","label":"当前基线","actions":[],"cost":"保持；浅柜北段取物被边几占用"},
+    {"id":"route","label":"仅重新寻径","actions":[{"type":"reroute"}],"cost":"仅改变携篮路径；操作仍须错时"},
+    {"id":"side","label":"仅移动阅读边几","actions":[{"type":"side_search","step_mm":50}],"cost":"350×350边几保持；检查阅读、书椅及柜前操作"},
+    {"id":"wardrobe","label":"仅迁主卧1700柜","actions":[{"type":"wardrobe","box":[900,6267,1700,600],"front":"north","remove":"master_filler"}],"cost":"拆装等容量柜；取消不计容量120收口；灯电与固定待核"},
+    {"id":"minimal","label":"少改动组合","actions":[{"type":"reroute"},{"type":"side_search","step_mm":50},{"type":"wardrobe","box":[900,6267,1700,600],"front":"north","remove":"master_filler"}],"cost":"重新寻径、移边几、等容量迁柜；无墙体改动"},
+    {"id":"dining_south","label":"桌椅整体南移100","actions":[{"type":"dining","angle":0,"dx":0,"dy":-100}],"cost":"岛台保持；南侧拉椅及电器操作空间缩小"},
+    {"id":"dining_rotate","label":"桌椅逆时针90度后西移500","actions":[{"type":"dining","angle":90,"dx":-500,"dy":0}],"cost":"各人数分别绕其桌中心旋转；椅向及支撑同变换；桌岛分离"},
+    {"id":"basin_out","label":"客卫洗手盆外置西墙","actions":[{"type":"basin_out","box":[-1330,1400,430,600],"front":"west"}],"cost":"洗手从卫内分离；占玄关宽度，给排水、防溅与隐私待核"},
+    {"id":"bath150","label":"客卫向东扩150","actions":[{"type":"bath_expand","mm":150}],"cost":"厨房北柜灶位东移150、备菜柜减150；结构燃气排污均未知"},
+    {"id":"bath300","label":"客卫向东扩300","actions":[{"type":"bath_expand","mm":300}],"cost":"厨房北柜灶位东移300、备菜柜减300；结构燃气排污均未知"},
+    {"id":"child_adjust","label":"儿童可调桌椅与局部收纳","actions":[{"type":"child_adjust","desk_range":[520,750],"seat_range":[300,450],"study_setting":[580,340]}],"cost":"桌椅占地与床柜方向保持；580/340仅试坐档，需身高、坐姿和产品安装图确认"}
+  ],
+  "site_dependencies": ["岛槽重力排水","开放燃气许可","结构和墙体可改性","设备安装图及电气","关门新风","真实床架外尺寸","A门五金及原西铰把手碰墙历史问题"]
+}

@@ -1,6 +1,6 @@
 {
   "revision": "R10.5",
-  "layout_sha256": "648af6731dbfac2487d3537d9a7eb6f1ba420dcf596605b2daebfba47c47e72c",
+  "layout_sha256": "43d05041bb114d46940afd5bd437956f020de4da9d7da26662963cc46629ba45",
   "beds": [
     {
       "bed": "bedA",
@@ -18,7 +18,7 @@
       ],
       "fixed_hits": [],
       "open_door_hits": [],
-      "child_bed_foot_to_stowed_chair_mm": null,
+      "child_bed_south_to_stowed_chair_mm": null,
       "conclusion": "仍待真实床架；算例不代表适配通过"
     },
     {
@@ -35,13 +35,10 @@
         1850.0,
         2050.0
       ],
-      "fixed_hits": [
-        "A_bedside_west",
-        "A_bedside_east"
-      ],
+      "fixed_hits": [],
       "open_door_hits": [],
-      "child_bed_foot_to_stowed_chair_mm": null,
-      "conclusion": "实体冲突（敏感性算例）"
+      "child_bed_south_to_stowed_chair_mm": null,
+      "conclusion": "仍待真实床架；算例不代表适配通过"
     },
     {
       "bed": "bedA",
@@ -57,13 +54,10 @@
         1900.0,
         2100.0
       ],
-      "fixed_hits": [
-        "A_bedside_west",
-        "A_bedside_east"
-      ],
+      "fixed_hits": [],
       "open_door_hits": [],
-      "child_bed_foot_to_stowed_chair_mm": null,
-      "conclusion": "实体冲突（敏感性算例）"
+      "child_bed_south_to_stowed_chair_mm": null,
+      "conclusion": "仍待真实床架；算例不代表适配通过"
     },
     {
       "bed": "bedA",
@@ -79,13 +73,10 @@
         2000.0,
         2200.0
       ],
-      "fixed_hits": [
-        "A_bedside_west",
-        "A_bedside_east"
-      ],
+      "fixed_hits": [],
       "open_door_hits": [],
-      "child_bed_foot_to_stowed_chair_mm": null,
-      "conclusion": "实体冲突（敏感性算例）"
+      "child_bed_south_to_stowed_chair_mm": null,
+      "conclusion": "仍待真实床架；算例不代表适配通过"
     },
     {
       "bed": "bedB",
@@ -96,14 +87,14 @@
       "actual_frame_mm": null,
       "assumed_each_side_overhang_mm": 0,
       "envelope_mm": [
-        2140.0,
-        4047.0,
-        1200.0,
-        2000.0
+        740,
+        4847,
+        2000,
+        1200
       ],
       "fixed_hits": [],
       "open_door_hits": [],
-      "child_bed_foot_to_stowed_chair_mm": 553,
+      "child_bed_south_to_stowed_chair_mm": 1353,
       "conclusion": "仍待真实床架；算例不代表适配通过"
     },
     {
@@ -115,14 +106,14 @@
       "actual_frame_mm": null,
       "assumed_each_side_overhang_mm": 25,
       "envelope_mm": [
-        2115.0,
-        4022.0,
-        1250.0,
-        2050.0
+        715,
+        4822,
+        2050,
+        1250
       ],
       "fixed_hits": [],
       "open_door_hits": [],
-      "child_bed_foot_to_stowed_chair_mm": 528,
+      "child_bed_south_to_stowed_chair_mm": 1328,
       "conclusion": "仍待真实床架；算例不代表适配通过"
     },
     {
@@ -134,14 +125,14 @@
       "actual_frame_mm": null,
       "assumed_each_side_overhang_mm": 50,
       "envelope_mm": [
-        2090.0,
-        3997.0,
-        1300.0,
-        2100.0
+        690,
+        4797,
+        2100,
+        1300
       ],
       "fixed_hits": [],
       "open_door_hits": [],
-      "child_bed_foot_to_stowed_chair_mm": 503,
+      "child_bed_south_to_stowed_chair_mm": 1303,
       "conclusion": "仍待真实床架；算例不代表适配通过"
     },
     {
@@ -153,14 +144,14 @@
       "actual_frame_mm": null,
       "assumed_each_side_overhang_mm": 100,
       "envelope_mm": [
-        2040.0,
-        3947.0,
-        1400.0,
-        2200.0
+        640,
+        4747,
+        2200,
+        1400
       ],
       "fixed_hits": [],
       "open_door_hits": [],
-      "child_bed_foot_to_stowed_chair_mm": 453,
+      "child_bed_south_to_stowed_chair_mm": 1253,
       "conclusion": "仍待真实床架；算例不代表适配通过"
     },
     {
@@ -179,7 +170,7 @@
       ],
       "fixed_hits": [],
       "open_door_hits": [],
-      "child_bed_foot_to_stowed_chair_mm": null,
+      "child_bed_south_to_stowed_chair_mm": null,
       "conclusion": "仍待真实床架；算例不代表适配通过"
     },
     {
@@ -200,7 +191,7 @@
         "D_bedside"
       ],
       "open_door_hits": [],
-      "child_bed_foot_to_stowed_chair_mm": null,
+      "child_bed_south_to_stowed_chair_mm": null,
       "conclusion": "实体冲突（敏感性算例）"
     },
     {
@@ -221,7 +212,7 @@
         "D_bedside"
       ],
       "open_door_hits": [],
-      "child_bed_foot_to_stowed_chair_mm": null,
+      "child_bed_south_to_stowed_chair_mm": null,
       "conclusion": "实体冲突（敏感性算例）"
     },
     {
@@ -242,7 +233,7 @@
         "D_bedside"
       ],
       "open_door_hits": [],
-      "child_bed_foot_to_stowed_chair_mm": null,
+      "child_bed_south_to_stowed_chair_mm": null,
       "conclusion": "实体冲突（敏感性算例）"
     }
   ],

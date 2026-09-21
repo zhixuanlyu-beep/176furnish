@@ -1,0 +1,4 @@
+﻿柜体,模块,朝向,功能,外宽mm,净宽mm,挂衣净宽mm,挂杆mm,抽屉数
+entry_wardrobe,1,south,双层短衣,850,814,814,1628,0
+entry_wardrobe,2,south,长衣,850,814,814,814,0
+master_narrow,1,east,三抽屉／上部叠放,540,504,0,0,3

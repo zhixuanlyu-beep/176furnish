@@ -1,9 +1,9 @@
 {
   "revision": "R10.5",
   "same_machine_repeatable": true,
-  "checked_files": 150,
+  "checked_files": 279,
   "scope": "Current SVG, PNG, CSV, offline booklet and 2D reports; one repeated build; no 3D binary reproducibility claim",
   "different_files": [],
-  "layout_sha256": "648af6731dbfac2487d3537d9a7eb6f1ba420dcf596605b2daebfba47c47e72c",
+  "layout_sha256": "43d05041bb114d46940afd5bd437956f020de4da9d7da26662963cc46629ba45",
   "png_engine": "sharp 0.35.4"
 }

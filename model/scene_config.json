@@ -212,7 +212,7 @@
   },
   "revision": "R10.5",
   "walls_are_final_segments": true,
-  "layout_sha256": "648af6731dbfac2487d3537d9a7eb6f1ba420dcf596605b2daebfba47c47e72c",
+  "layout_sha256": "43d05041bb114d46940afd5bd437956f020de4da9d7da26662963cc46629ba45",
   "walls": {
     "wall_A_east_0": [
       6.62,
@@ -973,6 +973,7 @@
       ],
       "mattress_top_mm": 550,
       "status": "床垫尺寸已分列；等宽无外伸床架仅概念，真实外尺寸待选型；另表复算外伸敏感性",
+      "head_direction": "north",
       "material": "linen",
       "rotation_deg": 0,
       "mattress_top": 0.55,
@@ -985,10 +986,10 @@
       "kind": "bed",
       "room": "Bedroom_B",
       "box": [
-        2.14,
-        4.047,
-        1.2,
-        2.0
+        0.74,
+        4.847,
+        2.0,
+        1.2
       ],
       "height": 1.05,
       "z": 0.0,
@@ -1006,6 +1007,7 @@
       ],
       "mattress_top_mm": 550,
       "status": "床垫尺寸已分列；等宽无外伸床架仅概念，真实外尺寸待选型；另表复算外伸敏感性",
+      "head_direction": "west",
       "material": "linen",
       "rotation_deg": 0,
       "mattress_top": 0.55,
@@ -1039,6 +1041,7 @@
       ],
       "mattress_top_mm": 550,
       "status": "床垫尺寸已分列；等宽无外伸床架仅概念，真实外尺寸待选型；另表复算外伸敏感性",
+      "head_direction": "north",
       "material": "linen",
       "rotation_deg": 0,
       "mattress_top": 0.55,
@@ -1050,12 +1053,12 @@
     "wardrobeB": {
       "kind": "sliding_wardrobe",
       "room": "Bedroom_B",
-      "front": "east",
+      "front": "north",
       "box": [
-        0.64,
-        4.547,
-        0.6,
-        1.5
+        1.24,
+        2.844,
+        1.5,
+        0.6
       ],
       "height": 2.4,
       "z": 0.0,
@@ -1784,7 +1787,7 @@
       "box": [
         -0.42,
         7.837,
-        3.2,
+        1.7,
         0.6
       ],
       "height": 2.4,
@@ -1792,11 +1795,21 @@
       "room": "Bedroom_A",
       "kind": "wardrobe",
       "front": "south",
-      "modules": 4,
-      "module_width": 800,
-      "side_panel": 18,
-      "door_leaf_width": 400,
-      "drawer_travel": 450,
+      "modules": [
+        {
+          "width": 0.85,
+          "function": "double_short",
+          "label": "双层短衣"
+        },
+        {
+          "width": 0.85,
+          "function": "long",
+          "label": "长衣"
+        }
+      ],
+      "side_panel": 0.018,
+      "door_leaf_width": 0.425,
+      "drawer_travel": 0.0,
       "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
       "material": "oak",
       "rotation_deg": 0
@@ -1895,7 +1908,7 @@
       "room": "Bedroom_A",
       "kind": "table",
       "box": [
-        3.37,
+        3.25,
         9.227,
         0.35,
         0.35
@@ -1913,7 +1926,7 @@
       "room": "Bedroom_A",
       "kind": "table",
       "box": [
-        5.52,
+        5.64,
         9.227,
         0.35,
         0.35
@@ -1940,6 +1953,48 @@
       "z": 0.65,
       "status": "床头北侧壁面薄搁板，保持柜前900及床西主要通路",
       "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+      "material": "oak",
+      "rotation_deg": 0
+    },
+    "master_narrow": {
+      "kind": "wardrobe",
+      "room": "Bedroom_A",
+      "box": [
+        1.4,
+        9.417,
+        0.6,
+        0.54
+      ],
+      "height": 2.4,
+      "z": 0.0,
+      "front": "east",
+      "side_panel": 0.018,
+      "door_leaf_width": 0.27,
+      "drawer_travel": 0.45,
+      "modules": [
+        {
+          "width": 0.54,
+          "function": "drawers",
+          "label": "三抽屉／上部叠放"
+        }
+      ],
+      "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+      "material": "oak",
+      "rotation_deg": 0
+    },
+    "master_filler": {
+      "kind": "cabinet",
+      "room": "Bedroom_A",
+      "box": [
+        1.28,
+        7.837,
+        0.12,
+        0.6
+      ],
+      "height": 2.4,
+      "z": 0.0,
+      "front": "south",
+      "status": "统一饰面收口，不计收纳容量",
       "material": "oak",
       "rotation_deg": 0
     }
@@ -2127,7 +2182,7 @@
     "所有设备为概念占位，不能用于柜体下单。",
     "主卫洁具、排污、排风位置及墙体可改性待现场核实。",
     "全屋唯一淋浴位于客卫；保留900×1354mm概念占位，不宣称已满足舒适或无障碍要求。",
-    "柜内净宽总计3056mm；三个挂衣模块净宽合计2292mm，双层短衣另计挂杆长度。",
+    "主卧分段柜净宽2132、挂衣模块净宽1628、概念挂杆2442mm；较调整前3056／2292／3820减少，非等容量替换。",
     "R10.5二维与三维模型已同步；本轮未生成渲染，渲染质量未验收。",
     "900mm嵌入柜仅在原1010mm短墙可改、门框有独立可靠固定的条件下成立。",
     "家庭厅1500mm子母门、北桌、西侧大件柜、A/B门位不变。",
@@ -2166,11 +2221,11 @@
       "room": "Bedroom_B",
       "box": [
         1.74,
-        2.844,
+        3.897,
         0.9,
         0.9
       ],
-      "state": "床尾活动",
+      "state": "床前活动，与照护错时",
       "owner": null,
       "z": 0.0,
       "height": 1.8
@@ -2400,9 +2455,9 @@
       "room": "Bedroom_B",
       "box": [
         1.24,
-        4.547,
-        0.9,
-        1.5
+        3.444,
+        1.5,
+        0.9
       ],
       "state": "移门取衣",
       "owner": "wardrobeB",
@@ -2447,6 +2502,32 @@
       "owner": "bedA",
       "z": 0.0,
       "height": 1.8
+    },
+    "B_care": {
+      "room": "Bedroom_B",
+      "box": [
+        0.74,
+        4.197,
+        2.0,
+        0.65
+      ],
+      "state": "南侧照护，与活动取衣错时",
+      "owner": "bedB",
+      "z": 0.0,
+      "height": 1.8
+    },
+    "A_narrow_access": {
+      "room": "Bedroom_A",
+      "box": [
+        2.45,
+        9.417,
+        0.6,
+        0.54
+      ],
+      "state": "窄柜抽屉前站人",
+      "owner": "master_narrow",
+      "z": 0.0,
+      "height": 1.8
     }
   },
   "accessories": {
@@ -2466,7 +2547,7 @@
     "A_west_charge": {
       "room": "Bedroom_A",
       "box": [
-        3.47,
+        3.35,
         9.837,
         0.1,
         0.04
@@ -2479,7 +2560,7 @@
     "A_west_light": {
       "room": "Bedroom_A",
       "box": [
-        3.47,
+        3.35,
         9.837,
         0.1,
         0.04
@@ -2492,7 +2573,7 @@
     "A_east_charge": {
       "room": "Bedroom_A",
       "box": [
-        5.65,
+        5.77,
         9.837,
         0.1,
         0.04
@@ -2505,7 +2586,7 @@
     "A_east_light": {
       "room": "Bedroom_A",
       "box": [
-        5.65,
+        5.77,
         9.837,
         0.1,
         0.04
@@ -2539,19 +2620,6 @@
       "z": 1.2,
       "height": 0.18,
       "label": "床头阅读壁灯",
-      "status": "壁面或柜内分区概念；固定与电气待核"
-    },
-    "A_dirty_linen": {
-      "room": "Bedroom_A",
-      "box": [
-        -0.35,
-        7.93,
-        0.6,
-        0.4
-      ],
-      "z": 0.12,
-      "height": 0.55,
-      "label": "衣柜西模块内脏衣篮",
       "status": "壁面或柜内分区概念；固定与电气待核"
     },
     "child_bag": {
@@ -2657,6 +2725,71 @@
       "height": 0.5,
       "label": "洗涤剂壁柜",
       "status": "壁面或柜内分区概念；固定与电气待核"
+    },
+    "B_head_shelf": {
+      "room": "Bedroom_B",
+      "box": [
+        0.64,
+        5.097,
+        0.12,
+        0.7
+      ],
+      "z": 1.1,
+      "height": 0.04,
+      "label": "西墙床头壁挂置物板",
+      "status": "概念；固定、电气、防夹及防坠待现场，不计收纳"
+    },
+    "B_charge": {
+      "room": "Bedroom_B",
+      "box": [
+        0.64,
+        5.197,
+        0.04,
+        0.1
+      ],
+      "z": 1.25,
+      "height": 0.08,
+      "label": "床头充电插座",
+      "status": "概念；固定、电气、防夹及防坠待现场，不计收纳"
+    },
+    "B_light": {
+      "room": "Bedroom_B",
+      "box": [
+        0.64,
+        5.497,
+        0.04,
+        0.1
+      ],
+      "z": 1.45,
+      "height": 0.18,
+      "label": "床头阅读壁灯",
+      "status": "概念；固定、电气、防夹及防坠待现场，不计收纳"
+    },
+    "B_desk_filler": {
+      "room": "Bedroom_B",
+      "box": [
+        2.74,
+        2.844,
+        0.036,
+        0.6
+      ],
+      "z": 0.0,
+      "height": 0.75,
+      "label": "柜桌36缝统一收口",
+      "status": "概念；固定、电气、防夹及防坠待现场，不计收纳"
+    },
+    "A_bath_finish": {
+      "room": "Bedroom_A",
+      "box": [
+        1.4,
+        8.437,
+        0.018,
+        0.22
+      ],
+      "z": 0.0,
+      "height": 2.4,
+      "label": "门洞南220墙段仅饰面，不设储物",
+      "status": "概念；固定、电气、防夹及防坠待现场，不计收纳"
     }
   }
 }

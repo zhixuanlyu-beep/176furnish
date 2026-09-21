@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="930" viewBox="0 0 1440 930" data-comparison="layout" data-layout-sha256="43d05041bb114d46940afd5bd437956f020de4da9d7da26662963cc46629ba45">
+<rect width="1440" height="930" fill="#fbfaf5"/>
+<text x="30" y="40" font-family="Microsoft YaHei,sans-serif" font-size="25" fill="#233e38">R10.5 候选比较 · 少改动组合 · 4人组</text>
+<text x="30" y="85" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#233e38">当前正式基线</text>
+<defs><clipPath id="panel0"><rect x="30" y="115" width="640.0" height="452.8301886792453"/></clipPath></defs><g clip-path="url(#panel0)">
+<rect x="650.0754716981132" y="122.42641509433962" width="14.49056603773585" height="244.52830188679246" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="210.52830188679246" y="115.1811320754717" width="454.0377358490566" height="14.49056603773585" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="279.35849056603774" y="352.46415094339625" width="255.39622641509433" height="7.245283018867925" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="625.9245283018868" y="352.46415094339625" width="24.150943396226417" height="7.245283018867925" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="210.52830188679246" y="122.42647547169813" width="14.49056603773585" height="230.0376754716981" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="490.4377358490566" y="359.70943396226414" width="14.49056603773585" height="45.10188679245283" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="490.4377358490566" y="498.39622641509436" width="14.49056603773585" height="60.739622641509435" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="281.7735849056604" y="359.70943396226414" width="7.245283018867925" height="122.56603773584905" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="281.7735849056604" y="536.6150943396226" width="7.245283018867925" height="22.52075471698113" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="557.8792452830189" y="559.1358490566038" width="7.245283018867925" height="10.867924528301886" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="490.4377358490566" y="566.3811320754717" width="7.245283018867925" height="88.99622641509434" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="346.9811320754717" y="566.3811320754717" width="7.245283018867925" height="88.99622641509434" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="196.03773584905662" y="559.1358490566038" width="294.4" height="7.245283018867925" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="196.03773584905662" y="566.3811320754717" width="7.245283018867925" height="88.99622641509434" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="30.0" y="345.2188679245283" width="195.0188679245283" height="14.49056603773585" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="30.0" y="359.70943396226414" width="14.49056603773585" height="206.67169811320755" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="327.66037735849056" y="122.42641509433962" width="7.245283018867925" height="39.84905660377358" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="327.66037735849056" y="208.1622641509434" width="7.245283018867925" height="13.283018867924529" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="225.0188679245283" y="214.2" width="102.64150943396227" height="7.245283018867925" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="44.490566037735846" y="559.1358490566038" width="1.8113207547169812" height="7.245283018867925" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="100.64150943396227" y="559.1358490566038" width="4.830188679245283" height="7.245283018867925" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="474.9811320754717" y="152.61509433962266" width="108.67924528301887" height="120.75471698113208" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="477.9811320754717" y="167.61509433962266" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">主卧床</text>
+<rect x="295.0566037735849" y="365.74716981132076" width="120.75471698113208" height="72.45283018867924" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="298.0566037735849" y="380.74716981132076" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">B床</text>
+<rect x="325.24528301886795" y="522.9094339622641" width="90.56603773584905" height="36.22641509433962" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="328.24528301886795" y="537.9094339622641" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">B衣柜</text>
+<rect x="112.71698113207547" y="359.70943396226414" width="102.64150943396227" height="42.264150943396224" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="115.71698113207547" y="374.70943396226414" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">书桌</text>
+<rect x="179.1320754716981" y="398.9547169811321" width="30.18867924528302" height="30.18867924528302" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="182.1320754716981" y="413.9547169811321" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">书椅</text>
+<rect x="44.490566037735846" y="407.8301886792453" width="39.24528301886792" height="60.37735849056604" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="47.490566037735846" y="422.8301886792453" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">大件柜</text>
+<rect x="46.301886792452834" y="542.2301886792452" width="54.339622641509436" height="24.150943396226417" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="49.301886792452834" y="557.2301886792452" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">鞋柜</text>
+<rect x="354.22641509433964" y="566.3811320754717" width="41.056603773584904" height="36.22641509433962" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="357.22641509433964" y="581.3811320754717" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">灶台</text>
+<rect x="395.2830188679245" y="566.3811320754717" width="48.301886792452834" height="36.22641509433962" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="398.2830188679245" y="581.3811320754717" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">备菜柜</text>
+<rect x="443.5849056603774" y="566.3811320754717" width="46.85283018867925" height="36.22641509433962" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="446.5849056603774" y="581.3811320754717" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">主槽柜</text>
+<rect x="282.37735849056605" y="131.30188679245282" width="42.264150943396224" height="25.962264150943398" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="285.37735849056605" y="146.30188679245282" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">主卫洗手盆</text>
+<rect x="233.47169811320754" y="136.1320754716981" width="24.150943396226417" height="39.24528301886792" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<rect x="203.28301886792454" y="566.3811320754717" width="54.339622641509436" height="81.75094339622642" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="206.28301886792454" y="581.3811320754717" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">客卫淋浴</text>
+<rect x="44.490566037735846" y="468.20754716981133" width="27.169811320754718" height="71.00377358490566" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="47.490566037735846" y="483.20754716981133" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">浅柜</text>
+<rect x="225.0188679245283" y="221.44528301886794" width="102.64150943396227" height="36.22641509433962" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="228.0188679245283" y="236.44528301886794" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">主卧南柜</text>
+<rect x="417.98490566037736" y="522.9094339622641" width="72.45283018867924" height="36.22641509433962" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="420.98490566037736" y="537.9094339622641" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">儿童书桌</text>
+<rect x="454.211320754717" y="519.8905660377359" width="30.18867924528302" height="30.18867924528302" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="457.211320754717" y="534.8905660377359" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">儿童书椅</text>
+<rect x="126.0" y="425.9433962264151" width="45.283018867924525" height="51.320754716981135" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="129.0" y="440.9433962264151" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">阅读单椅</text>
+<rect x="90.37735849056604" y="479.07547169811323" width="21.132075471698112" height="21.132075471698112" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<rect x="446.60377358490564" y="152.61509433962266" width="21.132075471698112" height="21.132075471698112" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<rect x="590.9056603773585" y="152.61509433962266" width="21.132075471698112" height="21.132075471698112" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<rect x="334.9056603773585" y="129.67169811320755" width="36.22641509433962" height="32.60377358490566" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="337.9056603773585" y="144.67169811320755" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">主卧窄柜</text>
+<rect x="327.66037735849056" y="221.44528301886794" width="7.245283018867925" height="36.22641509433962" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<rect x="276.64150943396226" y="308.2377358490566" width="2.1132075471698113" height="48.905660377358494" fill="#f5d3ad" fill-opacity="0.6" stroke="#b36b36" stroke-dasharray="0"/>
+<rect x="289.77358490566036" y="203.33207547169812" width="40.45283018867924" height="2.1132075471698113" fill="#f5d3ad" fill-opacity="0.6" stroke="#b36b36" stroke-dasharray="0"/>
+<rect x="235.43396226415095" y="531.7849056603774" width="48.905660377358494" height="2.1132075471698113" fill="#f5d3ad" fill-opacity="0.6" stroke="#b36b36" stroke-dasharray="0"/>
+<rect x="105.9245283018868" y="505.4" width="1.509433962264151" height="52.83018867924528" fill="#f5d3ad" fill-opacity="0.6" stroke="#b36b36" stroke-dasharray="0"/>
+<rect x="194.0754716981132" y="523.211320754717" width="1.509433962264151" height="35.0188679245283" fill="#f5d3ad" fill-opacity="0.6" stroke="#b36b36" stroke-dasharray="0"/>
+<rect x="448.1735849056604" y="486.68301886792455" width="42.264150943396224" height="36.22641509433962" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="454.211320754717" y="489.70188679245285" width="30.18867924528302" height="30.18867924528302" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="355.4339622641509" y="441.2188679245283" width="54.339622641509436" height="54.339622641509436" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="454.211320754717" y="414.23018867924526" width="36.22641509433962" height="66.41509433962264" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="92.79245283018868" y="425.9433962264151" width="33.20754716981132" height="51.320754716981135" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="179.1320754716981" y="429.1433962264151" width="30.18867924528302" height="30.18867924528302" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="325.24528301886795" y="468.5698113207547" width="90.56603773584905" height="54.339622641509436" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="295.0566037735849" y="438.2" width="120.75471698113208" height="39.24528301886792" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="71.66037735849056" y="503.70943396226414" width="36.22641509433962" height="35.50188679245283" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="71.66037735849056" y="468.20754716981133" width="36.22641509433962" height="35.50188679245283" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="83.73584905660377" y="407.8301886792453" width="36.22641509433962" height="60.37735849056604" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="92.79245283018868" y="425.9433962264151" width="33.20754716981132" height="51.320754716981135" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="179.1320754716981" y="429.1433962264151" width="30.18867924528302" height="30.18867924528302" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="225.0188679245283" y="257.6716981132075" width="102.64150943396227" height="36.22641509433962" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<text x="228.0188679245283" y="272.6716981132075" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">取衣600</text>
+<rect x="371.1320754716981" y="129.67169811320755" width="36.22641509433962" height="32.60377358490566" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<text x="374.1320754716981" y="144.67169811320755" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">取衣600</text>
+<polyline points="522.0754716981132,678.0188679245283 262.4528301886793,678.0188679245283 262.4528301886793,718.7735849056604 93.39622641509433,718.7735849056604 93.39622641509433,591.9811320754717 132.64150943396226,591.9811320754717 132.64150943396226,501.41509433962267 250.37735849056605,501.41509433962267 250.37735849056605,284.0566037735849 301.6981132075472,290.09433962264154" fill="none" stroke="#467896" stroke-width="2"/>
+</g>
+<path d="M 30.0 591.8301886792453 h 60.37735849056604" stroke="#233e38" stroke-width="3"/>
+<text x="30.0" y="613.8301886792453" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#233e38">1000 mm · X东 / Y北</text>
+<text x="740" y="85" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#233e38">独立候选 · 未采用</text>
+<defs><clipPath id="panel1"><rect x="740" y="115" width="640.0" height="452.8301886792453"/></clipPath></defs><g clip-path="url(#panel1)">
+<rect x="1360.0754716981132" y="122.42641509433962" width="14.49056603773585" height="244.52830188679246" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="920.5283018867924" y="115.1811320754717" width="454.0377358490566" height="14.49056603773585" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="989.3584905660377" y="352.46415094339625" width="255.39622641509433" height="7.245283018867925" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="1335.9245283018868" y="352.46415094339625" width="24.150943396226417" height="7.245283018867925" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="920.5283018867924" y="122.42647547169813" width="14.49056603773585" height="230.0376754716981" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="1200.4377358490565" y="359.70943396226414" width="14.49056603773585" height="45.10188679245283" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="1200.4377358490565" y="498.39622641509436" width="14.49056603773585" height="60.739622641509435" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="991.7735849056604" y="359.70943396226414" width="7.245283018867925" height="122.56603773584905" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="991.7735849056604" y="536.6150943396226" width="7.245283018867925" height="22.52075471698113" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="1267.879245283019" y="559.1358490566038" width="7.245283018867925" height="10.867924528301886" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="1200.4377358490565" y="566.3811320754717" width="7.245283018867925" height="88.99622641509434" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="1056.9811320754716" y="566.3811320754717" width="7.245283018867925" height="88.99622641509434" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="906.0377358490566" y="559.1358490566038" width="294.4" height="7.245283018867925" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="906.0377358490566" y="566.3811320754717" width="7.245283018867925" height="88.99622641509434" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="740.0" y="345.2188679245283" width="195.0188679245283" height="14.49056603773585" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="740.0" y="359.70943396226414" width="14.49056603773585" height="206.67169811320755" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="1037.6603773584907" y="122.42641509433962" width="7.245283018867925" height="39.84905660377358" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="1037.6603773584907" y="208.1622641509434" width="7.245283018867925" height="13.283018867924529" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="935.0188679245283" y="214.2" width="102.64150943396227" height="7.245283018867925" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="754.4905660377359" y="559.1358490566038" width="1.8113207547169812" height="7.245283018867925" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="810.6415094339623" y="559.1358490566038" width="4.830188679245283" height="7.245283018867925" fill="#8b928c" fill-opacity="0.6" stroke="#626962" stroke-dasharray="0"/>
+<rect x="1184.9811320754716" y="152.61509433962266" width="108.67924528301887" height="120.75471698113208" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="1187.9811320754716" y="167.61509433962266" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">主卧床</text>
+<rect x="1005.0566037735849" y="365.74716981132076" width="120.75471698113208" height="72.45283018867924" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="1008.0566037735849" y="380.74716981132076" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">B床</text>
+<rect x="1035.245283018868" y="522.9094339622641" width="90.56603773584905" height="36.22641509433962" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="1038.245283018868" y="537.9094339622641" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">B衣柜</text>
+<rect x="822.7169811320755" y="359.70943396226414" width="102.64150943396227" height="42.264150943396224" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="825.7169811320755" y="374.70943396226414" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">书桌</text>
+<rect x="889.132075471698" y="398.9547169811321" width="30.18867924528302" height="30.18867924528302" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="892.132075471698" y="413.9547169811321" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">书椅</text>
+<rect x="754.4905660377359" y="407.8301886792453" width="39.24528301886792" height="60.37735849056604" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="757.4905660377359" y="422.8301886792453" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">大件柜</text>
+<rect x="756.3018867924528" y="542.2301886792452" width="54.339622641509436" height="24.150943396226417" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="759.3018867924528" y="557.2301886792452" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">鞋柜</text>
+<rect x="1064.2264150943397" y="566.3811320754717" width="41.056603773584904" height="36.22641509433962" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="1067.2264150943397" y="581.3811320754717" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">灶台</text>
+<rect x="1105.2830188679245" y="566.3811320754717" width="48.301886792452834" height="36.22641509433962" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="1108.2830188679245" y="581.3811320754717" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">备菜柜</text>
+<rect x="1153.5849056603774" y="566.3811320754717" width="46.85283018867925" height="36.22641509433962" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="1156.5849056603774" y="581.3811320754717" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">主槽柜</text>
+<rect x="992.377358490566" y="131.30188679245282" width="42.264150943396224" height="25.962264150943398" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="995.377358490566" y="146.30188679245282" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">主卫洗手盆</text>
+<rect x="943.4716981132076" y="136.1320754716981" width="24.150943396226417" height="39.24528301886792" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<rect x="913.2830188679245" y="566.3811320754717" width="54.339622641509436" height="81.75094339622642" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="916.2830188679245" y="581.3811320754717" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">客卫淋浴</text>
+<rect x="754.4905660377359" y="468.20754716981133" width="27.169811320754718" height="71.00377358490566" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="757.4905660377359" y="483.20754716981133" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">浅柜</text>
+<rect x="1014.7169811320755" y="316.2377358490566" width="102.64150943396227" height="36.22641509433962" fill="#ecc098" fill-opacity="0.6" stroke="#a15b2e" stroke-dasharray="0"/>
+<text x="1017.7169811320755" y="331.2377358490566" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">主卧南柜</text>
+<rect x="1127.9849056603773" y="522.9094339622641" width="72.45283018867924" height="36.22641509433962" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="1130.9849056603773" y="537.9094339622641" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">儿童书桌</text>
+<rect x="1164.211320754717" y="519.8905660377359" width="30.18867924528302" height="30.18867924528302" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="1167.211320754717" y="534.8905660377359" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">儿童书椅</text>
+<rect x="836.0" y="425.9433962264151" width="45.283018867924525" height="51.320754716981135" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="839.0" y="440.9433962264151" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">阅读单椅</text>
+<rect x="817.8867924528302" y="477.6264150943396" width="21.132075471698112" height="21.132075471698112" fill="#ecc098" fill-opacity="0.6" stroke="#a15b2e" stroke-dasharray="0"/>
+<rect x="1156.6037735849056" y="152.61509433962266" width="21.132075471698112" height="21.132075471698112" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<rect x="1300.9056603773583" y="152.61509433962266" width="21.132075471698112" height="21.132075471698112" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<rect x="1044.9056603773586" y="129.67169811320755" width="36.22641509433962" height="32.60377358490566" fill="#c8ddd0" fill-opacity="0.6" stroke="#34735e" stroke-dasharray="0"/>
+<text x="1047.9056603773586" y="144.67169811320755" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">主卧窄柜</text>
+<rect x="986.6415094339623" y="308.2377358490566" width="2.1132075471698113" height="48.905660377358494" fill="#f5d3ad" fill-opacity="0.6" stroke="#b36b36" stroke-dasharray="0"/>
+<rect x="999.7735849056603" y="203.33207547169812" width="40.45283018867924" height="2.1132075471698113" fill="#f5d3ad" fill-opacity="0.6" stroke="#b36b36" stroke-dasharray="0"/>
+<rect x="945.433962264151" y="531.7849056603774" width="48.905660377358494" height="2.1132075471698113" fill="#f5d3ad" fill-opacity="0.6" stroke="#b36b36" stroke-dasharray="0"/>
+<rect x="815.9245283018868" y="505.4" width="1.509433962264151" height="52.83018867924528" fill="#f5d3ad" fill-opacity="0.6" stroke="#b36b36" stroke-dasharray="0"/>
+<rect x="904.0754716981132" y="523.211320754717" width="1.509433962264151" height="35.0188679245283" fill="#f5d3ad" fill-opacity="0.6" stroke="#b36b36" stroke-dasharray="0"/>
+<rect x="1158.1735849056604" y="486.68301886792455" width="42.264150943396224" height="36.22641509433962" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="1164.211320754717" y="489.70188679245285" width="30.18867924528302" height="30.18867924528302" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="1065.433962264151" y="441.2188679245283" width="54.339622641509436" height="54.339622641509436" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="1164.211320754717" y="414.23018867924526" width="36.22641509433962" height="66.41509433962264" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="802.7924528301887" y="425.9433962264151" width="33.20754716981132" height="51.320754716981135" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="889.132075471698" y="429.1433962264151" width="30.18867924528302" height="30.18867924528302" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="1035.245283018868" y="468.5698113207547" width="90.56603773584905" height="54.339622641509436" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="1005.0566037735849" y="438.2" width="120.75471698113208" height="39.24528301886792" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="781.6603773584906" y="503.70943396226414" width="36.22641509433962" height="35.50188679245283" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="781.6603773584906" y="468.20754716981133" width="36.22641509433962" height="35.50188679245283" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="793.7358490566038" y="407.8301886792453" width="36.22641509433962" height="60.37735849056604" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="802.7924528301887" y="425.9433962264151" width="33.20754716981132" height="51.320754716981135" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="889.132075471698" y="429.1433962264151" width="30.18867924528302" height="30.18867924528302" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<rect x="1014.7169811320755" y="280.01132075471696" width="102.64150943396227" height="36.22641509433962" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<text x="1017.7169811320755" y="295.01132075471696" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">取衣600</text>
+<rect x="1081.132075471698" y="129.67169811320755" width="36.22641509433962" height="32.60377358490566" fill="none" fill-opacity="0.6" stroke="#b6473b" stroke-dasharray="4"/>
+<text x="1084.132075471698" y="144.67169811320755" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#233e38">取衣600</text>
+<polyline points="1232.0754716981132,678.0188679245283 1108.301886792453,678.0188679245283 1108.301886792453,677.4150943396227 896.377358490566,677.4150943396227 896.377358490566,674.0943396226415 887.3207547169811,674.0943396226415 887.3207547169811,585.0981132075472 884.6037735849056,585.0981132075472 884.6037735849056,549.1735849056604 882.3396226415094,549.1735849056604 882.3396226415094,500.99245283018865 900.0,500.99245283018865 900.0,486.68301886792455 932.7547169811321,486.68301886792455 932.7547169811321,447.86037735849055 944.0754716981132,447.86037735849055 944.0754716981132,378.42641509433963 956.4528301886793,378.42641509433963 956.4528301886793,326.50188679245286 964.9056603773585,326.50188679245286 964.9056603773585,290.72830188679245 967.9245283018868,290.72830188679245 967.9245283018868,289.5207547169812 1026.188679245283,289.5207547169812 1026.188679245283,290.72830188679245 1046.7169811320755,290.72830188679245 1046.7169811320755,292.0867924528302 1066.0377358490566,292.0867924528302 1066.0377358490566,297.5207547169812" fill="none" stroke="#467896" stroke-width="2"/>
+</g>
+<path d="M 740.0 591.8301886792453 h 60.37735849056604" stroke="#233e38" stroke-width="3"/>
+<text x="740.0" y="613.8301886792453" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#233e38">1000 mm · X东 / Y北</text>
+<text x="30" y="850" font-family="Microsoft YaHei,sans-serif" font-size="16" fill="#233e38">橙色为候选变动；红虚线为操作包络；蓝线为620路线。两栏同尺度；未通过项见报告。</text>
+<text x="30" y="880" font-family="Microsoft YaHei,sans-serif" font-size="16" fill="#233e38">门板/把手按1°采样；现场结构、设备、排水及新风未知。概念比较不等于施工通过。</text>
+</svg>

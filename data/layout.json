@@ -591,16 +591,17 @@
         100
       ],
       "mattress_top_mm": 550,
-      "status": "床垫尺寸已分列；等宽无外伸床架仅概念，真实外尺寸待选型；另表复算外伸敏感性"
+      "status": "床垫尺寸已分列；等宽无外伸床架仅概念，真实外尺寸待选型；另表复算外伸敏感性",
+      "head_direction": "north"
     },
     "bedB": {
       "kind": "bed",
       "room": "Bedroom_B",
       "box": [
-        2140.0,
-        4047.0,
-        1200.0,
-        2000.0
+        740,
+        4847,
+        2000,
+        1200
       ],
       "height": 1050,
       "z": 0,
@@ -617,7 +618,8 @@
         100
       ],
       "mattress_top_mm": 550,
-      "status": "床垫尺寸已分列；等宽无外伸床架仅概念，真实外尺寸待选型；另表复算外伸敏感性"
+      "status": "床垫尺寸已分列；等宽无外伸床架仅概念，真实外尺寸待选型；另表复算外伸敏感性",
+      "head_direction": "west"
     },
     "bedD": {
       "kind": "bed",
@@ -643,17 +645,18 @@
         100
       ],
       "mattress_top_mm": 550,
-      "status": "床垫尺寸已分列；等宽无外伸床架仅概念，真实外尺寸待选型；另表复算外伸敏感性"
+      "status": "床垫尺寸已分列；等宽无外伸床架仅概念，真实外尺寸待选型；另表复算外伸敏感性",
+      "head_direction": "north"
     },
     "wardrobeB": {
       "kind": "sliding_wardrobe",
       "room": "Bedroom_B",
-      "front": "east",
+      "front": "north",
       "box": [
-        640.0,
-        4547.0,
-        600.0,
-        1500.0
+        1240,
+        2844,
+        1500,
+        600
       ],
       "height": 2400,
       "z": 0,
@@ -1256,7 +1259,7 @@
       "box": [
         -420,
         7837,
-        3200,
+        1700,
         600
       ],
       "height": 2400,
@@ -1264,11 +1267,21 @@
       "room": "Bedroom_A",
       "kind": "wardrobe",
       "front": "south",
-      "modules": 4,
-      "module_width": 800,
+      "modules": [
+        {
+          "width": 850,
+          "function": "double_short",
+          "label": "双层短衣"
+        },
+        {
+          "width": 850,
+          "function": "long",
+          "label": "长衣"
+        }
+      ],
       "side_panel": 18,
-      "door_leaf_width": 400,
-      "drawer_travel": 450,
+      "door_leaf_width": 425,
+      "drawer_travel": 0,
       "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸"
     },
     "child_desk": {
@@ -1347,7 +1360,7 @@
       "room": "Bedroom_A",
       "kind": "table",
       "box": [
-        3370,
+        3250,
         9227,
         350,
         350
@@ -1362,7 +1375,7 @@
       "room": "Bedroom_A",
       "kind": "table",
       "box": [
-        5520,
+        5640,
         9227,
         350,
         350
@@ -1386,6 +1399,44 @@
       "z": 650,
       "status": "床头北侧壁面薄搁板，保持柜前900及床西主要通路",
       "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸"
+    },
+    "master_narrow": {
+      "kind": "wardrobe",
+      "room": "Bedroom_A",
+      "box": [
+        1400,
+        9417,
+        600,
+        540
+      ],
+      "height": 2400,
+      "z": 0,
+      "front": "east",
+      "side_panel": 18,
+      "door_leaf_width": 270,
+      "drawer_travel": 450,
+      "modules": [
+        {
+          "width": 540,
+          "function": "drawers",
+          "label": "三抽屉／上部叠放"
+        }
+      ],
+      "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸"
+    },
+    "master_filler": {
+      "kind": "cabinet",
+      "room": "Bedroom_A",
+      "box": [
+        1280,
+        7837,
+        120,
+        600
+      ],
+      "height": 2400,
+      "z": 0,
+      "front": "south",
+      "status": "统一饰面收口，不计收纳容量"
     }
   },
   "doors": {
@@ -1709,17 +1760,11 @@
       "full_open_removal_mm": null
     }
   },
-  "wardrobe_modules": [
-    "短衣双层",
-    "短衣双层",
-    "长衣",
-    "抽屉／层板"
-  ],
   "concept_assumptions": [
     "所有设备为概念占位，不能用于柜体下单。",
     "主卫洁具、排污、排风位置及墙体可改性待现场核实。",
     "全屋唯一淋浴位于客卫；保留900×1354mm概念占位，不宣称已满足舒适或无障碍要求。",
-    "柜内净宽总计3056mm；三个挂衣模块净宽合计2292mm，双层短衣另计挂杆长度。",
+    "主卧分段柜净宽2132、挂衣模块净宽1628、概念挂杆2442mm；较调整前3056／2292／3820减少，非等容量替换。",
     "R10.5二维与三维模型已同步；本轮未生成渲染，渲染质量未验收。",
     "900mm嵌入柜仅在原1010mm短墙可改、门框有独立可靠固定的条件下成立。",
     "家庭厅1500mm子母门、北桌、西侧大件柜、A/B门位不变。",
@@ -1868,11 +1913,11 @@
       ],
       [
         0,
-        3700
+        3760
       ],
       [
         1000,
-        3700
+        3760
       ]
     ]
   },
@@ -1927,14 +1972,14 @@
       "浅柜北段低层300–900：儿童常用书"
     ],
     "Bedroom_A": [
-      "双侧床头置物，壁灯和充电沿床头墙布置",
-      "入口衣柜西一模块下层：脏衣篮",
-      "东侧换铰内开，门框开关五金待核"
+      "主卧南柜两850模块：双层短衣与长衣均衡分配；门北窄柜三抽屉及上叠放",
+      "柜背、端面、120收口及门南220墙段统一饰面，不跨门洞封柜；接受容量减少",
+      "床位不动；两床头几分别外移120，灯具充电随动；床架外伸100尚余20概念间隔"
     ],
     "Bedroom_B": [
-      "东南南墙1200×600可调桌，书椅面南",
-      "书包挂东墙桌上侧；玩具在桌下西段低格",
-      "衣柜下部300–900常用衣物；床尾中央活动；窗帘操作与坐人拉椅错时"
+      "床头向西，南侧照护，北侧不作通路；西墙120深700长搁板底高1100",
+      "衣柜南墙1500×600朝北，柜桌36缝收口；1200×600书桌不动",
+      "床前活动、取衣与照护错时；三种书椅状态到窗及床架外伸另表核验"
     ],
     "Bedroom_D": [
       "床头局部置物、充电及壁灯",
@@ -2003,11 +2048,11 @@
       "room": "Bedroom_B",
       "box": [
         1740,
-        2844,
+        3897,
         900,
         900
       ],
-      "state": "床尾活动",
+      "state": "床前活动，与照护错时",
       "owner": null
     },
     "child_bay_access": {
@@ -2213,9 +2258,9 @@
       "room": "Bedroom_B",
       "box": [
         1240,
-        4547,
-        900,
-        1500
+        3444,
+        1500,
+        900
       ],
       "state": "移门取衣",
       "owner": "wardrobeB"
@@ -2252,6 +2297,28 @@
       ],
       "state": "东侧上下床",
       "owner": "bedA"
+    },
+    "B_care": {
+      "room": "Bedroom_B",
+      "box": [
+        740,
+        4197,
+        2000,
+        650
+      ],
+      "state": "南侧照护，与活动取衣错时",
+      "owner": "bedB"
+    },
+    "A_narrow_access": {
+      "room": "Bedroom_A",
+      "box": [
+        2450,
+        9417,
+        600,
+        540
+      ],
+      "state": "窄柜抽屉前站人",
+      "owner": "master_narrow"
     }
   },
   "workflow_routes": {
@@ -2289,23 +2356,15 @@
       "points": [
         [
           1000,
-          3700
+          3800
         ],
         [
-          1740,
-          3700
+          1700,
+          3800
         ],
         [
-          1740,
-          4300
-        ],
-        [
-          1740,
-          3700
-        ],
-        [
-          2350,
-          3700
+          1700,
+          4472
         ]
       ],
       "states": [
@@ -2464,8 +2523,8 @@
           7400
         ],
         [
-          2000,
-          7400
+          850,
+          7300
         ]
       ],
       "states": [
@@ -2567,12 +2626,20 @@
       ],
       "points": [
         [
-          1740,
-          3770.5
+          1000,
+          3800
         ],
         [
-          3650,
-          3770.5
+          1700,
+          3800
+        ],
+        [
+          1700,
+          4472
+        ],
+        [
+          3500,
+          4472
         ],
         [
           3650,
@@ -2583,7 +2650,7 @@
         "child_seated",
         "child_pull"
       ],
-      "required_state": "书椅正常归入桌下且无人就座；帘操作与坐人拉椅错时"
+      "required_state": "三种书椅状态分别核验；照护、活动、取衣错时"
     }
   },
   "accessories": {
@@ -2603,7 +2670,7 @@
     "A_west_charge": {
       "room": "Bedroom_A",
       "box": [
-        3470,
+        3350,
         9837,
         100,
         40
@@ -2616,7 +2683,7 @@
     "A_west_light": {
       "room": "Bedroom_A",
       "box": [
-        3470,
+        3350,
         9837,
         100,
         40
@@ -2629,7 +2696,7 @@
     "A_east_charge": {
       "room": "Bedroom_A",
       "box": [
-        5650,
+        5770,
         9837,
         100,
         40
@@ -2642,7 +2709,7 @@
     "A_east_light": {
       "room": "Bedroom_A",
       "box": [
-        5650,
+        5770,
         9837,
         100,
         40
@@ -2676,19 +2743,6 @@
       "z": 1200,
       "height": 180,
       "label": "床头阅读壁灯",
-      "status": "壁面或柜内分区概念；固定与电气待核"
-    },
-    "A_dirty_linen": {
-      "room": "Bedroom_A",
-      "box": [
-        -350,
-        7930,
-        600,
-        400
-      ],
-      "z": 120,
-      "height": 550,
-      "label": "衣柜西模块内脏衣篮",
       "status": "壁面或柜内分区概念；固定与电气待核"
     },
     "child_bag": {
@@ -2794,6 +2848,71 @@
       "height": 500,
       "label": "洗涤剂壁柜",
       "status": "壁面或柜内分区概念；固定与电气待核"
+    },
+    "B_head_shelf": {
+      "room": "Bedroom_B",
+      "box": [
+        640,
+        5097,
+        120,
+        700
+      ],
+      "z": 1100,
+      "height": 40,
+      "label": "西墙床头壁挂置物板",
+      "status": "概念；固定、电气、防夹及防坠待现场，不计收纳"
+    },
+    "B_charge": {
+      "room": "Bedroom_B",
+      "box": [
+        640,
+        5197,
+        40,
+        100
+      ],
+      "z": 1250,
+      "height": 80,
+      "label": "床头充电插座",
+      "status": "概念；固定、电气、防夹及防坠待现场，不计收纳"
+    },
+    "B_light": {
+      "room": "Bedroom_B",
+      "box": [
+        640,
+        5497,
+        40,
+        100
+      ],
+      "z": 1450,
+      "height": 180,
+      "label": "床头阅读壁灯",
+      "status": "概念；固定、电气、防夹及防坠待现场，不计收纳"
+    },
+    "B_desk_filler": {
+      "room": "Bedroom_B",
+      "box": [
+        2740,
+        2844,
+        36,
+        600
+      ],
+      "z": 0,
+      "height": 750,
+      "label": "柜桌36缝统一收口",
+      "status": "概念；固定、电气、防夹及防坠待现场，不计收纳"
+    },
+    "A_bath_finish": {
+      "room": "Bedroom_A",
+      "box": [
+        1400,
+        8437,
+        18,
+        220
+      ],
+      "z": 0,
+      "height": 2400,
+      "label": "门洞南220墙段仅饰面，不设储物",
+      "status": "概念；固定、电气、防夹及防坠待现场，不计收纳"
     }
   },
   "household": {
@@ -3020,5 +3139,1319 @@
       "water": "无",
       "note": "不在活动门板上；原开关线路迁改现场核实"
     }
-  ]
+  ],
+  "bedroom_study": {
+    "status": "当前采用儿童床转向及主卧分段柜；调整前与失败候选仅供比较",
+    "baseline_furniture": {
+      "bedA": [
+        3720.0,
+        7577.0,
+        1800.0,
+        2000.0
+      ],
+      "bedB": [
+        740,
+        4847,
+        2000,
+        1200
+      ],
+      "bedD": [
+        976.0,
+        -5262.0,
+        1500.0,
+        2000.0
+      ],
+      "wardrobeB": [
+        1240,
+        2844,
+        1500,
+        600
+      ],
+      "wardrobeD": [
+        3376.0,
+        -5750.0,
+        600.0,
+        2400.0
+      ],
+      "sofa": [
+        -4072.0,
+        -3550.0,
+        950.0,
+        2700.0
+      ],
+      "screen": [
+        -1200.0,
+        -3200.0,
+        80.0,
+        2450.0
+      ],
+      "desk": [
+        -2280.0,
+        5447.0,
+        1700.0,
+        700.0
+      ],
+      "study_chair": [
+        -1180.0,
+        4997.0,
+        500.0,
+        500.0
+      ],
+      "study_storage": [
+        -3410.0,
+        4350.0,
+        650.0,
+        1000.0
+      ],
+      "shoe": [
+        -3380,
+        2724,
+        900,
+        400
+      ],
+      "fridge": [
+        2500,
+        -2998.0,
+        975.0,
+        750.0
+      ],
+      "tower": [
+        1900,
+        -2998.0,
+        600.0,
+        600.0
+      ],
+      "coffee": [
+        100,
+        -2998.0,
+        1800.0,
+        600.0
+      ],
+      "island": [
+        2300,
+        -975,
+        1600,
+        750
+      ],
+      "table4": [
+        700.0,
+        -900.0,
+        1600.0,
+        750.0
+      ],
+      "chair4_0": [
+        850.0,
+        -300.0,
+        500.0,
+        450.0
+      ],
+      "chair4_1": [
+        1650.0,
+        -300.0,
+        500.0,
+        450.0
+      ],
+      "chair4_2": [
+        850.0,
+        -1200.0,
+        500.0,
+        450.0
+      ],
+      "chair4_3": [
+        1650.0,
+        -1200.0,
+        500.0,
+        450.0
+      ],
+      "table6": [
+        500.0,
+        -900.0,
+        1800.0,
+        750.0
+      ],
+      "chair6_0": [
+        550.0,
+        -300.0,
+        500.0,
+        450.0
+      ],
+      "chair6_1": [
+        1150.0,
+        -300.0,
+        500.0,
+        450.0
+      ],
+      "chair6_2": [
+        1750.0,
+        -300.0,
+        500.0,
+        450.0
+      ],
+      "chair6_3": [
+        550.0,
+        -1200.0,
+        500.0,
+        450.0
+      ],
+      "chair6_4": [
+        1150.0,
+        -1200.0,
+        500.0,
+        450.0
+      ],
+      "chair6_5": [
+        1750.0,
+        -1200.0,
+        500.0,
+        450.0
+      ],
+      "hob": [
+        1720.0,
+        2124.0,
+        680.0,
+        600.0
+      ],
+      "prep": [
+        2400.0,
+        2124.0,
+        800.0,
+        600.0
+      ],
+      "sink": [
+        3200.0,
+        2124.0,
+        776.0,
+        600.0
+      ],
+      "Bath_A_basin": [
+        530,
+        9500,
+        700,
+        430
+      ],
+      "Bath_A_wc": [
+        -280,
+        9200,
+        400,
+        650
+      ],
+      "Bath_Public_basin": [
+        1170,
+        1400,
+        430,
+        600
+      ],
+      "Bath_Public_wc": [
+        450,
+        2024,
+        400,
+        650
+      ],
+      "shower_public": [
+        -780,
+        1370,
+        900,
+        1354
+      ],
+      "laundry": [
+        4216.0,
+        1840.0,
+        750.0,
+        650.0
+      ],
+      "study_shallow": [
+        -3410,
+        3174,
+        450,
+        1176
+      ],
+      "side_table": [
+        -3980.0,
+        -4120.0,
+        450.0,
+        450.0
+      ],
+      "lounge_chair": [
+        -2100.0,
+        -4750,
+        800.0,
+        850.0
+      ],
+      "floor_lamp": [
+        -3700.0,
+        -4600.0,
+        350.0,
+        350.0
+      ],
+      "entry_wardrobe": [
+        -420,
+        7837,
+        1700,
+        600
+      ],
+      "child_desk": [
+        2776,
+        2844,
+        1200,
+        600
+      ],
+      "child_chair": [
+        3376,
+        2994,
+        500,
+        500
+      ],
+      "family_reading_chair": [
+        -2060,
+        4200,
+        750,
+        850
+      ],
+      "family_side_table": [
+        -2650,
+        3820,
+        350,
+        350
+      ],
+      "A_bedside_west": [
+        3250,
+        9227,
+        350,
+        350
+      ],
+      "A_bedside_east": [
+        5640,
+        9227,
+        350,
+        350
+      ],
+      "D_bedside": [
+        1040,
+        -3258,
+        400,
+        120
+      ],
+      "master_narrow": [
+        1400,
+        9417,
+        600,
+        540
+      ],
+      "master_filler": [
+        1280,
+        7837,
+        120,
+        600
+      ]
+    },
+    "candidates": {
+      "B_combined": {
+        "room": "B",
+        "label": "床转90度＋衣柜南墙",
+        "overrides": {
+          "bedB": {
+            "box": [
+              740,
+              4847,
+              2000,
+              1200
+            ],
+            "head_direction": "west"
+          },
+          "wardrobeB": {
+            "box": [
+              1240,
+              2844,
+              1500,
+              600
+            ],
+            "front": "north"
+          }
+        },
+        "basis": "before"
+      },
+      "A_shift": {
+        "room": "A",
+        "label": "同向北移280",
+        "overrides": {
+          "bedA": {
+            "box": [
+              3720,
+              7857,
+              1800,
+              2000
+            ]
+          }
+        },
+        "basis": "before"
+      },
+      "A_rotate": {
+        "room": "A",
+        "label": "床头东向、柜保持",
+        "overrides": {
+          "bedA": {
+            "box": [
+              4520,
+              7500,
+              2000,
+              1800
+            ],
+            "head_direction": "east"
+          }
+        },
+        "basis": "before"
+      },
+      "A_wardrobe": {
+        "room": "A",
+        "label": "衣柜换东墙",
+        "overrides": {
+          "entry_wardrobe": {
+            "box": [
+              6020,
+              6657,
+              600,
+              3200
+            ],
+            "front": "west"
+          }
+        },
+        "basis": "before"
+      },
+      "B_shift": {
+        "room": "B",
+        "label": "同向西移600",
+        "overrides": {
+          "bedB": {
+            "box": [
+              1540,
+              4047,
+              1200,
+              2000
+            ]
+          }
+        },
+        "basis": "before"
+      },
+      "B_rotate": {
+        "room": "B",
+        "label": "床转90度、床头西",
+        "overrides": {
+          "bedB": {
+            "box": [
+              1340,
+              4747,
+              2000,
+              1200
+            ],
+            "head_direction": "west"
+          }
+        },
+        "basis": "before"
+      },
+      "B_wall": {
+        "room": "B",
+        "label": "西实墙床＋北墙柜",
+        "overrides": {
+          "bedB": {
+            "box": [
+              740,
+              4147,
+              1200,
+              2000
+            ]
+          },
+          "wardrobeB": {
+            "box": [
+              2376,
+              5547,
+              1500,
+              600
+            ],
+            "front": "south"
+          }
+        },
+        "basis": "before"
+      },
+      "D_shift": {
+        "room": "D",
+        "label": "同向西移100",
+        "overrides": {
+          "bedD": {
+            "box": [
+              876,
+              -5262,
+              1500,
+              2000
+            ]
+          }
+        },
+        "basis": "before"
+      },
+      "D_rotate": {
+        "room": "D",
+        "label": "床头西向、柜保持",
+        "overrides": {
+          "bedD": {
+            "box": [
+              100,
+              -5218,
+              2000,
+              1500
+            ],
+            "head_direction": "west"
+          }
+        },
+        "basis": "before"
+      },
+      "D_wardrobe": {
+        "room": "D",
+        "label": "衣柜换北墙、床南移",
+        "overrides": {
+          "wardrobeD": {
+            "box": [
+              1000,
+              -3718,
+              2400,
+              600
+            ],
+            "front": "south"
+          },
+          "bedD": {
+            "box": [
+              976,
+              -5962,
+              1500,
+              2000
+            ]
+          }
+        },
+        "basis": "before"
+      }
+    },
+    "before_furniture": {
+      "bedA": {
+        "kind": "bed",
+        "room": "Bedroom_A",
+        "box": [
+          3720.0,
+          7577.0,
+          1800.0,
+          2000.0
+        ],
+        "height": 1050,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "mattress_size_mm": [
+          1800.0,
+          2000.0
+        ],
+        "frame_external_size_mm": null,
+        "frame_overhang_sensitivity_mm": [
+          0,
+          25,
+          50,
+          100
+        ],
+        "mattress_top_mm": 550,
+        "status": "床垫尺寸已分列；等宽无外伸床架仅概念，真实外尺寸待选型；另表复算外伸敏感性",
+        "head_direction": "north"
+      },
+      "bedB": {
+        "kind": "bed",
+        "room": "Bedroom_B",
+        "box": [
+          2140.0,
+          4047.0,
+          1200.0,
+          2000.0
+        ],
+        "height": 1050,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "mattress_size_mm": [
+          1200.0,
+          2000.0
+        ],
+        "frame_external_size_mm": null,
+        "frame_overhang_sensitivity_mm": [
+          0,
+          25,
+          50,
+          100
+        ],
+        "mattress_top_mm": 550,
+        "status": "床垫尺寸已分列；等宽无外伸床架仅概念，真实外尺寸待选型；另表复算外伸敏感性",
+        "head_direction": "north"
+      },
+      "bedD": {
+        "kind": "bed",
+        "room": "Bedroom_D",
+        "box": [
+          976.0,
+          -5262.0,
+          1500.0,
+          2000.0
+        ],
+        "height": 1050,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "mattress_size_mm": [
+          1500.0,
+          2000.0
+        ],
+        "frame_external_size_mm": null,
+        "frame_overhang_sensitivity_mm": [
+          0,
+          25,
+          50,
+          100
+        ],
+        "mattress_top_mm": 550,
+        "status": "床垫尺寸已分列；等宽无外伸床架仅概念，真实外尺寸待选型；另表复算外伸敏感性",
+        "head_direction": "north"
+      },
+      "wardrobeB": {
+        "kind": "sliding_wardrobe",
+        "room": "Bedroom_B",
+        "front": "east",
+        "box": [
+          640.0,
+          4547.0,
+          600.0,
+          1500.0
+        ],
+        "height": 2400,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸"
+      },
+      "wardrobeD": {
+        "kind": "sliding_wardrobe",
+        "room": "Bedroom_D",
+        "front": "west",
+        "box": [
+          3376.0,
+          -5750.0,
+          600.0,
+          2400.0
+        ],
+        "height": 2400,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸"
+      },
+      "sofa": {
+        "kind": "sofa",
+        "room": "Living",
+        "box": [
+          -4072.0,
+          -3550.0,
+          950.0,
+          2700.0
+        ],
+        "height": 850,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸"
+      },
+      "screen": {
+        "kind": "screen",
+        "room": "Living",
+        "box": [
+          -1200.0,
+          -3200.0,
+          80.0,
+          2450.0
+        ],
+        "height": 80,
+        "z": 2200,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸"
+      },
+      "desk": {
+        "kind": "table",
+        "room": "Study",
+        "box": [
+          -2280.0,
+          5447.0,
+          1700.0,
+          700.0
+        ],
+        "height": 750,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "under_table_clear_height_mm": 705,
+        "height_adjustment_range_mm": null
+      },
+      "study_chair": {
+        "kind": "chair",
+        "room": "Study",
+        "facing": "north",
+        "box": [
+          -1180.0,
+          4997.0,
+          500.0,
+          500.0
+        ],
+        "height": 800,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "seat_height_mm": 450,
+        "seat_thickness_mm": 60,
+        "back_thickness_mm": 50,
+        "back_bottom_mm": 450,
+        "seat_adjustment_range_mm": null,
+        "status": "按用途区分的概念座高；非已选产品或人体适配通过"
+      },
+      "study_storage": {
+        "kind": "cabinet",
+        "room": "Study",
+        "front": "east",
+        "box": [
+          -3410.0,
+          4350.0,
+          650.0,
+          1000.0
+        ],
+        "height": 2300,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸"
+      },
+      "shoe": {
+        "kind": "cabinet",
+        "room": "Hall",
+        "front": "south",
+        "box": [
+          -3380,
+          2724,
+          900,
+          400
+        ],
+        "height": 2400,
+        "z": 0,
+        "door_operation": "double_hinged",
+        "handle": "recessed_max_5mm",
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸"
+      },
+      "fridge": {
+        "kind": "fridge",
+        "room": "C_Prep_Dining",
+        "front": "north",
+        "box": [
+          2500,
+          -2998.0,
+          975.0,
+          750.0
+        ],
+        "height": 2200,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸"
+      },
+      "tower": {
+        "kind": "tower",
+        "room": "C_Prep_Dining",
+        "front": "north",
+        "box": [
+          1900,
+          -2998.0,
+          600.0,
+          600.0
+        ],
+        "height": 2200,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸"
+      },
+      "coffee": {
+        "kind": "cabinet",
+        "room": "C_Prep_Dining",
+        "front": "north",
+        "box": [
+          100,
+          -2998.0,
+          1800.0,
+          600.0
+        ],
+        "height": 900,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸"
+      },
+      "island": {
+        "kind": "cabinet",
+        "room": "C_Prep_Dining",
+        "front": "north",
+        "box": [
+          2300,
+          -975,
+          1600,
+          750
+        ],
+        "height": 850,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "status": "850初选台面；165cm主厨需结合水槽深度与锅具试用；厂家档位待核",
+        "system": "Cleanup STEDIA优先研究；当前仅空间控制体，非兼容模块或已选品牌柜"
+      },
+      "table4": {
+        "kind": "table",
+        "room": "Dining_4",
+        "box": [
+          700.0,
+          -900.0,
+          1600.0,
+          750.0
+        ],
+        "height": 750,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "under_table_clear_height_mm": 680,
+        "height_adjustment_range_mm": null
+      },
+      "chair4_0": {
+        "kind": "chair",
+        "room": "Dining_4",
+        "facing": "south",
+        "box": [
+          850.0,
+          -300.0,
+          500.0,
+          450.0
+        ],
+        "height": 800,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "seat_height_mm": 450,
+        "seat_thickness_mm": 60,
+        "back_thickness_mm": 50,
+        "back_bottom_mm": 450,
+        "seat_adjustment_range_mm": null,
+        "status": "按用途区分的概念座高；非已选产品或人体适配通过"
+      },
+      "chair4_1": {
+        "kind": "chair",
+        "room": "Dining_4",
+        "facing": "south",
+        "box": [
+          1650.0,
+          -300.0,
+          500.0,
+          450.0
+        ],
+        "height": 800,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "seat_height_mm": 450,
+        "seat_thickness_mm": 60,
+        "back_thickness_mm": 50,
+        "back_bottom_mm": 450,
+        "seat_adjustment_range_mm": null,
+        "status": "按用途区分的概念座高；非已选产品或人体适配通过"
+      },
+      "chair4_2": {
+        "kind": "chair",
+        "room": "Dining_4",
+        "facing": "north",
+        "box": [
+          850.0,
+          -1200.0,
+          500.0,
+          450.0
+        ],
+        "height": 800,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "seat_height_mm": 450,
+        "seat_thickness_mm": 60,
+        "back_thickness_mm": 50,
+        "back_bottom_mm": 450,
+        "seat_adjustment_range_mm": null,
+        "status": "按用途区分的概念座高；非已选产品或人体适配通过"
+      },
+      "chair4_3": {
+        "kind": "chair",
+        "room": "Dining_4",
+        "facing": "north",
+        "box": [
+          1650.0,
+          -1200.0,
+          500.0,
+          450.0
+        ],
+        "height": 800,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "seat_height_mm": 450,
+        "seat_thickness_mm": 60,
+        "back_thickness_mm": 50,
+        "back_bottom_mm": 450,
+        "seat_adjustment_range_mm": null,
+        "status": "按用途区分的概念座高；非已选产品或人体适配通过"
+      },
+      "table6": {
+        "kind": "table",
+        "room": "Dining_6",
+        "box": [
+          500.0,
+          -900.0,
+          1800.0,
+          750.0
+        ],
+        "height": 750,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "under_table_clear_height_mm": 680,
+        "height_adjustment_range_mm": null
+      },
+      "chair6_0": {
+        "kind": "chair",
+        "room": "Dining_6",
+        "facing": "south",
+        "box": [
+          550.0,
+          -300.0,
+          500.0,
+          450.0
+        ],
+        "height": 800,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "seat_height_mm": 450,
+        "seat_thickness_mm": 60,
+        "back_thickness_mm": 50,
+        "back_bottom_mm": 450,
+        "seat_adjustment_range_mm": null,
+        "status": "按用途区分的概念座高；非已选产品或人体适配通过"
+      },
+      "chair6_1": {
+        "kind": "chair",
+        "room": "Dining_6",
+        "facing": "south",
+        "box": [
+          1150.0,
+          -300.0,
+          500.0,
+          450.0
+        ],
+        "height": 800,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "seat_height_mm": 450,
+        "seat_thickness_mm": 60,
+        "back_thickness_mm": 50,
+        "back_bottom_mm": 450,
+        "seat_adjustment_range_mm": null,
+        "status": "按用途区分的概念座高；非已选产品或人体适配通过"
+      },
+      "chair6_2": {
+        "kind": "chair",
+        "room": "Dining_6",
+        "facing": "south",
+        "box": [
+          1750.0,
+          -300.0,
+          500.0,
+          450.0
+        ],
+        "height": 800,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "seat_height_mm": 450,
+        "seat_thickness_mm": 60,
+        "back_thickness_mm": 50,
+        "back_bottom_mm": 450,
+        "seat_adjustment_range_mm": null,
+        "status": "按用途区分的概念座高；非已选产品或人体适配通过"
+      },
+      "chair6_3": {
+        "kind": "chair",
+        "room": "Dining_6",
+        "facing": "north",
+        "box": [
+          550.0,
+          -1200.0,
+          500.0,
+          450.0
+        ],
+        "height": 800,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "seat_height_mm": 450,
+        "seat_thickness_mm": 60,
+        "back_thickness_mm": 50,
+        "back_bottom_mm": 450,
+        "seat_adjustment_range_mm": null,
+        "status": "按用途区分的概念座高；非已选产品或人体适配通过"
+      },
+      "chair6_4": {
+        "kind": "chair",
+        "room": "Dining_6",
+        "facing": "north",
+        "box": [
+          1150.0,
+          -1200.0,
+          500.0,
+          450.0
+        ],
+        "height": 800,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "seat_height_mm": 450,
+        "seat_thickness_mm": 60,
+        "back_thickness_mm": 50,
+        "back_bottom_mm": 450,
+        "seat_adjustment_range_mm": null,
+        "status": "按用途区分的概念座高；非已选产品或人体适配通过"
+      },
+      "chair6_5": {
+        "kind": "chair",
+        "room": "Dining_6",
+        "facing": "north",
+        "box": [
+          1750.0,
+          -1200.0,
+          500.0,
+          450.0
+        ],
+        "height": 800,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "seat_height_mm": 450,
+        "seat_thickness_mm": 60,
+        "back_thickness_mm": 50,
+        "back_bottom_mm": 450,
+        "seat_adjustment_range_mm": null,
+        "status": "按用途区分的概念座高；非已选产品或人体适配通过"
+      },
+      "hob": {
+        "kind": "cabinet",
+        "room": "Kitchen",
+        "front": "south",
+        "box": [
+          1720.0,
+          2124.0,
+          680.0,
+          600.0
+        ],
+        "height": 850,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "status": "850初选台面；165cm主厨需结合水槽深度与锅具试用；厂家档位待核"
+      },
+      "prep": {
+        "kind": "cabinet",
+        "room": "Kitchen",
+        "front": "south",
+        "box": [
+          2400.0,
+          2124.0,
+          800.0,
+          600.0
+        ],
+        "height": 850,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "status": "850初选台面；165cm主厨需结合水槽深度与锅具试用；厂家档位待核"
+      },
+      "sink": {
+        "kind": "cabinet",
+        "room": "Kitchen",
+        "front": "south",
+        "box": [
+          3200.0,
+          2124.0,
+          776.0,
+          600.0
+        ],
+        "height": 850,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "status": "850初选台面；165cm主厨需结合水槽深度与锅具试用；厂家档位待核"
+      },
+      "Bath_A_basin": {
+        "kind": "basin",
+        "room": "Bath_A",
+        "status": "assumed_fixture_position",
+        "box": [
+          530,
+          9500,
+          700,
+          430
+        ],
+        "height": 850,
+        "z": 0,
+        "front": "south",
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸"
+      },
+      "Bath_A_wc": {
+        "kind": "wc",
+        "room": "Bath_A",
+        "status": "assumed_fixture_position",
+        "box": [
+          -280,
+          9200,
+          400,
+          650
+        ],
+        "height": 750,
+        "z": 0,
+        "front": "south",
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸"
+      },
+      "Bath_Public_basin": {
+        "kind": "basin",
+        "room": "Bath_Public",
+        "status": "assumed_fixture_position",
+        "box": [
+          1170,
+          1400,
+          430,
+          600
+        ],
+        "height": 850,
+        "z": 0,
+        "front": "west",
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸"
+      },
+      "Bath_Public_wc": {
+        "kind": "wc",
+        "room": "Bath_Public",
+        "status": "assumed_fixture_position",
+        "box": [
+          450,
+          2024,
+          400,
+          650
+        ],
+        "height": 750,
+        "z": 0,
+        "front": "south",
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸"
+      },
+      "shower_public": {
+        "kind": "shower",
+        "room": "Bath_Public",
+        "status": "assumed_fixture_position",
+        "box": [
+          -780,
+          1370,
+          900,
+          1354
+        ],
+        "height": 2100,
+        "z": 0,
+        "entry_gap_mm": 700,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸"
+      },
+      "laundry": {
+        "kind": "laundry",
+        "room": "Balcony_B",
+        "front": "south",
+        "status": "conditional",
+        "box": [
+          4216.0,
+          1840.0,
+          750.0,
+          650.0
+        ],
+        "height": 1800,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸"
+      },
+      "study_shallow": {
+        "kind": "cabinet",
+        "room": "Study",
+        "front": "east",
+        "box": [
+          -3410,
+          3174,
+          450,
+          1176
+        ],
+        "height": 2300,
+        "z": 0,
+        "door_operation": "sliding",
+        "use_north": "常用书籍／文具",
+        "use_south": "低频物品",
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸"
+      },
+      "side_table": {
+        "kind": "table",
+        "room": "Living",
+        "box": [
+          -3980.0,
+          -4120.0,
+          450.0,
+          450.0
+        ],
+        "height": 500,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "under_table_clear_height_mm": 455,
+        "height_adjustment_range_mm": null
+      },
+      "lounge_chair": {
+        "kind": "chair",
+        "room": "Living",
+        "facing": "east",
+        "box": [
+          -2100.0,
+          -4750,
+          800.0,
+          850.0
+        ],
+        "height": 800,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "seat_height_mm": 430,
+        "seat_thickness_mm": 60,
+        "back_thickness_mm": 50,
+        "back_bottom_mm": 430,
+        "seat_adjustment_range_mm": null,
+        "status": "按用途区分的概念座高；非已选产品或人体适配通过"
+      },
+      "floor_lamp": {
+        "kind": "floor_lamp",
+        "room": "Living",
+        "box": [
+          -3700.0,
+          -4600.0,
+          350.0,
+          350.0
+        ],
+        "height": 1600,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸"
+      },
+      "entry_wardrobe": {
+        "box": [
+          -420,
+          7837,
+          3200,
+          600
+        ],
+        "height": 2400,
+        "z": 0,
+        "room": "Bedroom_A",
+        "kind": "wardrobe",
+        "front": "south",
+        "modules": 4,
+        "module_width": 800,
+        "side_panel": 18,
+        "door_leaf_width": 400,
+        "drawer_travel": 450,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸"
+      },
+      "child_desk": {
+        "room": "Bedroom_B",
+        "kind": "table",
+        "box": [
+          2776,
+          2844,
+          1200,
+          600
+        ],
+        "height": 750,
+        "z": 0,
+        "front": "north",
+        "status": "可调桌；安装高度随成长调整",
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "under_table_clear_height_mm": 705,
+        "height_adjustment_range_mm": null
+      },
+      "child_chair": {
+        "room": "Bedroom_B",
+        "kind": "chair",
+        "box": [
+          3376,
+          2994,
+          500,
+          500
+        ],
+        "height": 800,
+        "z": 0,
+        "facing": "south",
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "seat_height_mm": 380,
+        "seat_thickness_mm": 60,
+        "back_thickness_mm": 50,
+        "back_bottom_mm": 380,
+        "seat_adjustment_range_mm": null,
+        "status": "按用途区分的概念座高；非已选产品或人体适配通过"
+      },
+      "family_reading_chair": {
+        "room": "Study",
+        "kind": "chair",
+        "box": [
+          -2060,
+          4200,
+          750,
+          850
+        ],
+        "height": 800,
+        "z": 0,
+        "facing": "west",
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "seat_height_mm": 430,
+        "seat_thickness_mm": 60,
+        "back_thickness_mm": 50,
+        "back_bottom_mm": 430,
+        "seat_adjustment_range_mm": null,
+        "status": "按用途区分的概念座高；非已选产品或人体适配通过"
+      },
+      "family_side_table": {
+        "room": "Study",
+        "kind": "table",
+        "box": [
+          -2650,
+          3820,
+          350,
+          350
+        ],
+        "height": 500,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "under_table_clear_height_mm": 455,
+        "height_adjustment_range_mm": null
+      },
+      "A_bedside_west": {
+        "room": "Bedroom_A",
+        "kind": "table",
+        "box": [
+          3370,
+          9227,
+          350,
+          350
+        ],
+        "height": 550,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "under_table_clear_height_mm": 505,
+        "height_adjustment_range_mm": null
+      },
+      "A_bedside_east": {
+        "room": "Bedroom_A",
+        "kind": "table",
+        "box": [
+          5520,
+          9227,
+          350,
+          350
+        ],
+        "height": 550,
+        "z": 0,
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸",
+        "under_table_clear_height_mm": 505,
+        "height_adjustment_range_mm": null
+      },
+      "D_bedside": {
+        "room": "Bedroom_D",
+        "kind": "shelf",
+        "box": [
+          1040,
+          -3258,
+          400,
+          120
+        ],
+        "height": 40,
+        "z": 650,
+        "status": "床头北侧壁面薄搁板，保持柜前900及床西主要通路",
+        "dimension_status": "概念外包络；无实物安装图，不是确定产品尺寸"
+      }
+    }
+  }
 }

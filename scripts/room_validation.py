@@ -19,10 +19,12 @@ def verify_rooms(report):
    if frozenset((a,b)) in nesting:
     chair,table=(fa,fb) if fa['kind']=='chair' else (fb,fa)
     x,y,w,h=chair['box'];facing=chair.get('facing','north')
-    back=[x,y+h-50 if facing=='south' else y,w,50]
-    if facing in ('east','west'):back=[x if facing=='east' else x+w-50,y,50,h]
-    clear=table['height']-45>500 and not g.collision(g.rectpoly(back),g.rectpoly(table['box']))
-    underlap.append({'pair':[a,b],'seat_top_mm':500,'table_underside_mm':table['height']-45,'back_clear':clear})
+    thick=chair['back_thickness_mm']
+    back=[x,y+h-thick if facing=='south' else y,w,thick]
+    if facing in ('east','west'):back=[x if facing=='east' else x+w-thick,y,thick,h]
+    seat=chair['seat_height_mm']; underside=table['under_table_clear_height_mm']
+    clear=underside>seat and not g.collision(g.rectpoly(back),g.rectpoly(table['box']))
+    underlap.append({'pair':[a,b],'seat_top_mm':seat,'table_underside_mm':underside,'back_clear':clear})
     if clear:continue
   hits.append([a,b])
  e['whole_home_fixed_hits']=hits;e['height_checked_nesting']=underlap

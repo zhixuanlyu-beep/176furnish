@@ -21,6 +21,9 @@ def make_config():
  for f in c['furniture'].values():
   for key in ['seat_height_mm','seat_thickness_mm','back_thickness_mm','back_bottom_mm','mattress_top_mm','under_table_clear_height_mm']:
    if key in f:f[key[:-3]]=f[key]/1000
+  if isinstance(f.get('modules'),list):
+   f['modules']=[{**v,'width':v['width']/1000} for v in f['modules']]
+   for key in ['side_panel','door_leaf_width','drawer_travel']:f[key]/=1000
   if 'mattress_size_mm' in f:f['mattress_size']=m(f['mattress_size_mm'])
  c['appliances']={n:{**a,'box':m(a['box']),'z':a['z']/1000,'height':a['height']/1000} for n,a in d['appliances'].items()}
  c['parts']={n:m(b) for n,b in d['parts'].items()};c['assumptions']=d['concept_assumptions']

@@ -105,6 +105,9 @@ def validate():
  report['status']='二维方案已生成；实体检查与条件项分列，非施工定稿'
  from room_validation import verify_rooms
  verify_rooms(report)
+ report['usage_conflicts']=[{'state':k,**v} for k,v in e['family_operation'].items() if v['fixed_hits'] or v['open_door_hits']]
+ report['usage_checks_passed']=not report['usage_conflicts'] and not report['hard_errors']
+ report['status']='存在使用冲突；几何与交付一致性检查不代表使用或施工通过' if not report['usage_checks_passed'] else report['status']
  report['layout_sha256']=g.digest(g.ROOT/'data/layout.json')
  return report
 

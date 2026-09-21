@@ -12,7 +12,7 @@
 | [data/style3d.json](data/style3d.json) | 三维材质、概念高度及七个相机；米制 |
 | [data/schedules](data/schedules) | 设备、专业条件等人工维护输入表 |
 | [scripts](scripts) | 独立重建、核验工具；不依赖旧版本 |
-| [drawings](drawings) | 58 张可编辑 SVG 与对应二维 PNG |
+| [drawings](drawings) | 116 张可编辑 SVG 与对应二维 PNG（含21张卧室研究、20张构件细节和家庭厅门立面；另含14张独立候选对照） |
 | [tables](tables) | 当前家具、面积、设备与状态核验 CSV |
 | [model](model) | R10.5 可编辑 Blender、GLB 与派生配置 |
 | [reports](reports) | 二维、三维和交付一致性核验、文件校验值 |
@@ -24,4 +24,10 @@
 
 接手请先读 [AGENTS.md](AGENTS.md) 和 [重建说明](docs/handoff.md)。
 
+[三间卧室床柜与日照研究](docs/bedroom-study.md)：已采用儿童床转90°＋衣柜南墙、主卧分段柜，客房保持；比较调整前与失败候选；含床架外伸、操作状态和无遮挡条件下的枕部直晒分析。当前布局已同步模型，调整前参考与候选明确标注。
+
 本轮新增[尺寸、Cleanup与新风深化](docs/design-review.md)、[逐室新风表](tables/逐室新风风量.csv)及[床架外伸复算](tables/床架外伸复算.csv)。Cleanup模块与真实家具设备安装图未锁定；新风结论为条件不足，保留独立新风预留。
+
+[绘图历史差异](docs/drawing-history.md) · [构件细节覆盖与图纸索引](docs/detail-coverage.md)：总图保留识别细节，局部图与内视立面补充内部结构；门窗类型与运动分列，当前布局保持。
+
+[全屋独立候选比较](docs/layout-comparison.md)：当前布局保持；候选单项与组合比较，含500/600/620/900路线、操作重叠及现场代价。浅柜北段取物被边几占用，使用检查未通过；交付一致性不代表使用或施工通过。

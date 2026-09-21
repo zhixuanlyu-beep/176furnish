@@ -132,8 +132,232 @@
     "常规厨房与设备安装包络"
   ],
   [
+    "34-family-door-elevation.svg",
+    "家庭厅子母玻璃门正立面与开启平面"
+  ],
+  [
     "34-robot-candidates.svg",
     "基站迁移两处候选及冲突"
+  ],
+  [
+    "60-study-A-comparison.svg",
+    "A床柜同尺度对照"
+  ],
+  [
+    "60-study-B-comparison.svg",
+    "B床柜同尺度对照"
+  ],
+  [
+    "60-study-D-comparison.svg",
+    "D床柜同尺度对照"
+  ],
+  [
+    "61-study-A_before-states.svg",
+    "调整前参考 · A_before 单独操作状态"
+  ],
+  [
+    "61-study-A_current-states.svg",
+    "当前已采用 · A_current 单独操作状态"
+  ],
+  [
+    "61-study-A_rotate-states.svg",
+    "床头东向、柜保持 · A_rotate 单独操作状态"
+  ],
+  [
+    "61-study-B_before-states.svg",
+    "调整前参考 · B_before 单独操作状态"
+  ],
+  [
+    "61-study-B_current-states.svg",
+    "当前已采用 · B_current 单独操作状态"
+  ],
+  [
+    "61-study-B_shift-states.svg",
+    "同向西移600 · B_shift 单独操作状态"
+  ],
+  [
+    "61-study-D_current-states.svg",
+    "当前已采用 · D_current 单独操作状态"
+  ],
+  [
+    "61-study-D_rotate-states.svg",
+    "床头西向、柜保持 · D_rotate 单独操作状态"
+  ],
+  [
+    "61-study-D_wardrobe-states.svg",
+    "衣柜换北墙、床南移 · D_wardrobe 单独操作状态"
+  ],
+  [
+    "62-study-A_before-sun.svg",
+    "调整前参考 · A_before 冬夏入射（无遮挡条件分析）"
+  ],
+  [
+    "62-study-A_current-sun.svg",
+    "当前已采用 · A_current 冬夏入射（无遮挡条件分析）"
+  ],
+  [
+    "62-study-A_rotate-sun.svg",
+    "床头东向、柜保持 · A_rotate 冬夏入射（无遮挡条件分析）"
+  ],
+  [
+    "62-study-B_before-sun.svg",
+    "调整前参考 · B_before 冬夏入射（无遮挡条件分析）"
+  ],
+  [
+    "62-study-B_current-sun.svg",
+    "当前已采用 · B_current 冬夏入射（无遮挡条件分析）"
+  ],
+  [
+    "62-study-B_shift-sun.svg",
+    "同向西移600 · B_shift 冬夏入射（无遮挡条件分析）"
+  ],
+  [
+    "62-study-D_current-sun.svg",
+    "当前已采用 · D_current 冬夏入射（无遮挡条件分析）"
+  ],
+  [
+    "62-study-D_rotate-sun.svg",
+    "床头西向、柜保持 · D_rotate 冬夏入射（无遮挡条件分析）"
+  ],
+  [
+    "62-study-D_wardrobe-sun.svg",
+    "衣柜换北墙、床南移 · D_wardrobe 冬夏入射（无遮挡条件分析）"
+  ],
+  [
+    "70-detail-01.svg",
+    "构件细节 1 · 床头置物／床头置物／主卧门／主卧南窗"
+  ],
+  [
+    "70-detail-02.svg",
+    "构件细节 2 · 儿童房飘窗／B_door／主卫洗手盆／主卫马桶"
+  ],
+  [
+    "70-detail-03.svg",
+    "构件细节 3 · 客卫洗手盆／客卫马桶／餐区飘窗／客房飘窗"
+  ],
+  [
+    "70-detail-04.svg",
+    "构件细节 4 · 客房置物／D_door／balconyA_connection／balconyA_south"
+  ],
+  [
+    "70-detail-05.svg",
+    "构件细节 5 · 洗烘阳台门／balconyB_east／balconyB_north／balconyB_south"
+  ],
+  [
+    "70-detail-06.svg",
+    "构件细节 6 · 客卫门／主卧床／B床／D床"
+  ],
+  [
+    "70-detail-07.svg",
+    "构件细节 7 · 餐椅 0／餐椅 1／餐椅 2／餐椅 3"
+  ],
+  [
+    "70-detail-08.svg",
+    "构件细节 8 · 餐椅 0／餐椅 1／餐椅 2／餐椅 3"
+  ],
+  [
+    "70-detail-09.svg",
+    "构件细节 9 · 餐椅 4／餐椅 5／儿童书椅／儿童书桌"
+  ],
+  [
+    "70-detail-10.svg",
+    "构件细节 10 · 咖啡柜／书桌／入户门／主卧南柜"
+  ],
+  [
+    "70-detail-11.svg",
+    "构件细节 11 · 家庭厅子母门／阅读单椅／阅读边几／落地灯"
+  ],
+  [
+    "70-detail-12.svg",
+    "构件细节 12 · 冰箱／灶台／岛台／洗烘"
+  ],
+  [
+    "70-detail-13.svg",
+    "构件细节 13 · 单椅／主卫门／饰面收口／主卧窄柜"
+  ],
+  [
+    "70-detail-14.svg",
+    "构件细节 14 · 备菜柜／升降幕布／鞋柜／客卫淋浴"
+  ],
+  [
+    "70-detail-15.svg",
+    "构件细节 15 · 边几／主槽柜／沙发／书椅"
+  ],
+  [
+    "70-detail-16.svg",
+    "构件细节 16 · 浅柜／大件柜／四人桌／六人桌"
+  ],
+  [
+    "70-detail-17.svg",
+    "构件细节 17 · 电器高柜／B衣柜／D衣柜／独立设备与辅助设施 · Balcony_B"
+  ],
+  [
+    "70-detail-18.svg",
+    "构件细节 18 · 独立设备与辅助设施 · Bath_A／独立设备与辅助设施 · Bath_Public／独立设备与辅助设施 · Bedroom_A／独立设备与辅助设施 · Bedroom_B"
+  ],
+  [
+    "70-detail-19.svg",
+    "构件细节 19 · 独立设备与辅助设施 · Bedroom_D／独立设备与辅助设施 · C_Prep_Dining／独立设备与辅助设施 · HVAC／独立设备与辅助设施 · Hall"
+  ],
+  [
+    "70-detail-20.svg",
+    "构件细节 20 · 独立设备与辅助设施 · Kitchen／独立设备与辅助设施 · Lighting／独立设备与辅助设施 · Living／独立设备与辅助设施 · Study"
+  ],
+  [
+    "80-compare-baseline.svg",
+    "候选比较：当前基线"
+  ],
+  [
+    "80-compare-basin_out.svg",
+    "候选比较：客卫洗手盆外置西墙"
+  ],
+  [
+    "80-compare-bath150.svg",
+    "候选比较：客卫向东扩150"
+  ],
+  [
+    "80-compare-bath300.svg",
+    "候选比较：客卫向东扩300"
+  ],
+  [
+    "80-compare-child_adjust.svg",
+    "候选比较：儿童可调桌椅与局部收纳"
+  ],
+  [
+    "80-compare-dining_rotate.svg",
+    "候选比较：桌椅逆时针90度后西移500"
+  ],
+  [
+    "80-compare-dining_south.svg",
+    "候选比较：桌椅整体南移100"
+  ],
+  [
+    "80-compare-minimal.svg",
+    "候选比较：少改动组合"
+  ],
+  [
+    "80-compare-route.svg",
+    "候选比较：仅重新寻径"
+  ],
+  [
+    "80-compare-side.svg",
+    "候选比较：仅移动阅读边几"
+  ],
+  [
+    "80-compare-wardrobe.svg",
+    "候选比较：仅迁主卧1700柜"
+  ],
+  [
+    "81-dining6-baseline.svg",
+    "六人候选：当前基线"
+  ],
+  [
+    "81-dining6-dining_rotate.svg",
+    "六人候选：桌椅逆时针90度后西移500"
+  ],
+  [
+    "81-dining6-dining_south.svg",
+    "六人候选：桌椅整体南移100"
   ],
   [
     "state-A_bed_east.svg",
@@ -142,6 +366,14 @@
   [
     "state-A_bed_west.svg",
     "主卧 A · 西侧上下床"
+  ],
+  [
+    "state-A_narrow_access.svg",
+    "主卧 A · 窄柜抽屉前站人"
+  ],
+  [
+    "state-B_care.svg",
+    "儿童房 B · 南侧照护，与活动取衣错时"
   ],
   [
     "state-B_wardrobe_access.svg",
@@ -165,7 +397,7 @@
   ],
   [
     "state-child_play.svg",
-    "儿童房 B · 床尾活动"
+    "儿童房 B · 床前活动，与照护错时"
   ],
   [
     "state-child_pull.svg",

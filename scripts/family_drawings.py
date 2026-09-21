@@ -8,7 +8,7 @@ def family_drawings():
  items=[]
  def save(q,n,t):q.save(n);items.append((n,t))
  q=g.Drawing('家庭厅与玄关 · 嵌入柜墙')
- pt,r,s=q.plan([-3900,1500,4750,4950],[35,115,925,690],labels=True)
+ pt,r,s=q.plan([-3900,1500,4750,4950],[35,115,925,690],labels=True,door_state='open')
  for b in [[-2960,3174,600,588],[-2960,3762,600,588]]:q.p.append(q.box(r(b),'#46789614',g.C['blue'],True))
  for frames in shoes():
   for poly in frames[90]:line(q,[pt(v) for v in poly+[poly[0]]],dash=True)
@@ -59,7 +59,7 @@ def family_drawings():
  save(q,'15-cabinet-section.svg','柜墙剖面与1010收口')
 
  q=g.Drawing('入户至家庭厅、A卧室、B卧室的完整路线')
- pt,r,s=q.plan([-4500,1500,6250,5800],[35,120,870,680],labels=False)
+ pt,r,s=q.plan([-4500,1500,6250,5800],[35,120,870,680],labels=False,door_state='open')
  colors=['#34735e','#467896','#b36b36']
  for i,(n,p) in enumerate(list(g.D['route_candidates'].items())[1:]):
   line(q,[pt(v) for v in p],colors[i]);txt(q,940,150+i*65,n,20)
