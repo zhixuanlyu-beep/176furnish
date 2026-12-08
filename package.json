@@ -1,8 +1,8 @@
 {
-  "name": "176furnish-r10-4",
+  "name": "176furnish-r10-5",
   "private": true,
-  "version": "10.4.0",
-  "description": "R10.4 editable drawings and model, no rendered 3D images",
+  "version": "10.5.0",
+  "description": "R10.5 editable drawings and model, no rendered 3D images",
   "scripts": {
     "preview:2d": "node scripts/preview_2d.cjs"
   },
