@@ -1,0 +1,392 @@
+{
+  "revision": "R10.5",
+  "commit": "b488a214c7655681e50efed061445afb90de3705",
+  "ifcopenshell": "0.8.4.post1",
+  "source_bytes_sha256": {
+    "layout.json": "43d05041bb114d46940afd5bd437956f020de4da9d7da26662963cc46629ba45",
+    "style3d.json": "6db1aae893b1f54dbbbe0404976a2dfb30423762d0f34779e9d79cdf21700470"
+  },
+  "autodesk_revit_tested": false,
+  "options": [
+    {
+      "filename": "176furnish-R105-4p.ifc",
+      "sha256": "6d305b8ed6580b9da8997d3f468113c5fc2d021857b425d84c18c91e71391b94",
+      "schema": "IFC4",
+      "schema_and_express_messages": 0,
+      "classes": {
+        "IfcAudioVisualAppliance": 1,
+        "IfcBuildingElementProxy": 26,
+        "IfcCovering": 13,
+        "IfcDoor": 8,
+        "IfcElectricAppliance": 4,
+        "IfcFurniture": 34,
+        "IfcLightFixture": 1,
+        "IfcSanitaryTerminal": 7,
+        "IfcSlab": 22,
+        "IfcSpace": 13,
+        "IfcWall": 39,
+        "IfcWindow": 8
+      },
+      "elements": 163,
+      "products_with_geometry_checked": 176,
+      "swept_solids": 300,
+      "triangles": 3968,
+      "max_abs_tessellated_volume_difference_m3": 2.731148640577885e-14,
+      "net_reference_masks_m2": {
+        "Balcony_A": 3.22685,
+        "Balcony_B": 2.715828,
+        "Bath_A": 2.38,
+        "Bath_Public": 3.22252,
+        "Bedroom_A": 23.2112,
+        "Bedroom_B": 11.018808,
+        "Bedroom_D": 12.500544,
+        "C_Prep_Dining": 12.243808,
+        "Hall_1": 4.00094,
+        "Hall_2": 2.975,
+        "Kitchen": 6.295344,
+        "Living": 24.67464,
+        "Study": 12.98079
+      },
+      "mask_total_m2": 121.446272,
+      "wall_union_m2": 13.12068,
+      "checked_world_extents_mm": {
+        "island": [
+          2300,
+          -975,
+          0,
+          3900,
+          -225,
+          850
+        ],
+        "Bath_A": [
+          -420,
+          8557,
+          0,
+          1280,
+          9957,
+          2800
+        ],
+        "bedB": [
+          740,
+          4847,
+          100,
+          2740,
+          6047,
+          1050
+        ],
+        "balconyA_connection_header": [
+          -3572,
+          -5260,
+          2100,
+          -1572,
+          -5140,
+          2800
+        ],
+        "bath_door": [
+          150,
+          1195,
+          15,
+          1050,
+          1230,
+          2015
+        ],
+        "shoe_infill": [
+          -3380,
+          2724,
+          2400,
+          -2480,
+          3124,
+          2800
+        ],
+        "combi_steam_oven": [
+          1900,
+          -2998,
+          650,
+          2500,
+          -2398,
+          1100
+        ],
+        "built_in_microwave": [
+          1900,
+          -2998,
+          1200,
+          2500,
+          -2398,
+          1580
+        ],
+        "table4": [
+          700,
+          -900,
+          30,
+          2300,
+          -150,
+          750
+        ],
+        "child_chair": [
+          3376,
+          2994,
+          30,
+          3876,
+          3494,
+          800
+        ]
+      },
+      "identical_rebuild": true
+    },
+    {
+      "filename": "176furnish-R105-6p.ifc",
+      "sha256": "3972a446b7942739a99d4c7c536db571c2cdb36e95a994b1811bafc7d2bc7c4f",
+      "schema": "IFC4",
+      "schema_and_express_messages": 0,
+      "classes": {
+        "IfcAudioVisualAppliance": 1,
+        "IfcBuildingElementProxy": 26,
+        "IfcCovering": 13,
+        "IfcDoor": 8,
+        "IfcElectricAppliance": 4,
+        "IfcFurniture": 36,
+        "IfcLightFixture": 1,
+        "IfcSanitaryTerminal": 7,
+        "IfcSlab": 22,
+        "IfcSpace": 13,
+        "IfcWall": 39,
+        "IfcWindow": 8
+      },
+      "elements": 165,
+      "products_with_geometry_checked": 178,
+      "swept_solids": 312,
+      "triangles": 4112,
+      "max_abs_tessellated_volume_difference_m3": 2.731148640577885e-14,
+      "net_reference_masks_m2": {
+        "Balcony_A": 3.22685,
+        "Balcony_B": 2.715828,
+        "Bath_A": 2.38,
+        "Bath_Public": 3.22252,
+        "Bedroom_A": 23.2112,
+        "Bedroom_B": 11.018808,
+        "Bedroom_D": 12.500544,
+        "C_Prep_Dining": 12.243808,
+        "Hall_1": 4.00094,
+        "Hall_2": 2.975,
+        "Kitchen": 6.295344,
+        "Living": 24.67464,
+        "Study": 12.98079
+      },
+      "mask_total_m2": 121.446272,
+      "wall_union_m2": 13.12068,
+      "checked_world_extents_mm": {
+        "island": [
+          2300,
+          -975,
+          0,
+          3900,
+          -225,
+          850
+        ],
+        "Bath_A": [
+          -420,
+          8557,
+          0,
+          1280,
+          9957,
+          2800
+        ],
+        "bedB": [
+          740,
+          4847,
+          100,
+          2740,
+          6047,
+          1050
+        ],
+        "balconyA_connection_header": [
+          -3572,
+          -5260,
+          2100,
+          -1572,
+          -5140,
+          2800
+        ],
+        "bath_door": [
+          150,
+          1195,
+          15,
+          1050,
+          1230,
+          2015
+        ],
+        "shoe_infill": [
+          -3380,
+          2724,
+          2400,
+          -2480,
+          3124,
+          2800
+        ],
+        "combi_steam_oven": [
+          1900,
+          -2998,
+          650,
+          2500,
+          -2398,
+          1100
+        ],
+        "built_in_microwave": [
+          1900,
+          -2998,
+          1200,
+          2500,
+          -2398,
+          1580
+        ],
+        "table6": [
+          500,
+          -900,
+          30,
+          2300,
+          -150,
+          750
+        ],
+        "child_chair": [
+          3376,
+          2994,
+          30,
+          3876,
+          3494,
+          800
+        ]
+      },
+      "identical_rebuild": true
+    },
+    {
+      "filename": "176furnish-R105-4p-C01.ifc",
+      "sha256": "a3ee67d112274fd7e503fdc2ebbc46e7638f18b2df668981b9e18a2221b38358",
+      "schema": "IFC4",
+      "schema_and_express_messages": 0,
+      "classes": {
+        "IfcAudioVisualAppliance": 1,
+        "IfcBuildingElementProxy": 26,
+        "IfcCovering": 13,
+        "IfcDoor": 8,
+        "IfcElectricAppliance": 4,
+        "IfcFurniture": 34,
+        "IfcLightFixture": 1,
+        "IfcSanitaryTerminal": 7,
+        "IfcSlab": 22,
+        "IfcSpace": 13,
+        "IfcWall": 39,
+        "IfcWindow": 8
+      },
+      "elements": 163,
+      "products_with_geometry_checked": 176,
+      "swept_solids": 300,
+      "triangles": 3968,
+      "max_abs_tessellated_volume_difference_m3": 2.731148640577885e-14,
+      "net_reference_masks_m2": {
+        "Balcony_A": 3.22685,
+        "Balcony_B": 2.715828,
+        "Bath_A": 2.38,
+        "Bath_Public": 3.22252,
+        "Bedroom_A": 23.2112,
+        "Bedroom_B": 11.018808,
+        "Bedroom_D": 12.500544,
+        "C_Prep_Dining": 12.243808,
+        "Hall_1": 4.00094,
+        "Hall_2": 2.975,
+        "Kitchen": 6.295344,
+        "Living": 24.67464,
+        "Study": 12.98079
+      },
+      "mask_total_m2": 121.446272,
+      "wall_union_m2": 13.12068,
+      "checked_world_extents_mm": {
+        "island": [
+          2300,
+          -975,
+          0,
+          3900,
+          -225,
+          850
+        ],
+        "Bath_A": [
+          -420,
+          8557,
+          0,
+          1280,
+          9957,
+          2800
+        ],
+        "bedB": [
+          740,
+          4847,
+          100,
+          2740,
+          6047,
+          1050
+        ],
+        "balconyA_connection_header": [
+          -3572,
+          -5260,
+          2100,
+          -1572,
+          -5140,
+          2800
+        ],
+        "bath_door": [
+          150,
+          1195,
+          15,
+          1050,
+          1230,
+          2015
+        ],
+        "shoe_infill": [
+          -3380,
+          2724,
+          2400,
+          -2480,
+          3124,
+          2800
+        ],
+        "combi_steam_oven": [
+          1900,
+          -2998,
+          650,
+          2500,
+          -2398,
+          1100
+        ],
+        "built_in_microwave": [
+          1900,
+          -2998,
+          1200,
+          2500,
+          -2398,
+          1580
+        ],
+        "table4": [
+          700,
+          -900,
+          30,
+          2300,
+          -150,
+          750
+        ],
+        "child_chair": [
+          3356,
+          2994,
+          30,
+          3856,
+          3494,
+          800
+        ]
+      },
+      "identical_rebuild": true
+    }
+  ],
+  "matching_non_dining_product_records": 171,
+  "C01_changed_non_dining_records": [
+    "child_chair"
+  ],
+  "C01_scope": "Stored child chair west 20 mm only. No moving clearance or Revit claim."
+}

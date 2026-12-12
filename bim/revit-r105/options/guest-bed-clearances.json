@@ -1,0 +1,82 @@
+[
+  [
+    "R10.5",
+    0,
+    {
+      "west_mm": 976.0,
+      "east_mm": 900.0,
+      "north_shelf_mm": 4.0,
+      "south_wall_mm": 1000.0
+    }
+  ],
+  [
+    "R10.5",
+    25,
+    {
+      "west_mm": 951.0,
+      "east_mm": 875.0,
+      "north_shelf_mm": -21.0,
+      "south_wall_mm": 975.0
+    }
+  ],
+  [
+    "R10.5",
+    50,
+    {
+      "west_mm": 926.0,
+      "east_mm": 850.0,
+      "north_shelf_mm": -46.0,
+      "south_wall_mm": 950.0
+    }
+  ],
+  [
+    "R10.5",
+    100,
+    {
+      "west_mm": 876.0,
+      "east_mm": 800.0,
+      "north_shelf_mm": -96.0,
+      "south_wall_mm": 900.0
+    }
+  ],
+  [
+    "Option",
+    0,
+    {
+      "west_mm": 938.0,
+      "east_mm": 938.0,
+      "north_shelf_mm": 52.0,
+      "south_wall_mm": 952.0
+    }
+  ],
+  [
+    "Option",
+    25,
+    {
+      "west_mm": 913.0,
+      "east_mm": 913.0,
+      "north_shelf_mm": 27.0,
+      "south_wall_mm": 927.0
+    }
+  ],
+  [
+    "Option",
+    50,
+    {
+      "west_mm": 888.0,
+      "east_mm": 888.0,
+      "north_shelf_mm": 2.0,
+      "south_wall_mm": 902.0
+    }
+  ],
+  [
+    "Option",
+    100,
+    {
+      "west_mm": 838.0,
+      "east_mm": 838.0,
+      "north_shelf_mm": -48.0,
+      "south_wall_mm": 852.0
+    }
+  ]
+]
