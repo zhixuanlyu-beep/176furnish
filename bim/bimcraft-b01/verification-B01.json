@@ -1,0 +1,146 @@
+{
+  "ifc_input_sha256": "8b1bd468cc5d48e7ae808d6c4a8d8ac744d866966c3fd33bf773f225c4e981c9",
+  "ifc_output_sha256": "7aa6b6739eb2bad0dfe8c4bc9daabaa706cec61e2e0ca6c7d6cd3a1e7cbe574a",
+  "ifc_schema_messages": 0,
+  "ifc_only_changed_data_rows": [
+    3336,
+    5613,
+    5783
+  ],
+  "represented_products_screened": 2970,
+  "placements": [
+    {
+      "source_name": "bedD",
+      "guid": "3TU6hfvlDNBxRwa5jST1eU",
+      "world_before_mm": [
+        976.0,
+        -5262.0,
+        100.0
+      ],
+      "world_after_mm": [
+        938.0,
+        -5312.0,
+        100.0
+      ],
+      "translation_mm": [
+        -38.0,
+        -50.0,
+        0.0
+      ],
+      "changed_step_point": 3336
+    },
+    {
+      "source_name": "D_bedside",
+      "guid": "2X6$7QQnrGSQ0nlMbhLCNs",
+      "world_before_mm": [
+        1040.0,
+        -3258.0,
+        650.0
+      ],
+      "world_after_mm": [
+        1002.0,
+        -3238.0,
+        650.0
+      ],
+      "translation_mm": [
+        -38.0,
+        20.0,
+        0.0
+      ],
+      "changed_step_point": 5783
+    },
+    {
+      "source_name": "family_side_table",
+      "guid": "1nZpjfE5HKEfnIuNA7$XTz",
+      "world_before_mm": [
+        -2650.0,
+        3820.0,
+        30.0
+      ],
+      "world_after_mm": [
+        -2320.0,
+        3800.0,
+        30.0
+      ],
+      "translation_mm": [
+        330.0,
+        -20.0,
+        0.0
+      ],
+      "changed_step_point": 5613
+    }
+  ],
+  "guest": [
+    {
+      "nominal_mm": [
+        976.0,
+        900.0,
+        1000.0,
+        4.0
+      ],
+      "plus50_mm_each_edge": [
+        926.0,
+        850.0,
+        950.0,
+        -46.0
+      ],
+      "both_sides_900_max_overhang_mm": 0.0
+    },
+    {
+      "nominal_mm": [
+        938.0,
+        938.0,
+        950.0,
+        74.0
+      ],
+      "plus50_mm_each_edge": [
+        888.0,
+        888.0,
+        900.0,
+        24.0
+      ],
+      "both_sides_900_max_overhang_mm": 38.0
+    }
+  ],
+  "preserved": {
+    "IfcWall": 39,
+    "IfcDoor": 8,
+    "IfcWindow": 8,
+    "IfcSpace": 13,
+    "IfcDistributionPort": 5520,
+    "IfcRelConnectsPorts": 2760,
+    "IfcDistributionCircuit": 35,
+    "IfcDistributionSystem": 49
+  },
+  "BIMCraft_direct_ifc_export_do_not_use_as_coordination": {
+    "IfcWall": 39,
+    "IfcDoor": 0,
+    "IfcWindow": 0,
+    "IfcSpace": 13,
+    "IfcDistributionPort": 0,
+    "IfcRelConnectsPorts": 0,
+    "IfcDistributionCircuit": 0,
+    "IfcDistributionSystem": 0
+  },
+  "existing_AABB_overlaps": [
+    [
+      "bedD",
+      "Bedroom_D",
+      2850000000.0,
+      2850000000.0
+    ],
+    [
+      "D_bedside",
+      "Bedroom_D",
+      1920000.0,
+      1920000.0
+    ],
+    [
+      "family_side_table",
+      "Study",
+      57575000.0,
+      57575000.0
+    ]
+  ],
+  "new_or_increased_AABB_overlap_over_1mm3": []
+}

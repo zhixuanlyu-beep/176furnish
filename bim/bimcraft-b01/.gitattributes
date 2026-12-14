@@ -1,0 +1,9 @@
+* -text
+*.bimc binary
+*.ifc binary
+*.pdf binary
+*.md diff
+*.json diff
+*.py diff
+*.bcs diff
+*.txt diff

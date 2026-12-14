@@ -1,0 +1,197 @@
+{
+  "schema": "IFC4",
+  "express_findings": 0,
+  "express_errors": 0,
+  "original_instances_verified": 5881,
+  "product_geometries": 2970,
+  "port_connection_count": 2760,
+  "port_position_max_error_mm": 1.841937290239417e-12,
+  "gravity_segments_with_reverse_grade": 0,
+  "gravity_horizontal_zero_grade": [],
+  "room_circuit_components": {
+    "CW": [
+      34
+    ],
+    "HW": [
+      19
+    ],
+    "SW": [
+      4,
+      2,
+      8,
+      2,
+      8,
+      4
+    ],
+    "CD": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "REF": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "FA": [
+      13
+    ],
+    "EA": [
+      11
+    ],
+    "EXA": [
+      3
+    ],
+    "EXB": [
+      3
+    ],
+    "KE": [
+      3
+    ],
+    "NET": [
+      80
+    ],
+    "CTL": [
+      71
+    ],
+    "EQ": [
+      29
+    ],
+    "P01": [
+      37
+    ],
+    "P02": [
+      37
+    ],
+    "P03": [
+      36
+    ],
+    "P04": [
+      17
+    ],
+    "P05": [
+      13
+    ],
+    "P06": [
+      17
+    ],
+    "P07": [
+      17
+    ],
+    "P08": [
+      17
+    ],
+    "P09": [
+      20
+    ],
+    "P10": [
+      21
+    ],
+    "P11": [
+      18
+    ],
+    "P12": [
+      15
+    ],
+    "P13": [
+      15
+    ],
+    "P14": [
+      13
+    ],
+    "P15": [
+      14
+    ],
+    "P16": [
+      15
+    ],
+    "P17": [
+      14
+    ],
+    "P18": [
+      11
+    ],
+    "P19": [
+      14
+    ],
+    "AC1": [
+      14
+    ],
+    "AC2": [
+      14
+    ],
+    "AC3": [
+      15
+    ],
+    "AC4": [
+      17
+    ],
+    "AC5": [
+      12
+    ],
+    "L01": [
+      72
+    ],
+    "L02": [
+      80
+    ],
+    "L03": [
+      85
+    ],
+    "L04": [
+      70
+    ],
+    "L05": [
+      114
+    ],
+    "F01": [
+      24
+    ],
+    "F02": [
+      22
+    ],
+    "P20": [
+      13
+    ],
+    "P21": [
+      17
+    ],
+    "P22": [
+      42
+    ],
+    "P23": [
+      19
+    ],
+    "PW": [
+      2
+    ]
+  },
+  "architecture_screen_rows": 185,
+  "mep_screen_rows": 7806,
+  "screened_room_hosts": {
+    "家具／洁具": 68,
+    "地面／楼板占位": 16,
+    "门楣／窗台": 89,
+    "壁体": 12
+  },
+  "intersystem_negative_screen_rows": 1750,
+  "intersystem_cross_discipline_negative_screen_rows": 149,
+  "architecture_unique_route_host_pairs": 161,
+  "lower_than_finished_floor_routes": [
+    "SW-0040",
+    "SW-0041",
+    "SW-0042",
+    "SW-0043",
+    "SW-0044",
+    "SW-0045",
+    "SW-0046",
+    "SW-0057",
+    "SW-0058"
+  ],
+  "physical_validation_pass": false,
+  "method": "IFC serialized readback + EXPRESS + mesh bounds. Host AABB overlaps >=1mm each axis; inter-system exact orthogonal rectangular bounds else centerline distance less circumscribed radius, warning below 30 mm. Approximate screen, no fittings, field or compliance conclusions."
+}

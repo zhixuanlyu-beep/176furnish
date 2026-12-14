@@ -1,0 +1,768 @@
+{
+  "entry": {
+    "4": {
+      "hits": [],
+      "outside_floor_mm2": 0.0,
+      "min_to_obstacle_mm": 51.0,
+      "nearest": "family_entry_secondary_leaf",
+      "length_mm": 4540.0,
+      "waypoints_mm": [
+        [
+          -3340,
+          2300
+        ],
+        [
+          -1600,
+          2300
+        ],
+        [
+          -1600,
+          3800
+        ],
+        [
+          -300,
+          3800
+        ]
+      ]
+    },
+    "6": {
+      "hits": [],
+      "outside_floor_mm2": 0.0,
+      "min_to_obstacle_mm": 51.0,
+      "nearest": "family_entry_secondary_leaf",
+      "length_mm": 4540.0,
+      "waypoints_mm": [
+        [
+          -3340,
+          2300
+        ],
+        [
+          -1600,
+          2300
+        ],
+        [
+          -1600,
+          3800
+        ],
+        [
+          -300,
+          3800
+        ]
+      ]
+    }
+  },
+  "laundry": {
+    "4": {
+      "hits": [],
+      "outside_floor_mm2": 0.0,
+      "min_to_obstacle_mm": 10.0,
+      "nearest": "bath_door_leaf",
+      "length_mm": 14775.0,
+      "waypoints_mm": [
+        [
+          4500,
+          875
+        ],
+        [
+          -1450,
+          875
+        ],
+        [
+          -1450,
+          3800
+        ],
+        [
+          0,
+          3800
+        ],
+        [
+          0,
+          7350
+        ],
+        [
+          850,
+          7350
+        ],
+        [
+          850,
+          7300
+        ]
+      ]
+    },
+    "6": {
+      "hits": [],
+      "outside_floor_mm2": 0.0,
+      "min_to_obstacle_mm": 10.0,
+      "nearest": "bath_door_leaf",
+      "length_mm": 14775.0,
+      "waypoints_mm": [
+        [
+          4500,
+          875
+        ],
+        [
+          -1450,
+          875
+        ],
+        [
+          -1450,
+          3800
+        ],
+        [
+          0,
+          3800
+        ],
+        [
+          0,
+          7350
+        ],
+        [
+          850,
+          7350
+        ],
+        [
+          850,
+          7300
+        ]
+      ]
+    }
+  },
+  "guest": {
+    "4": {
+      "hits": [],
+      "outside_floor_mm2": 0.0,
+      "min_to_obstacle_mm": 18.0,
+      "nearest": "D_door_leaf_handle1",
+      "length_mm": 3790.0,
+      "waypoints_mm": [
+        [
+          -2650,
+          -3560
+        ],
+        [
+          500,
+          -3560
+        ],
+        [
+          500,
+          -4200
+        ]
+      ]
+    },
+    "6": {
+      "hits": [],
+      "outside_floor_mm2": 0.0,
+      "min_to_obstacle_mm": 18.0,
+      "nearest": "D_door_leaf_handle1",
+      "length_mm": 3790.0,
+      "waypoints_mm": [
+        [
+          -2650,
+          -3560
+        ],
+        [
+          500,
+          -3560
+        ],
+        [
+          500,
+          -4200
+        ]
+      ]
+    }
+  },
+  "laundry_chair_states": {
+    "4": [
+      {
+        "pulled": [],
+        "hits": [],
+        "outside_floor_mm2": 0.0,
+        "min_to_obstacle_mm": 10.0,
+        "nearest": "bath_door_leaf",
+        "length_mm": 14775.0,
+        "waypoints_mm": [
+          [
+            4500,
+            875
+          ],
+          [
+            -1450,
+            875
+          ],
+          [
+            -1450,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7350
+          ],
+          [
+            850,
+            7350
+          ],
+          [
+            850,
+            7300
+          ]
+        ]
+      },
+      {
+        "pulled": [
+          "chair4_0"
+        ],
+        "hits": [
+          "chair4_0"
+        ],
+        "outside_floor_mm2": 0.0,
+        "min_to_obstacle_mm": 0.0,
+        "nearest": "chair4_0",
+        "length_mm": 14775.0,
+        "waypoints_mm": [
+          [
+            4500,
+            875
+          ],
+          [
+            -1450,
+            875
+          ],
+          [
+            -1450,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7350
+          ],
+          [
+            850,
+            7350
+          ],
+          [
+            850,
+            7300
+          ]
+        ]
+      },
+      {
+        "pulled": [
+          "chair4_1"
+        ],
+        "hits": [
+          "chair4_1"
+        ],
+        "outside_floor_mm2": 0.0,
+        "min_to_obstacle_mm": 0.0,
+        "nearest": "chair4_1",
+        "length_mm": 14775.0,
+        "waypoints_mm": [
+          [
+            4500,
+            875
+          ],
+          [
+            -1450,
+            875
+          ],
+          [
+            -1450,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7350
+          ],
+          [
+            850,
+            7350
+          ],
+          [
+            850,
+            7300
+          ]
+        ]
+      },
+      {
+        "pulled": [
+          "chair4_2"
+        ],
+        "hits": [],
+        "outside_floor_mm2": 0.0,
+        "min_to_obstacle_mm": 10.0,
+        "nearest": "bath_door_leaf",
+        "length_mm": 14775.0,
+        "waypoints_mm": [
+          [
+            4500,
+            875
+          ],
+          [
+            -1450,
+            875
+          ],
+          [
+            -1450,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7350
+          ],
+          [
+            850,
+            7350
+          ],
+          [
+            850,
+            7300
+          ]
+        ]
+      },
+      {
+        "pulled": [
+          "chair4_3"
+        ],
+        "hits": [],
+        "outside_floor_mm2": 0.0,
+        "min_to_obstacle_mm": 10.0,
+        "nearest": "bath_door_leaf",
+        "length_mm": 14775.0,
+        "waypoints_mm": [
+          [
+            4500,
+            875
+          ],
+          [
+            -1450,
+            875
+          ],
+          [
+            -1450,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7350
+          ],
+          [
+            850,
+            7350
+          ],
+          [
+            850,
+            7300
+          ]
+        ]
+      },
+      {
+        "pulled": [
+          "chair4_0",
+          "chair4_1",
+          "chair4_2",
+          "chair4_3"
+        ],
+        "hits": [
+          "chair4_0",
+          "chair4_1"
+        ],
+        "outside_floor_mm2": 0.0,
+        "min_to_obstacle_mm": 0.0,
+        "nearest": "chair4_0",
+        "length_mm": 14775.0,
+        "waypoints_mm": [
+          [
+            4500,
+            875
+          ],
+          [
+            -1450,
+            875
+          ],
+          [
+            -1450,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7350
+          ],
+          [
+            850,
+            7350
+          ],
+          [
+            850,
+            7300
+          ]
+        ]
+      }
+    ],
+    "6": [
+      {
+        "pulled": [],
+        "hits": [],
+        "outside_floor_mm2": 0.0,
+        "min_to_obstacle_mm": 10.0,
+        "nearest": "bath_door_leaf",
+        "length_mm": 14775.0,
+        "waypoints_mm": [
+          [
+            4500,
+            875
+          ],
+          [
+            -1450,
+            875
+          ],
+          [
+            -1450,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7350
+          ],
+          [
+            850,
+            7350
+          ],
+          [
+            850,
+            7300
+          ]
+        ]
+      },
+      {
+        "pulled": [
+          "chair6_0"
+        ],
+        "hits": [
+          "chair6_0"
+        ],
+        "outside_floor_mm2": 0.0,
+        "min_to_obstacle_mm": 0.0,
+        "nearest": "chair6_0",
+        "length_mm": 14775.0,
+        "waypoints_mm": [
+          [
+            4500,
+            875
+          ],
+          [
+            -1450,
+            875
+          ],
+          [
+            -1450,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7350
+          ],
+          [
+            850,
+            7350
+          ],
+          [
+            850,
+            7300
+          ]
+        ]
+      },
+      {
+        "pulled": [
+          "chair6_1"
+        ],
+        "hits": [
+          "chair6_1"
+        ],
+        "outside_floor_mm2": 0.0,
+        "min_to_obstacle_mm": 0.0,
+        "nearest": "chair6_1",
+        "length_mm": 14775.0,
+        "waypoints_mm": [
+          [
+            4500,
+            875
+          ],
+          [
+            -1450,
+            875
+          ],
+          [
+            -1450,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7350
+          ],
+          [
+            850,
+            7350
+          ],
+          [
+            850,
+            7300
+          ]
+        ]
+      },
+      {
+        "pulled": [
+          "chair6_2"
+        ],
+        "hits": [
+          "chair6_2"
+        ],
+        "outside_floor_mm2": 0.0,
+        "min_to_obstacle_mm": 0.0,
+        "nearest": "chair6_2",
+        "length_mm": 14775.0,
+        "waypoints_mm": [
+          [
+            4500,
+            875
+          ],
+          [
+            -1450,
+            875
+          ],
+          [
+            -1450,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7350
+          ],
+          [
+            850,
+            7350
+          ],
+          [
+            850,
+            7300
+          ]
+        ]
+      },
+      {
+        "pulled": [
+          "chair6_3"
+        ],
+        "hits": [],
+        "outside_floor_mm2": 0.0,
+        "min_to_obstacle_mm": 10.0,
+        "nearest": "bath_door_leaf",
+        "length_mm": 14775.0,
+        "waypoints_mm": [
+          [
+            4500,
+            875
+          ],
+          [
+            -1450,
+            875
+          ],
+          [
+            -1450,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7350
+          ],
+          [
+            850,
+            7350
+          ],
+          [
+            850,
+            7300
+          ]
+        ]
+      },
+      {
+        "pulled": [
+          "chair6_4"
+        ],
+        "hits": [],
+        "outside_floor_mm2": 0.0,
+        "min_to_obstacle_mm": 10.0,
+        "nearest": "bath_door_leaf",
+        "length_mm": 14775.0,
+        "waypoints_mm": [
+          [
+            4500,
+            875
+          ],
+          [
+            -1450,
+            875
+          ],
+          [
+            -1450,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7350
+          ],
+          [
+            850,
+            7350
+          ],
+          [
+            850,
+            7300
+          ]
+        ]
+      },
+      {
+        "pulled": [
+          "chair6_5"
+        ],
+        "hits": [],
+        "outside_floor_mm2": 0.0,
+        "min_to_obstacle_mm": 10.0,
+        "nearest": "bath_door_leaf",
+        "length_mm": 14775.0,
+        "waypoints_mm": [
+          [
+            4500,
+            875
+          ],
+          [
+            -1450,
+            875
+          ],
+          [
+            -1450,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7350
+          ],
+          [
+            850,
+            7350
+          ],
+          [
+            850,
+            7300
+          ]
+        ]
+      },
+      {
+        "pulled": [
+          "chair6_0",
+          "chair6_1",
+          "chair6_2",
+          "chair6_3",
+          "chair6_4",
+          "chair6_5"
+        ],
+        "hits": [
+          "chair6_0",
+          "chair6_1",
+          "chair6_2"
+        ],
+        "outside_floor_mm2": 0.0,
+        "min_to_obstacle_mm": 0.0,
+        "nearest": "chair6_0",
+        "length_mm": 14775.0,
+        "waypoints_mm": [
+          [
+            4500,
+            875
+          ],
+          [
+            -1450,
+            875
+          ],
+          [
+            -1450,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            7350
+          ],
+          [
+            850,
+            7350
+          ],
+          [
+            850,
+            7300
+          ]
+        ]
+      }
+    ]
+  },
+  "family_table": {
+    "old_shallow_north_overlap_mm2": 101500.0,
+    "new_shallow_north_overlap_mm2": 0.0,
+    "new_shallow_north_gap_mm": 40.00000000000001,
+    "new_reading_chair_mm": 50.0,
+    "new_reading_legs_mm": 50.0
+  }
+}
