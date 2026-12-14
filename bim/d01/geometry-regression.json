@@ -1,0 +1,64 @@
+{
+  "B01_input_sha256": "7aa6b6739eb2bad0dfe8c4bc9daabaa706cec61e2e0ca6c7d6cd3a1e7cbe574a",
+  "D01_input_sha256": "86d94a3130c0d08dc5106f37f11985327c868571daec8fd2d5c021de6b17fc66",
+  "represented_products": [
+    2970,
+    2956
+  ],
+  "retained_geometries_equal_count": 2956,
+  "removed_by_type": {
+    "IfcCableCarrierFitting": 7,
+    "IfcCableCarrierSegment": 7
+  },
+  "removed_GUID_to_tag": {
+    "0$qS$NL09HYvqtQ0sbByK4": "L03-S0551.1",
+    "09CCqGbR9UqxE14oWb$J19": "NET-B-1054",
+    "09vymoBmvHceCDTJKDb2ei": "L03-S0495.1",
+    "0BCFkdhBDUaf3Z6Ec2$0Vi": "L02-B-852",
+    "0dR6xS6RvNvPOLvl9PlYDY": "L05-B-1008",
+    "0h2K0Uim9S7ArMr$8glzEc": "CTL-S0185.1",
+    "0j8Z0z3sXLAuXFPJQy$btT": "L03-B-921",
+    "0psmUSg05Uc9vpZGV1AGC3": "L03-B-883",
+    "12B0V9zjzL$PCAuIyeb0WB": "L05-S0682.1",
+    "1O4MhGMdbLChgrM56UvwMx": "L02-S0449.1",
+    "1Ym_Wc3eLSEAHLL6il3cOW": "L05-S0675.1",
+    "27c1wAV6THQ9nMPhgyvwYf": "CTL-B-657",
+    "34qFEMvOrNEBc4Sq_MVU4U": "NET-S0743.1",
+    "3G8UXi7VTPWBsAOpMXs1JS": "L05-B-1011"
+  },
+  "ports": [
+    5520,
+    5492
+  ],
+  "connections": [
+    2760,
+    2746
+  ],
+  "removed_attachment_ports": [
+    "0AEYX24zTQweSicUycO$B$",
+    "0MpnUk3XvP08WltcpQGRhM",
+    "0SPACpzijJa94Jl5YLrCmm",
+    "0wqbNGr4nIXO$7J66FyG5T",
+    "2rr9F8jmLP1BF4hqK4tltO",
+    "3YAr6t6uzQnAaCKvMzAtqo",
+    "3ZH1Z1V5vS3w6yS0QPnVoF"
+  ],
+  "protected_classes": {
+    "IfcWall": 39,
+    "IfcDoor": 8,
+    "IfcWindow": 8,
+    "IfcSpace": 13,
+    "IfcDistributionCircuit": 35,
+    "IfcDistributionSystem": 49,
+    "IfcLightFixture": 67
+  },
+  "verified_field_locations": [
+    "CW-0022.1",
+    "L03-S0507.1",
+    "L03-LT-AN-01",
+    "family_entry_header",
+    "FA-0086.1",
+    "EA-0098.1"
+  ],
+  "limits": "Quantized world mesh triangles at 0.01 mm; intended single-tool repeatability, not survey accuracy. Port topology check does not certify circuit wiring, HVAC, hydraulic or physical installation."
+}

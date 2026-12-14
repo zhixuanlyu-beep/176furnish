@@ -154,7 +154,7 @@ def main():
     assert current_route["length_mm"]-prior_route["length_mm"]==520
 
     tests={
-        "package_manifests":{p.relative_to(BIM).as_posix():manifest(p) for p in sorted(BIM.rglob("SHA256SUMS.txt"))},
+        "package_manifests":{p.relative_to(BIM).as_posix():manifest(p) for p in sorted(p for source in (B01, C02, REV, ARC) for p in source.rglob("SHA256SUMS.txt"))},
         "unchanged_architecture_layout_sha256":LAYOUT_SHA,
         "c01_ifc_DATA_rows_preserved_in_C02":len(c01),
         "B01_ifc_DATA_rows":len(active), "B01_changed_IFC_points":changed,
