@@ -1,0 +1,5 @@
+* -text
+*.ifc binary
+*.pdf binary
+*.png binary
+*.svg text

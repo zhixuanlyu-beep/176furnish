@@ -1,0 +1,140 @@
+{
+  "base_ifc_sha256": "7aa6b6739eb2bad0dfe8c4bc9daabaa706cec61e2e0ca6c7d6cd3a1e7cbe574a",
+  "basis": "B01 model; measured boxes not yet supplied; no drawing set released for construction",
+  "field_points": {
+    "P1": {
+      "label": "洗烘固定取篮点",
+      "plan_reference_mm": [
+        4500,
+        875
+      ],
+      "existing_tag": "CW-0022.1",
+      "cold_AABB_mm": [
+        4787.5,
+        500.0,
+        537.5911,
+        4812.5,
+        2420.0,
+        562.4089
+      ],
+      "nearest_nominal_wall": {
+        "name": "wall_balconyB_div1_0",
+        "center_plan_distance_mm": 797.6472
+      },
+      "sample_only_local_pickup_motion": [
+        {
+          "west_of_original_start_mm": 0,
+          "plan_overlap_mm2": 13950.0,
+          "plan_gap_to_this_AABB_mm": 0.0
+        },
+        {
+          "west_of_original_start_mm": 10,
+          "plan_overlap_mm2": 7750.0,
+          "plan_gap_to_this_AABB_mm": 0.0
+        },
+        {
+          "west_of_original_start_mm": 22.5,
+          "plan_overlap_mm2": 0.0,
+          "plan_gap_to_this_AABB_mm": 0.0
+        },
+        {
+          "west_of_original_start_mm": 23,
+          "plan_overlap_mm2": 0.0,
+          "plan_gap_to_this_AABB_mm": 0.5
+        },
+        {
+          "west_of_original_start_mm": 50,
+          "plan_overlap_mm2": 0.0,
+          "plan_gap_to_this_AABB_mm": 27.5
+        }
+      ],
+      "measure": "带载篮外宽/外深、实际提手与篮底/顶高、能站和拿篮的位置，以及冷水现装外包络（包含配件和护罩）。在未确认点位前不要求把起点西移。"
+    },
+    "P2": {
+      "label": "主卧交接段低位参考点和竖管",
+      "plan_reference_mm": [
+        -20,
+        6850
+      ],
+      "conduit_tag": "L03-S0507.1",
+      "optical_reference_tag": "L03-LT-AN-01",
+      "conduit_plan_hit_mm2": 400.0,
+      "nearest_nominal_wall": {
+        "name": "wall_A_west_0",
+        "center_plan_distance_mm": 400.0
+      },
+      "measure": "以墙面、柜面或合法独立构造为准，记录真实垂直件的位置和突出量、光学参考是否对应实体灯具；不可默认藏在图中墙内。"
+    },
+    "P3": {
+      "label": "家庭厅门楣与送回风",
+      "cut_Y_mm": 2784,
+      "model_tags": [
+        "family_entry_header",
+        "FA-0086.1",
+        "EA-0098.1"
+      ],
+      "duct_geom_overlap_xyz_mm": [
+        185.0,
+        1980.0,
+        155.0
+      ],
+      "measure": "实测梁底、吊顶底和既有合法穿越位置；记录保温后的设备/管件圆角与检修空间。未经批准不得打梁或移动管路。"
+    }
+  },
+  "world_AABB_xyz_minmax_mm": {
+    "CW-0022.1": [
+      4787.5,
+      500.0,
+      537.5911,
+      4812.5,
+      2420.0,
+      562.4089
+    ],
+    "L03-S0507.1": [
+      -30.0,
+      6840.0,
+      280.0,
+      -10.0,
+      6860.0,
+      2673.0
+    ],
+    "L03-LT-AN-01": [
+      -29.0,
+      6841.0656,
+      274.0,
+      -11.0,
+      6858.9344,
+      286.0
+    ],
+    "family_entry_header": [
+      -2400.0,
+      2724.0,
+      2100.0,
+      -900.0,
+      2844.0,
+      2800.0
+    ],
+    "FA-0086.1": [
+      -1942.5,
+      1620.0,
+      2457.5,
+      -1757.5,
+      3840.0,
+      2642.5
+    ],
+    "EA-0098.1": [
+      -1942.5,
+      1860.0,
+      2487.5,
+      -1757.5,
+      4080.0,
+      2672.5
+    ]
+  },
+  "limits": [
+    "模型筛查不等同已安装障碍",
+    "光学参考点不是灯体",
+    "只模拟一次提篮局部平移，不能推导整条路线安全",
+    "结构、湿区和供配电须由适格人员现场核验"
+  ]
+}

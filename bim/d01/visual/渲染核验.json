@@ -1,0 +1,37 @@
+{
+  "input_ifc_sha256": "86d94a3130c0d08dc5106f37f11985327c868571daec8fd2d5c021de6b17fc66",
+  "ifc_products_with_geometry": 2956,
+  "feature_counts_by_page": {
+    "01": {
+      "water": 301,
+      "light": 822,
+      "power": 1138,
+      "air": 208,
+      "low": 296
+    },
+    "02": {
+      "water": 301
+    },
+    "03": {
+      "power": 1138
+    },
+    "04": {
+      "light": 822,
+      "low": 296
+    },
+    "05": {
+      "air": 208
+    },
+    "06": {
+      "tagged_slice_members": [
+        "family_entry_header",
+        "FA-0086.1",
+        "EA-0098.1",
+        "CW-0062.4"
+      ],
+      "overlap_xz_area_mm2": 28675.0,
+      "slice_y_mm": 2784
+    }
+  },
+  "limits": "Geometry read from the SHA-pinned coordination IFC. Architectural walls cut to low context in axonometry only; no edits. Candidate geometries, not as built."
+}

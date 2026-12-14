@@ -1,0 +1,97 @@
+{
+  "scope": "B01 coordination IFC + C02 graph / integrated routes, not installation guidance",
+  "sha256": {
+    "data/layout.json": "43d05041bb114d46940afd5bd437956f020de4da9d7da26662963cc46629ba45",
+    "bim/integrated/layout-integrated.json": "0b344c5c5907d8b307c92e3b46cbf289d60dd6dcb0210f8da53253241e5e3074",
+    "bim/bonsai-mep-c02/coordination.json": "42856b9347dc52a425ab663e1792833b61eae87f30bb1fd095382710fdc35cd3",
+    "bim/integrated/routes-B01.json": "447d5be10a199eb13b60a105c5b44874e918c00a3411674ff81c609096149297",
+    "bim/integrated/route-mep-screen-B01.json": "ee02c4a0bab04ce0c83dcce5df9b561a769d276313c9b5eba9ced136c7bf17cd",
+    "bim/bimcraft-b01/layout-B01.json": "e17a6c759f55f40b33b4fecd6a22d22c6ecf18061d81da73e4c355d0bbf15137",
+    "bim/revit-r105/lighting/L06.csv": "cfe9c3d7e9b7dcec5ea05ee27c5d731b28e7fe97912815e4c45b2ee5f312991f",
+    "bim/bonsai-mep-c02/source/L06.csv": "cfe9c3d7e9b7dcec5ea05ee27c5d731b28e7fe97912815e4c45b2ee5f312991f",
+    "bim/bimcraft-b01/176furnish-B01-coordination.ifc": "7aa6b6739eb2bad0dfe8c4bc9daabaa706cec61e2e0ca6c7d6cd3a1e7cbe574a",
+    "bim/bonsai-mep-c02/01-逐点定位.csv": "45cb4af1568bb7e178117736e438d0ed5ead1984286fc51660a55cdbf2501e01",
+    "bim/bonsai-mep-c02/02-管段分段与中心线.csv": "ff85361c9a3cec6794d1c71f22fc517c7dcc023d9f1a80a6d888824273445dcc",
+    "bim/bonsai-mep-c02/03-配电回路表.csv": "9696fb3e7665fa4acc85e621a5468c83526365b08fcb47a840a5e2566bface8c",
+    "bim/bonsai-mep-c02/04-照明控制映射.csv": "8da2cbb1bd3550b987094f702450e1278c6c79db79c7f9e1521fb581ed1c01d6",
+    "bim/bonsai-mep-c02/10-房间覆盖清单.csv": "65fd50400dbc6b12e4a54c078a2fc4aa2bc0115469f936e0991eb912aca0bf68"
+  },
+  "functional_rooms": 12,
+  "C02_schedule_10_points": 254,
+  "C02_room_vs_xy": {
+    "CD-1-OUT": [
+      "Living",
+      "Balcony_A"
+    ],
+    "L05-SW-Balcony_A": [
+      "Balcony_A",
+      "Living"
+    ]
+  },
+  "circuit_count": 35,
+  "normalized_carrier_edges": 1133,
+  "normalized_carrier_nodes": 1171,
+  "optical_points": 67,
+  "groups_excluding_LV": 32,
+  "DB_to_point_skips_own_box": [
+    "BN1-01",
+    "BS-01",
+    "CT-01"
+  ],
+  "box_to_point_visits_other_box": [
+    "AR1-01",
+    "BM2-01",
+    "BM2-02",
+    "BN1-01",
+    "BS-01",
+    "CT-01"
+  ],
+  "control_reserve": "L01-LV-CT",
+  "panel_overlap_pairs": 10,
+  "coaxial_drop_pairs": 8,
+  "other_overlap_pairs": {
+    "末端／末端": 2,
+    "末端／家具外包络": 14,
+    "末端／动态区": 3
+  },
+  "dry_island_hold": {
+    "segment": "P01-S0833.1",
+    "start_mm": [
+      3800,
+      -350,
+      2682
+    ],
+    "end_mm": [
+      3800,
+      -350,
+      360
+    ],
+    "top_mm": 850
+  },
+  "B01_integrated_only": {
+    "entry": {
+      "length_mm": 4540.0,
+      "B01_C02_flags": [
+        "NET-PT-09",
+        "CTL-PT-00",
+        "L01-SW-Hall",
+        "CTL-S0249.1",
+        "L01-S0392.1",
+        "NET-S0814.1",
+        "V-SAF"
+      ]
+    },
+    "laundry": {
+      "length_mm": 15295.0,
+      "B01_C02_flags": [
+        "L03-LT-AN-01",
+        "CW-0022.1",
+        "L03-S0507.1"
+      ]
+    },
+    "guest": {
+      "length_mm": 3790.0,
+      "B01_C02_flags": []
+    }
+  }
+}

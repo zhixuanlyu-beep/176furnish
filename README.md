@@ -1,6 +1,10 @@
-# 176furnish · B01 综合设计协调
+# 176furnish · D01 联合深化
 
-**当前交付从 [B01 综合索引](bim/integrated/README.md) 开始。** [BIMCraft 原生模型](bim/bimcraft-b01/176furnish-B01.bimc)负责布局编辑，[B01 协调 IFC](bim/bimcraft-b01/176furnish-B01-coordination.ifc)负责跨专业交接，[综合 A3 图册](bim/integrated/176furnish-B01-integrated-layout.pdf)负责审阅和现场核验准备。墙体、门窗、原始户型及固定机电不动。交付不是施工图。
+**本分支从 [D01 交付索引](bim/d01/README.md) 开始。** 发布范围：机电 IFC 拓扑清理、客房入口路线、12 区现场核验、照明与通风的交接审查以及六张更新渲染图。原始户型与 B01 几何基线保留。设计协调，不用于开孔、放线、采购或施工。
+
+## B01 已发布基线
+
+**B01 阶段交付从 [B01 综合索引](bim/integrated/README.md) 开始。** [BIMCraft 原生模型](bim/bimcraft-b01/176furnish-B01.bimc)负责布局编辑，[B01 协调 IFC](bim/bimcraft-b01/176furnish-B01-coordination.ifc)负责跨专业交接，[综合 A3 图册](bim/integrated/176furnish-B01-integrated-layout.pdf)负责审阅和现场核验准备。墙体、门窗、原始户型及固定机电不动。交付不是施工图。
 
 综合版采用 Revit C01 儿童椅修正、Bonsai C02 机电和 L06 照明、BIMCraft B01 局部布局。自然通风和旧照明研究是独立的模型证据。洗烘至主卧衣柜的同端点路线多走 520 mm，机电几何筛查提示从 16 项降到 3 项，仍须现场核查。
 

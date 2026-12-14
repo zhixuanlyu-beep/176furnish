@@ -1,0 +1,1261 @@
+{
+  "scope": "C02, B01 and D01 shared bindings and air geometry. Design review only.",
+  "checked_IFCs": [
+    "176furnish-R105-C01-MEP-C02.ifc",
+    "176furnish-B01-coordination.ifc",
+    "176furnish-D01-MEP.ifc"
+  ],
+  "sources_sha256": {
+    "data/layout.json": "43d05041bb114d46940afd5bd437956f020de4da9d7da26662963cc46629ba45",
+    "data/schedules/ventilation.json": "be1d8c5fc6904d5862d90baf0a01cd4bbeba9fcd95b5102cd64e72f9d6616961",
+    "tables/逐室新风风量.csv": "d9aacc2ccead91374b34d22e0d82b6fb61a3c221fb99b6bddc1c787942ee5352",
+    "bim/integrated/layout-integrated.json": "0b344c5c5907d8b307c92e3b46cbf289d60dd6dcb0210f8da53253241e5e3074",
+    "bim/revit-r105/lighting/L06.csv": "cfe9c3d7e9b7dcec5ea05ee27c5d731b28e7fe97912815e4c45b2ee5f312991f",
+    "bim/revit-r105/lighting/evidence.json": "2e6d1bb37b5efcd6d6ce4053767de84c577108162bc589f91924c7a710cb4e0c",
+    "bim/bonsai-mep-c02/coordination.json": "42856b9347dc52a425ab663e1792833b61eae87f30bb1fd095382710fdc35cd3",
+    "bim/bonsai-mep-c02/04-照明控制映射.csv": "8da2cbb1bd3550b987094f702450e1278c6c79db79c7f9e1521fb581ed1c01d6",
+    "bim/bonsai-mep-c02/176furnish-R105-C01-MEP-C02.ifc": "8b1bd468cc5d48e7ae808d6c4a8d8ac744d866966c3fd33bf773f225c4e981c9",
+    "bim/bimcraft-b01/176furnish-B01-coordination.ifc": "7aa6b6739eb2bad0dfe8c4bc9daabaa706cec61e2e0ca6c7d6cd3a1e7cbe574a",
+    "bim/r105-deliverables/ventilation/geometry.json": "88404659fc48fba029cf13effdac78af71e7497ec4b8b4c5052fba08f5786dbc",
+    "bim/r105-deliverables/ventilation/summary.csv": "57e6609e4d548b9941d292a13d23b1569cea6f7b058f83f291528584062f37dd",
+    "bim/r105-deliverables/ventilation/flows.csv": "0fb1de283ba63591697c9dc335530ac3a311e84e2ec5c0a7be92c00ca921b7ae"
+  },
+  "IFC_bindings_checked": 123,
+  "rooms": {
+    "Bedroom_A": {
+      "wind_node": "A",
+      "groups": {
+        "A": [
+          "A-01",
+          "A-02",
+          "A-03",
+          "A-04",
+          "A-05"
+        ],
+        "AN": [
+          "AN-01"
+        ],
+        "AR1": [
+          "AR1-01"
+        ],
+        "AR2": [
+          "AR2-01"
+        ],
+        "AW": [
+          "AW-01"
+        ]
+      },
+      "scene_off_groups": [
+        "AN",
+        "AR1",
+        "AR2"
+      ],
+      "air_mm": {
+        "FA-T-A": [
+          2730,
+          7280,
+          2490
+        ]
+      },
+      "label": "主卧",
+      "feed": "L03",
+      "switch": "L03-SW-Bedroom_A",
+      "switch_xy_zone": "Bedroom_A",
+      "switch_C02_room": "Bedroom_A",
+      "R105_reference_only": {
+        "old_supply_mm": [
+          6400,
+          6700
+        ],
+        "old_transfer_mm": [
+          250,
+          6207
+        ],
+        "different_supply_xy_mm": 3715.5
+      }
+    },
+    "Bedroom_B": {
+      "wind_node": "B",
+      "groups": {
+        "B": [
+          "B-01",
+          "B-02",
+          "B-03"
+        ],
+        "BR": [
+          "BR-01"
+        ],
+        "BT": [
+          "BT-01",
+          "BT-02"
+        ]
+      },
+      "scene_off_groups": [
+        "BR"
+      ],
+      "air_mm": {
+        "FA-T-B": [
+          2890,
+          4140,
+          2490
+        ]
+      },
+      "label": "儿童房",
+      "feed": "L04",
+      "switch": "L04-SW-Bedroom_B",
+      "switch_xy_zone": "Bedroom_B",
+      "switch_C02_room": "Bedroom_B",
+      "R105_reference_only": {
+        "old_supply_mm": [
+          3850,
+          3500
+        ],
+        "old_transfer_mm": [
+          580,
+          3600
+        ],
+        "different_supply_xy_mm": 1153.8
+      }
+    },
+    "Bedroom_D": {
+      "wind_node": "D",
+      "groups": {
+        "D": [
+          "D-01",
+          "D-02",
+          "D-03"
+        ],
+        "DR": [
+          "DR-01"
+        ]
+      },
+      "scene_off_groups": [
+        "DR"
+      ],
+      "air_mm": {
+        "FA-T-D": [
+          1660,
+          -4450,
+          2490
+        ]
+      },
+      "label": "客房",
+      "feed": "L05",
+      "switch": "L05-SW-Bedroom_D",
+      "switch_xy_zone": "Bedroom_D",
+      "switch_C02_room": "Bedroom_D",
+      "R105_reference_only": {
+        "old_supply_mm": [
+          3150,
+          -6262
+        ],
+        "old_transfer_mm": [
+          -60,
+          -3600
+        ],
+        "different_supply_xy_mm": 2345.9
+      }
+    },
+    "Study": {
+      "wind_node": "Family",
+      "groups": {
+        "F": [
+          "F-01",
+          "F-02",
+          "F-03",
+          "F-04"
+        ],
+        "FT": [
+          "FT-01",
+          "FT-02"
+        ]
+      },
+      "scene_off_groups": [],
+      "air_mm": {
+        "FA-T-F": [
+          -2750,
+          4910,
+          2480
+        ],
+        "EA-T-F": [
+          -1500,
+          4660,
+          2490
+        ]
+      },
+      "label": "家庭厅",
+      "feed": "L04",
+      "switch": "L04-SW-Study",
+      "switch_xy_zone": "Study",
+      "switch_C02_room": "Study",
+      "R105_reference_only": {
+        "old_supply_mm": [
+          -3300,
+          5500
+        ],
+        "old_transfer_mm": [
+          -1500,
+          2784
+        ],
+        "different_supply_xy_mm": 806.6
+      }
+    },
+    "Living": {
+      "wind_node": "Living",
+      "groups": {
+        "L": [
+          "L-01",
+          "L-02",
+          "L-03",
+          "L-04",
+          "L-05",
+          "L-06"
+        ],
+        "LR": [
+          "LR-01"
+        ]
+      },
+      "scene_off_groups": [],
+      "air_mm": {
+        "FA-T-L": [
+          -3050,
+          -2600,
+          2480
+        ],
+        "EA-T-L": [
+          -2100,
+          -1280,
+          2500
+        ]
+      },
+      "label": "客厅",
+      "feed": "L01",
+      "switch": "L01-SW-Living",
+      "switch_xy_zone": "Living",
+      "switch_C02_room": "Living",
+      "R105_reference_only": {
+        "old_supply_mm": [
+          -3800,
+          -5000
+        ],
+        "old_transfer_mm": [
+          -1000,
+          200
+        ],
+        "different_supply_xy_mm": 2514.5
+      }
+    },
+    "C_Prep_Dining": {
+      "wind_node": "M",
+      "groups": {
+        "C": [
+          "C-01",
+          "C-02",
+          "C-03"
+        ],
+        "CC": [
+          "CC-01",
+          "CC-02"
+        ],
+        "CI": [
+          "CI-01",
+          "CI-02"
+        ],
+        "CT": [
+          "CT-01",
+          "CT-02"
+        ]
+      },
+      "scene_off_groups": [],
+      "air_mm": {
+        "EA-T-C": [
+          1950,
+          -980,
+          2490
+        ]
+      },
+      "label": "餐区／西厨",
+      "feed": "L02",
+      "switch": "L02-SW-C_Prep_Dining",
+      "switch_xy_zone": "C_Prep_Dining",
+      "switch_C02_room": "C_Prep_Dining"
+    },
+    "Kitchen": {
+      "wind_node": "M",
+      "groups": {
+        "K": [
+          "K-01",
+          "K-02"
+        ],
+        "KT": [
+          "KT-01",
+          "KT-02",
+          "KT-03"
+        ]
+      },
+      "scene_off_groups": [
+        "K"
+      ],
+      "air_mm": {
+        "KE-INT": [
+          2060,
+          2430,
+          1980
+        ]
+      },
+      "label": "厨房",
+      "feed": "L02",
+      "switch": "L02-SW-Kitchen",
+      "switch_xy_zone": "Kitchen",
+      "switch_C02_room": "Kitchen"
+    },
+    "Hall": {
+      "wind_node": "Hall_W + M",
+      "groups": {
+        "H": [
+          "H-01",
+          "H-02",
+          "H-03",
+          "H-04"
+        ],
+        "HS": [
+          "HS-01"
+        ]
+      },
+      "scene_off_groups": [],
+      "air_mm": {},
+      "label": "玄关／过厅",
+      "feed": "L01",
+      "switch": "L01-SW-Hall",
+      "switch_xy_zone": "Hall",
+      "switch_C02_room": "Hall"
+    },
+    "Balcony_A": {
+      "wind_node": "AS",
+      "groups": {
+        "LA": [
+          "LA-01",
+          "LA-02"
+        ]
+      },
+      "scene_off_groups": [],
+      "air_mm": {},
+      "label": "休闲阳台",
+      "feed": "L05",
+      "switch": "L05-SW-Balcony_A",
+      "switch_xy_zone": "Living",
+      "switch_C02_room": "Balcony_A"
+    },
+    "Balcony_B": {
+      "wind_node": "Balcony_B",
+      "groups": {
+        "LB": [
+          "LB-01",
+          "LB-02",
+          "LB-03"
+        ],
+        "LT": [
+          "LT-01"
+        ]
+      },
+      "scene_off_groups": [],
+      "air_mm": {},
+      "label": "洗烘阳台",
+      "feed": "L05",
+      "switch": "L05-SW-Balcony_B",
+      "switch_xy_zone": "Balcony_B",
+      "switch_C02_room": "Balcony_B"
+    },
+    "Bath_A": {
+      "wind_node": null,
+      "groups": {
+        "BA": [
+          "BA-01"
+        ],
+        "BM1": [
+          "BM1-01",
+          "BM1-02"
+        ],
+        "BN1": [
+          "BN1-01"
+        ]
+      },
+      "scene_off_groups": [
+        "BN1"
+      ],
+      "air_mm": {
+        "EXA-INT": [
+          840,
+          9040,
+          2520
+        ]
+      },
+      "label": "主卫",
+      "feed": "L03",
+      "switch": "L03-SW-Bath_A",
+      "switch_xy_zone": "Bedroom_A",
+      "switch_C02_room": "Bedroom_A"
+    },
+    "Bath_Public": {
+      "wind_node": null,
+      "groups": {
+        "BM2": [
+          "BM2-01",
+          "BM2-02"
+        ],
+        "BN2": [
+          "BN2-01"
+        ],
+        "BP": [
+          "BP-01",
+          "BP-02"
+        ],
+        "BS": [
+          "BS-01"
+        ]
+      },
+      "scene_off_groups": [
+        "BN2"
+      ],
+      "air_mm": {
+        "EXB-INT": [
+          760,
+          2220,
+          2500
+        ]
+      },
+      "label": "客卫",
+      "feed": "L05",
+      "switch": "L05-SW-Bath_Public",
+      "switch_xy_zone": "Hall",
+      "switch_C02_room": "Hall"
+    }
+  },
+  "lighting_review": {
+    "top_faces": 44,
+    "air_IFC_bounds": 148,
+    "normal_2700": {},
+    "lower_2550": {
+      "B-01": [
+        "FA-0089.4"
+      ],
+      "F-02": [
+        "FA-0087.1"
+      ],
+      "F-04": [
+        "FA-0088.1"
+      ],
+      "H-02": [
+        "EA-0097.1",
+        "EA-0098.1",
+        "EA-0101.4",
+        "FA-0086.1"
+      ],
+      "H-03": [
+        "FA-0084.1",
+        "FA-0085.1",
+        "FA-0092.1",
+        "FA-TR-CORE"
+      ],
+      "H-04": [
+        "FA-0084.1"
+      ],
+      "K-01": [
+        "EA-0095-B1",
+        "EA-0095.1",
+        "EA-0095.2"
+      ],
+      "K-02": [
+        "EA-0094.1",
+        "HRV1"
+      ],
+      "L-04": [
+        "FA-0092.1"
+      ],
+      "L-06": [
+        "FA-0092.1"
+      ],
+      "D-01": [
+        "FA-0092-B3",
+        "FA-0092.3",
+        "FA-0092.4"
+      ],
+      "LB-01": [
+        "FA-0081-B1",
+        "FA-0081.1",
+        "FA-0081.2"
+      ]
+    },
+    "lower_pairs": 25,
+    "lower_points": 12,
+    "lower_section_hits": {
+      "B-01": [
+        "FA-0089.4"
+      ],
+      "F-02": [
+        "FA-0087.1"
+      ],
+      "H-02": [
+        "EA-0097.1",
+        "EA-0098.1",
+        "FA-0086.1"
+      ],
+      "H-03": [
+        "FA-0084.1",
+        "FA-0085.1",
+        "FA-0092.1",
+        "FA-TR-CORE"
+      ],
+      "H-04": [
+        "FA-0084.1"
+      ],
+      "K-01": [
+        "EA-0095.1",
+        "EA-0095.2"
+      ],
+      "K-02": [
+        "EA-0094.1",
+        "HRV1"
+      ],
+      "L-04": [
+        "FA-0092.1"
+      ],
+      "L-06": [
+        "FA-0092.1"
+      ],
+      "D-01": [
+        "FA-0092-B3",
+        "FA-0092.3",
+        "FA-0092.4"
+      ],
+      "LB-01": [
+        "FA-0081-B1",
+        "FA-0081.1",
+        "FA-0081.2"
+      ]
+    },
+    "lower_section_pairs": 22,
+    "lower_section_points": 11,
+    "rejected_broad_hit_XY_gap_mm": {
+      "F-04": {
+        "FA-0088.1": 77.19
+      },
+      "H-02": {
+        "EA-0101.4": 7.44
+      },
+      "K-01": {
+        "EA-0095-B1": 5.54
+      }
+    },
+    "conditional_xy_study_not_active": {
+      "B-01": {
+        "delta_xy_mm": [
+          0,
+          -90
+        ],
+        "trial_xyz_mm": [
+          1380.0,
+          3920.0,
+          2550
+        ],
+        "move_mm": 90.0,
+        "min_XY_to_air_section_mm": 27.5
+      },
+      "F-02": {
+        "delta_xy_mm": [
+          0,
+          -80
+        ],
+        "trial_xyz_mm": [
+          -460.0,
+          3590.0,
+          2550
+        ],
+        "move_mm": 80.0,
+        "min_XY_to_air_section_mm": 27.5
+      },
+      "H-02": {
+        "delta_xy_mm": [
+          40,
+          210
+        ],
+        "trial_xyz_mm": [
+          -1600.0,
+          2110.0,
+          2550
+        ],
+        "move_mm": 213.8,
+        "min_XY_to_air_section_mm": 27.5
+      },
+      "H-03": {
+        "delta_xy_mm": [
+          210,
+          -160
+        ],
+        "trial_xyz_mm": [
+          -230.0,
+          555.0,
+          2550
+        ],
+        "move_mm": 264.0,
+        "min_XY_to_air_section_mm": 22.5
+      },
+      "H-04": {
+        "delta_xy_mm": [
+          0,
+          -160
+        ],
+        "trial_xyz_mm": [
+          710.0,
+          550.0,
+          2550
+        ],
+        "move_mm": 160.0,
+        "min_XY_to_air_section_mm": 27.5
+      },
+      "K-01": {
+        "delta_xy_mm": [
+          0,
+          110
+        ],
+        "trial_xyz_mm": [
+          2320.0,
+          1260.0,
+          2550
+        ],
+        "move_mm": 110.0,
+        "min_XY_to_air_section_mm": 27.5
+      },
+      "K-02": {
+        "delta_xy_mm": [
+          -30,
+          90
+        ],
+        "trial_xyz_mm": [
+          3380.0,
+          1350.0,
+          2550
+        ],
+        "move_mm": 94.9,
+        "min_XY_to_air_section_mm": 20.42
+      },
+      "L-04": {
+        "delta_xy_mm": [
+          -120,
+          0
+        ],
+        "trial_xyz_mm": [
+          -665.0,
+          -2090.0,
+          2550
+        ],
+        "move_mm": 120.0,
+        "min_XY_to_air_section_mm": 29.41
+      },
+      "L-06": {
+        "delta_xy_mm": [
+          -80,
+          0
+        ],
+        "trial_xyz_mm": [
+          -660.0,
+          -610.0,
+          2550
+        ],
+        "move_mm": 80.0,
+        "min_XY_to_air_section_mm": 20.87
+      },
+      "D-01": {
+        "delta_xy_mm": [
+          -120,
+          0
+        ],
+        "trial_xyz_mm": [
+          610.0,
+          -4330.0,
+          2550
+        ],
+        "move_mm": 120.0,
+        "min_XY_to_air_section_mm": 27.5
+      },
+      "LB-01": {
+        "delta_xy_mm": [
+          -60,
+          -120
+        ],
+        "trial_xyz_mm": [
+          4490.0,
+          690.0,
+          2550
+        ],
+        "move_mm": 134.2,
+        "min_XY_to_air_section_mm": 22.5
+      }
+    },
+    "lower_section_pairs_after_joint_xy_trial": 0,
+    "residual_AABB_only_after_trial": {
+      "F-04": [
+        "FA-0088.1"
+      ]
+    },
+    "scope": "Optical faces vs air AABBs and primitive sections only; NO new routing, photometry, penetration or product selection.",
+    "mirror_BM2_01_y_mm": {
+      "optical": [
+        1364.0,
+        1436.0
+      ],
+      "south_wall": 1370.0,
+      "cabinet": 1430,
+      "wall_intrusion": 6.0,
+      "mockup_width_for_10_each_side": 40.0
+    },
+    "AC_plan_only": {
+      "D-03": {
+        "device": "AC04",
+        "xy_to_box_mm": 102.0,
+        "reference_radius_mm": 130.0,
+        "optical_z_mm": 2700.0
+      },
+      "BT-02": {
+        "device": "AC03",
+        "xy_to_box_mm": 21.0,
+        "reference_radius_mm": 130.0,
+        "optical_z_mm": 1350.0
+      },
+      "FT-02": {
+        "device": "AC05",
+        "xy_to_box_mm": 147.0,
+        "reference_radius_mm": 150.0,
+        "optical_z_mm": 1350.0
+      }
+    },
+    "D_bed": {
+      "supply_xy_in_nominal_bed": true,
+      "xy_offset_from_centre_mm": [
+        -28.0,
+        -138.0
+      ],
+      "DR_01_mm": [
+        2640.0,
+        -3185.0,
+        1300.0
+      ],
+      "DR_east_of_bed_mm": 202.0
+    }
+  },
+  "ventilation": {
+    "wind_replay": {
+      "cases": 58,
+      "directional_edges": 928,
+      "max_edge_delta_m3h_lt": 1e-06,
+      "max_main_delta_m3h_lt": 1e-06
+    },
+    "density_kg_m3": 1.2,
+    "Cd": 0.6,
+    "input_m3h": {
+      "night": {
+        "A": 60,
+        "B": 30
+      },
+      "guest_night": {
+        "A": 60,
+        "B": 30,
+        "D": 60
+      }
+    },
+    "imposed_returns_F_L_C_fractions": {
+      "equal": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "all_F": [
+        1,
+        0,
+        0
+      ],
+      "all_L": [
+        0,
+        1,
+        0
+      ],
+      "all_C": [
+        0,
+        0,
+        1
+      ]
+    },
+    "family_closed_area_m2": 0.014,
+    "sealed_window_tests": {
+      "night": {
+        "door_only": {
+          "half": {
+            "A": {
+              "net_cm2": 40.0,
+              "m3h": 60,
+              "q_over_area_ms": 4.167,
+              "dp_Pa": 28.9352
+            },
+            "B": {
+              "net_cm2": 40.0,
+              "m3h": 30,
+              "q_over_area_ms": 2.083,
+              "dp_Pa": 7.2338
+            }
+          },
+          "base": {
+            "A": {
+              "net_cm2": 80.0,
+              "m3h": 60,
+              "q_over_area_ms": 2.083,
+              "dp_Pa": 7.2338
+            },
+            "B": {
+              "net_cm2": 80.0,
+              "m3h": 30,
+              "q_over_area_ms": 1.042,
+              "dp_Pa": 1.8084
+            }
+          },
+          "twice": {
+            "A": {
+              "net_cm2": 160.0,
+              "m3h": 60,
+              "q_over_area_ms": 1.042,
+              "dp_Pa": 1.8084
+            },
+            "B": {
+              "net_cm2": 160.0,
+              "m3h": 30,
+              "q_over_area_ms": 0.521,
+              "dp_Pa": 0.4521
+            }
+          },
+          "schedule": {
+            "A": {
+              "net_cm2": 333.33,
+              "m3h": 60,
+              "q_over_area_ms": 0.5,
+              "dp_Pa": 0.4167
+            },
+            "B": {
+              "net_cm2": 166.67,
+              "m3h": 30,
+              "q_over_area_ms": 0.5,
+              "dp_Pa": 0.4167
+            }
+          }
+        },
+        "extra_family_door_closed": {
+          "equal": {
+            "family_to_hall_m3h": 60.0,
+            "signed_dp_Pa": 2.3621
+          },
+          "all_F": {
+            "family_to_hall_m3h": 0.0,
+            "signed_dp_Pa": 0.0
+          },
+          "all_L": {
+            "family_to_hall_m3h": 90.0,
+            "signed_dp_Pa": 5.3146
+          },
+          "all_C": {
+            "family_to_hall_m3h": 90.0,
+            "signed_dp_Pa": 5.3146
+          }
+        }
+      },
+      "guest_night": {
+        "door_only": {
+          "half": {
+            "A": {
+              "net_cm2": 40.0,
+              "m3h": 60,
+              "q_over_area_ms": 4.167,
+              "dp_Pa": 28.9352
+            },
+            "B": {
+              "net_cm2": 40.0,
+              "m3h": 30,
+              "q_over_area_ms": 2.083,
+              "dp_Pa": 7.2338
+            },
+            "D": {
+              "net_cm2": 40.0,
+              "m3h": 60,
+              "q_over_area_ms": 4.167,
+              "dp_Pa": 28.9352
+            }
+          },
+          "base": {
+            "A": {
+              "net_cm2": 80.0,
+              "m3h": 60,
+              "q_over_area_ms": 2.083,
+              "dp_Pa": 7.2338
+            },
+            "B": {
+              "net_cm2": 80.0,
+              "m3h": 30,
+              "q_over_area_ms": 1.042,
+              "dp_Pa": 1.8084
+            },
+            "D": {
+              "net_cm2": 80.0,
+              "m3h": 60,
+              "q_over_area_ms": 2.083,
+              "dp_Pa": 7.2338
+            }
+          },
+          "twice": {
+            "A": {
+              "net_cm2": 160.0,
+              "m3h": 60,
+              "q_over_area_ms": 1.042,
+              "dp_Pa": 1.8084
+            },
+            "B": {
+              "net_cm2": 160.0,
+              "m3h": 30,
+              "q_over_area_ms": 0.521,
+              "dp_Pa": 0.4521
+            },
+            "D": {
+              "net_cm2": 160.0,
+              "m3h": 60,
+              "q_over_area_ms": 1.042,
+              "dp_Pa": 1.8084
+            }
+          },
+          "schedule": {
+            "A": {
+              "net_cm2": 333.33,
+              "m3h": 60,
+              "q_over_area_ms": 0.5,
+              "dp_Pa": 0.4167
+            },
+            "B": {
+              "net_cm2": 166.67,
+              "m3h": 30,
+              "q_over_area_ms": 0.5,
+              "dp_Pa": 0.4167
+            },
+            "D": {
+              "net_cm2": 333.33,
+              "m3h": 60,
+              "q_over_area_ms": 0.5,
+              "dp_Pa": 0.4167
+            }
+          }
+        },
+        "extra_family_door_closed": {
+          "equal": {
+            "family_to_hall_m3h": 40.0,
+            "signed_dp_Pa": 1.0498
+          },
+          "all_F": {
+            "family_to_hall_m3h": -60.0,
+            "signed_dp_Pa": -2.3621
+          },
+          "all_L": {
+            "family_to_hall_m3h": 90.0,
+            "signed_dp_Pa": 5.3146
+          },
+          "all_C": {
+            "family_to_hall_m3h": 90.0,
+            "signed_dp_Pa": 5.3146
+          }
+        }
+      }
+    },
+    "same_wind_and_openings_tests": {
+      "S_beds_shut": {
+        "off": {
+          "A": {
+            "window_in_m3h": -9.743,
+            "door_out_m3h": -9.743
+          },
+          "B": {
+            "window_in_m3h": 11.2317,
+            "door_out_m3h": 11.2317
+          },
+          "D": {
+            "window_in_m3h": -9.7451,
+            "door_out_m3h": -9.7451
+          }
+        },
+        "night_equal": {
+          "A": {
+            "window_in_m3h": -68.1261,
+            "door_out_m3h": -8.1261
+          },
+          "B": {
+            "window_in_m3h": -18.0215,
+            "door_out_m3h": 11.9785
+          },
+          "D": {
+            "window_in_m3h": -8.8815,
+            "door_out_m3h": -8.8815
+          }
+        },
+        "night_all_F": {
+          "A": {
+            "window_in_m3h": -68.1209,
+            "door_out_m3h": -8.1209
+          },
+          "B": {
+            "window_in_m3h": -18.0179,
+            "door_out_m3h": 11.9821
+          },
+          "D": {
+            "window_in_m3h": -8.8806,
+            "door_out_m3h": -8.8806
+          }
+        },
+        "night_all_L": {
+          "A": {
+            "window_in_m3h": -68.1256,
+            "door_out_m3h": -8.1256
+          },
+          "B": {
+            "window_in_m3h": -18.0212,
+            "door_out_m3h": 11.9788
+          },
+          "D": {
+            "window_in_m3h": -8.8805,
+            "door_out_m3h": -8.8805
+          }
+        },
+        "night_all_C": {
+          "A": {
+            "window_in_m3h": -68.1283,
+            "door_out_m3h": -8.1283
+          },
+          "B": {
+            "window_in_m3h": -18.023,
+            "door_out_m3h": 11.977
+          },
+          "D": {
+            "window_in_m3h": -8.8831,
+            "door_out_m3h": -8.8831
+          }
+        },
+        "guest_night_equal": {
+          "A": {
+            "window_in_m3h": -67.4732,
+            "door_out_m3h": -7.4732
+          },
+          "B": {
+            "window_in_m3h": -17.5953,
+            "door_out_m3h": 12.4047
+          },
+          "D": {
+            "window_in_m3h": -67.601,
+            "door_out_m3h": -7.601
+          }
+        },
+        "guest_night_all_F": {
+          "A": {
+            "window_in_m3h": -67.4584,
+            "door_out_m3h": -7.4584
+          },
+          "B": {
+            "window_in_m3h": -17.5862,
+            "door_out_m3h": 12.4138
+          },
+          "D": {
+            "window_in_m3h": -67.5995,
+            "door_out_m3h": -7.5995
+          }
+        },
+        "guest_night_all_L": {
+          "A": {
+            "window_in_m3h": -67.4728,
+            "door_out_m3h": -7.4728
+          },
+          "B": {
+            "window_in_m3h": -17.5951,
+            "door_out_m3h": 12.4049
+          },
+          "D": {
+            "window_in_m3h": -67.5992,
+            "door_out_m3h": -7.5992
+          }
+        },
+        "guest_night_all_C": {
+          "A": {
+            "window_in_m3h": -67.4776,
+            "door_out_m3h": -7.4776
+          },
+          "B": {
+            "window_in_m3h": -17.598,
+            "door_out_m3h": 12.402
+          },
+          "D": {
+            "window_in_m3h": -67.6039,
+            "door_out_m3h": -7.6039
+          }
+        }
+      },
+      "W_beds_shut": {
+        "off": {
+          "A": {
+            "window_in_m3h": -2.9929,
+            "door_out_m3h": -2.9929
+          },
+          "B": {
+            "window_in_m3h": -2.9932,
+            "door_out_m3h": -2.9932
+          },
+          "D": {
+            "window_in_m3h": -2.9936,
+            "door_out_m3h": -2.9936
+          }
+        },
+        "night_equal": {
+          "A": {
+            "window_in_m3h": -57.7982,
+            "door_out_m3h": 2.2018
+          },
+          "B": {
+            "window_in_m3h": -31.3804,
+            "door_out_m3h": -1.3804
+          },
+          "D": {
+            "window_in_m3h": -2.1277,
+            "door_out_m3h": -2.1277
+          }
+        },
+        "night_all_F": {
+          "A": {
+            "window_in_m3h": -57.7813,
+            "door_out_m3h": 2.2187
+          },
+          "B": {
+            "window_in_m3h": -31.3528,
+            "door_out_m3h": -1.3528
+          },
+          "D": {
+            "window_in_m3h": -2.1268,
+            "door_out_m3h": -2.1268
+          }
+        },
+        "night_all_L": {
+          "A": {
+            "window_in_m3h": -57.7988,
+            "door_out_m3h": 2.2012
+          },
+          "B": {
+            "window_in_m3h": -31.3814,
+            "door_out_m3h": -1.3814
+          },
+          "D": {
+            "window_in_m3h": -2.1263,
+            "door_out_m3h": -2.1263
+          }
+        },
+        "night_all_C": {
+          "A": {
+            "window_in_m3h": -57.8018,
+            "door_out_m3h": 2.1982
+          },
+          "B": {
+            "window_in_m3h": -31.3863,
+            "door_out_m3h": -1.3863
+          },
+          "D": {
+            "window_in_m3h": -2.1296,
+            "door_out_m3h": -2.1296
+          }
+        },
+        "guest_night_equal": {
+          "A": {
+            "window_in_m3h": -57.3725,
+            "door_out_m3h": 2.6275
+          },
+          "B": {
+            "window_in_m3h": -29.8185,
+            "door_out_m3h": 0.1815
+          },
+          "D": {
+            "window_in_m3h": -57.6447,
+            "door_out_m3h": 2.3553
+          }
+        },
+        "guest_night_all_F": {
+          "A": {
+            "window_in_m3h": -57.3356,
+            "door_out_m3h": 2.6644
+          },
+          "B": {
+            "window_in_m3h": -29.5543,
+            "door_out_m3h": 0.4457
+          },
+          "D": {
+            "window_in_m3h": -57.6446,
+            "door_out_m3h": 2.3554
+          }
+        },
+        "guest_night_all_L": {
+          "A": {
+            "window_in_m3h": -57.3747,
+            "door_out_m3h": 2.6253
+          },
+          "B": {
+            "window_in_m3h": -29.8427,
+            "door_out_m3h": 0.1573
+          },
+          "D": {
+            "window_in_m3h": -57.6423,
+            "door_out_m3h": 2.3577
+          }
+        },
+        "guest_night_all_C": {
+          "A": {
+            "window_in_m3h": -57.3786,
+            "door_out_m3h": 2.6214
+          },
+          "B": {
+            "window_in_m3h": -29.8941,
+            "door_out_m3h": 0.1059
+          },
+          "D": {
+            "window_in_m3h": -57.6467,
+            "door_out_m3h": 2.3533
+          }
+        }
+      }
+    },
+    "summer_B_zero_crossing_guest_night_scaled_together": {
+      "equal": {
+        "bracket_FATB_m3h": [
+          11.707,
+          11.708
+        ]
+      },
+      "all_F": {
+        "bracket_FATB_m3h": [
+          11.709,
+          11.71
+        ]
+      },
+      "all_L": {
+        "bracket_FATB_m3h": [
+          11.708,
+          11.709
+        ]
+      },
+      "all_C": {
+        "bracket_FATB_m3h": [
+          11.706,
+          11.707
+        ]
+      }
+    },
+    "all_runs_balance": {
+      "max_node_m3h_lt": 1e-08,
+      "max_loop_pa_lt": 1e-09
+    },
+    "scope": "Steady isothermal ideal pressure network. Fixed balanced terminal flows only; no fan curve, stack, leakage, HVAC mixing, delivered outdoor air or noise guarantee."
+  }
+}

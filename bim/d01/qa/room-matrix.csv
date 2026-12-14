@@ -1,0 +1,13 @@
+﻿功能区,IFC空间,清单点数,XY落区点数,归此区但点在外,点在此但归外区,仅有内部节点等的系统,待核界面数,光点数,控制组数,组号,馈线,控制入口,入口XY落区
+玄关／过厅,Hall_1；Hall_2,17,17,,,AC1；AC2；AC3；AC4；AC5；CW；F01；HW；L02；L03；L04；P01；P02；P04；P05；P06；P07；P08；P09；P10；P11；P12；P13；P14；P15；P16；P17；P19；P20；P21；P22,1,5,2,H；HS,L01,L01-SW-Hall,玄关／过厅
+家庭厅,Study,20,20,,,CW；HW,2,6,2,F；FT,L04,L04-SW-Study,家庭厅
+主卧,Bedroom_A,23,23,,,,2,9,5,A；AN；AR1；AR2；AW,L03,L03-SW-Bedroom_A,主卧
+儿童房,Bedroom_B,17,17,,,,2,6,3,B；BR；BT,L04,L04-SW-Bedroom_B,儿童房
+客房,Bedroom_D,15,15,,,,2,4,2,D；DR,L05,L05-SW-Bedroom_D,客房
+主卫,Bath_A,23,23,,,EQ,5,4,3,BA；BM1；BN1,L03,L03-SW-Bath_A,主卧
+客卫,Bath_Public,31,31,,,EQ,5,6,4,BM2；BN2；BP；BS,L05,L05-SW-Bath_Public,玄关／过厅
+厨房,Kitchen,40,40,,,,6,5,2,K；KT,L02,L02-SW-Kitchen,厨房
+餐区／西厨,C_Prep_Dining,20,20,,,,0,9,4,C；CC；CI；CT,L02,L02-SW-C_Prep_Dining,餐区／西厨
+客厅,Living,24,24,CD-1-OUT,L05-SW-Balcony_A,,2,7,2,L；LR,L01,L01-SW-Living,客厅
+休闲阳台,Balcony_A,3,3,L05-SW-Balcony_A,CD-1-OUT,,0,2,1,LA,L05,L05-SW-Balcony_A,客厅
+洗烘阳台,Balcony_B,21,21,,,,5,4,2,LB；LT,L05,L05-SW-Balcony_B,洗烘阳台
