@@ -1,13 +1,13 @@
-# 176furnish｜B01 综合设计协调交付
+# 176furnish｜B01 综合设计协调（历史阶段）
 
-**以 B01 四座方案为当前协调模型。原始户型、墙体、门窗和固定机电保持不变。不是施工、采购、测绘或规范验收成果。**
+**当前交付请转到 [D01](../d01/README.md)。本页保留 B01 阶段的几何、界面和结果，不作为 D01 的 IFC、动线或施工说明。B01 原生 .bimc 仍是可编辑的家具布局源。**
 
-## 从这里打开
+## B01 阶段文件
 | 需要做什么 | 打开什么 | 适用范围 |
 |---|---|---|
 | 修改家具布局 | [BIMCraft 原生模型](../bimcraft-b01/176furnish-B01.bimc) | IPedrax/BIMCraft 1.0.0-pre.1 或兼容版本；建筑和家具编辑视图。 |
-| BIM 多专业协调 | [B01 协调 IFC](../bimcraft-b01/176furnish-B01-coordination.ifc) | 唯一当前 IFC 交接版。使用 C02 原 IFC，并写入 BIMCraft 复开核实的三处家具平移；不使用 BIMCraft 直接导出的 IFC。 |
-| 纸面审阅和坐标 | [综合 A3 图册](176furnish-B01-integrated-layout.pdf) · [综合布局 JSON](layout-integrated.json) | 三处坐标和三条指定路径；其它历史候选另列为参考。根目录 data/layout.json 仍是原 R10.5 图纸、模型及仿真的冻结坐标源。 |
+| BIM 多专业协调 | [B01 协调 IFC](../bimcraft-b01/176furnish-B01-coordination.ifc) | B01 阶段 IFC，现仅作对照。使用 C02 原 IFC，并写入 BIMCraft 复开核实的三处家具平移；不使用 BIMCraft 直接导出的 IFC。 |
+| 纸面审阅和坐标 | [综合 A3 图册](176furnish-B01-integrated-layout.pdf) · [综合布局 JSON](layout-integrated.json) | 三处坐标和三条指定路径；其它历史候选另列为参考。D01 洗烘归柜暂缓，客房入口请看 D01 同端点改良。根目录 data/layout.json 仍是原 R10.5 图纸、模型及仿真的冻结坐标源。 |
 | 查给排水、配电、弱电和暖通 | [C02 机电图册](../bonsai-mep-c02/176furnish-MEP-%E6%B7%B1%E5%8C%96%E5%9B%BE%E5%86%8C.pdf) · [C02 回路和路径](../bonsai-mep-c02) | 固定机电与其 IFC 系统沿用 C02；其图册、原同名 IFC/BLEND 均为家具移动前的阶段文件。 |
 | 查灯位与控制 | [L06 灯位表](../revit-r105/lighting/L06.csv) · [C02 控制映射](../bonsai-mep-c02/04-%E7%85%A7%E6%98%8E%E6%8E%A7%E5%88%B6%E6%98%A0%E5%B0%84.csv) | 67 个参考点逐个映射到 32 个控制组；另 1 个独立观影控制预留不发光。不是采购表、实测照度或 35 条强电回路的同义词。 |
 | 查自然通风 | [北京朝阳 58 个工况](../r105-deliverables/ventilation/README.md) | 开口几何已核与当前模型相同；稳态风压比较不包含热压和 C02 机械送排风，不能直接用来选机或证明夜间换气。 |

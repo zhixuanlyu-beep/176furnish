@@ -8,7 +8,7 @@ D01 从 GitHub [main ea4219b](https://github.com/zhixuanlyu-beep/176furnish/tree
 |---|---|---|
 | 多专业模型协调 | [D01 协调 IFC](mep/176furnish-D01-MEP.ifc) · [机电变更证据](mep/review.json) | 基于 B01/MEP-C02；墙体/门窗、家具、固定机电点和有效系统不移。 |
 | 继续编辑家具 | [B01 原生 BIMCraft](../bimcraft-b01/176furnish-B01.bimc) · [D01 布局交接 JSON](layout-D01.json) | B01 家具位置继续有效；直接从 BIMCraft 导出 IFC 会丢一部分机电信息，不能替代 D01 IFC。R10.5 的位置候选已单列为历史参考。 |
-| 看系统与剖面 | [D01 六页机电渲染 V02](visual/176furnish-D01-MEP-V02.pdf) | 从 D01 实体生成。供配电画的是模型预留线管和末端，非逐芯接线；固有冲突不被隐藏。 |
+| 看系统与剖面 | [D01 机电图册和六张 PNG](visual/README.md) | 从 D01 实体生成。供配电画的是模型预留线管和末端，非逐芯接线；固有冲突不被隐藏。 |
 | 看客房行动轨迹 | [同端点复核图](layout/%E5%AE%A2%E6%88%BF%E5%85%A5%E5%8F%A3%E5%90%8C%E7%AB%AF%E7%82%B9%E5%A4%8D%E6%A0%B8.pdf) · [路线条件与数值](layout/README.md) | 以模型包络为限，不把进得去说成床边深处和全部姿态已经通过。 |
 | 查照明、强弱电控制 | [点位交接与冻结项](qa/README.md) · [逐灯/控制索引](qa/control-index.csv) | 67 个光学点＋1 个观影预留；32 调光组与 35 回路不是一回事。 |
 | 查灯风联动与夜间通风 | [舒适性复验](comfort/README.md) | 同工况反证和低顶敏感性；不改变灯风点位或证明实测舒适性。 |

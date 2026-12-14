@@ -51,6 +51,12 @@ need(report['protected_classes']=={'IfcWall':39,'IfcDoor':8,'IfcWindow':8,'IfcSp
 g0,g1=report['represented_products']
 need(g0==2970 and g1==report['retained_geometries_equal_count']==2956,'retained shape count')
 mep=load(d/'mep'/'review.json')
+for rel, expected in mep['inputs'].items():
+    p = (root / rel).resolve()
+    need(p.is_relative_to(root.resolve()) and sha(p)==expected,'wrong original MEP input: '+rel)
+need(layer['coordination_release']['B01_integrated_layout_sha256']==sha(bim/'integrated'/'layout-integrated.json'),'D01 overlay is not anchored to B01 layout')
+removed = {row[k] for row in mep['removed'] for k in ('node_guid','segment_guid')}
+need(removed==set(report['removed_GUID_to_tag']),'removed IFC geometry and graph delta disagree')
 need(mep['outputs'][candidate.name]==sha(candidate),'MEP IFC hash mismatch')
 need(mep['outputs']['coordination-D01.json']==sha(d/'mep'/'coordination-D01.json'),'MEP JSON hash mismatch')
 need(mep['after']['logical_edges']==407 and mep['after']['circuits']==35 and mep['after']['original_points']==469,'MEP required retention')
@@ -70,7 +76,7 @@ with (d/'field'/'12区放样核验.csv').open(encoding='utf-8-sig',newline='') a
 need(len(checks)==13 and all(row[-2:]==['',''] for row in checks[1:]),'field should remain unmeasured')
 edges=load(d/'field'/'witnesses.json')
 need(edges['base_ifc_sha256']==sha(old) and set(edges['field_points'])=={'P1','P2','P3'},'P1-P3 anchored to inherited IFC')
-for p in (d/'README.md',d/'field'/'README.md',d/'visual'/'00-先读.md'):
+for p in sorted(d.rglob('*.md')):
     check_relative(p)
 content=''.join(manifests())
 if opts.rebuild_manifest:
