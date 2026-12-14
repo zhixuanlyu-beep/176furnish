@@ -1,0 +1,283 @@
+{
+  "reproduction_passed": true,
+  "all_models_collision_free": false,
+  "scope": "Independent IFC4 checks of simplified orthogonal bodies only. No Autodesk Revit, as-built, full user-operation or code-compliance validation.",
+  "C01": {
+    "ifcopenshell_validation_messages": 0,
+    "metres_per_model_unit": 0.001,
+    "unique_global_ids": 546,
+    "body_counts": {
+      "IfcAudioVisualAppliance": 1,
+      "IfcBuildingElementProxy": 26,
+      "IfcCovering": 13,
+      "IfcDoor": 8,
+      "IfcElectricAppliance": 4,
+      "IfcFurniture": 34,
+      "IfcLightFixture": 1,
+      "IfcSanitaryTerminal": 7,
+      "IfcSlab": 22,
+      "IfcSpace": 13,
+      "IfcWall": 39,
+      "IfcWindow": 8
+    },
+    "bodies_read": 176,
+    "mesh_oriented_edge_checks": 176,
+    "walls_union_m2": 13.12068,
+    "walls_overlap_mm2": 0.0,
+    "space_union_m2": 121.446272,
+    "space_overlap_mm2": 0.0,
+    "IfcSlab_union_m2": 123.657272,
+    "IfcSlab_overlap_mm2": 0.0,
+    "IfcCovering_union_m2": 122.121272,
+    "IfcCovering_overlap_mm2": 0.0,
+    "reference_Bath_A_width_depth_mm": [
+      1700,
+      1400
+    ],
+    "door_leaves_geometry": "closed; rotation/hinge dynamics not inferred",
+    "native_host_voids": 0,
+    "dining_seats": 4,
+    "active_source_furnishings": 43,
+    "unmatched_bodies": [],
+    "table_chair_plan_overlap_mm2": {
+      "desk/study_chair": 25000.0,
+      "table4/chair4_0": 75000.0,
+      "table4/chair4_1": 75000.0,
+      "table4/chair4_2": 75000.0,
+      "table4/chair4_3": 75000.0,
+      "child_desk/child_chair": 225000.0
+    },
+    "geometry_and_mapping_passed": true,
+    "closed_state_physical_pairs": 13203,
+    "closed_state_positive_intersections_mm3": {},
+    "physical_overlap_test_passed": true,
+    "reproduces_expected_clash_pattern": true,
+    "seat_to_NE_desk_leg_signed_x_gap_mm": 10.0,
+    "back_to_desktop_horizontal_gap_mm": 0.0,
+    "staged_rigid_chair_pull": [
+      {
+        "displacement_mm": [
+          0,
+          500
+        ],
+        "positive_intersections_mm3": {}
+      },
+      {
+        "displacement_mm": [
+          20,
+          0
+        ],
+        "positive_intersections_mm3": {}
+      }
+    ],
+    "file": "176furnish-R105-4p-C01.ifc",
+    "sha256": "a3ee67d112274fd7e503fdc2ebbc46e7638f18b2df668981b9e18a2221b38358",
+    "checks": 1696,
+    "errors": [],
+    "passed": true
+  },
+  "baseline_4p_vs_C01": {
+    "changed_geometry": [
+      "child_chair"
+    ],
+    "identical_product_guid_map": true,
+    "all_chair_layers_shifted_west_20_mm": true,
+    "passed": true
+  },
+  "versions": {
+    "python": "3.12.16",
+    "ifcopenshell": "0.8.4.post1",
+    "shapely": "2.1.2",
+    "numpy": "2.3.5",
+    "pytest": "8.3.5"
+  },
+  "tolerance": {
+    "coordinates_mm": 0.01,
+    "footprint_difference_mm2": 1.0,
+    "positive_intersection_mm3": 1.0
+  },
+  "source": {
+    "revision": "R10.5",
+    "commit": "b488a214c7655681e50efed061445afb90de3705",
+    "layout_sha256": "43d05041bb114d46940afd5bd437956f020de4da9d7da26662963cc46629ba45",
+    "scene_sha256": "4b61ac92a15d2954530977e2cd924010a1081bc8cbe4d98d9b30bb08fe083d08",
+    "axes_mm": "+X east / +Y north / +Z up; project origin, not a surveyed grid",
+    "raw_room_rectangles": 18,
+    "raw_zone_count": 12,
+    "source_zones_raw_m2": 122.121272,
+    "trimmed_space_count": 13,
+    "trimmed_zones_m2": 121.446272,
+    "trimmed_by_zone_m2": {
+      "Bedroom_A": 23.2112,
+      "Bath_A": 2.38,
+      "Bedroom_B": 11.018808,
+      "Study": 12.98079,
+      "Hall_1": 4.00094,
+      "Hall_2": 2.975,
+      "Bath_Public": 3.22252,
+      "Kitchen": 6.295344,
+      "Living": 24.67464,
+      "C_Prep_Dining": 12.243808,
+      "Bedroom_D": 12.500544,
+      "Balcony_A": 3.22685,
+      "Balcony_B": 2.715828
+    },
+    "wall_records": 39,
+    "wall_union_m2": 13.12068,
+    "deduplicated_wall_overlap_m2": 0.14399976,
+    "door_openings": 8,
+    "door_leaves": 9,
+    "windows_including_bays": 8,
+    "sills": 8,
+    "upper_solids": 17,
+    "unassigned_source_plan_patches_xyxy_mm": [
+      [
+        -120.0,
+        -120.0,
+        0.0,
+        0.0
+      ],
+      [
+        3976.0,
+        2724.0,
+        4216.0,
+        2844.0
+      ]
+    ],
+    "open_boundaries_without_upper_solids": [
+      "C_west_opening",
+      "former_C_door",
+      "former_kitchen_door"
+    ]
+  },
+  "models": [
+    {
+      "ifcopenshell_validation_messages": 0,
+      "metres_per_model_unit": 0.001,
+      "unique_global_ids": 546,
+      "body_counts": {
+        "IfcAudioVisualAppliance": 1,
+        "IfcBuildingElementProxy": 26,
+        "IfcCovering": 13,
+        "IfcDoor": 8,
+        "IfcElectricAppliance": 4,
+        "IfcFurniture": 34,
+        "IfcLightFixture": 1,
+        "IfcSanitaryTerminal": 7,
+        "IfcSlab": 22,
+        "IfcSpace": 13,
+        "IfcWall": 39,
+        "IfcWindow": 8
+      },
+      "bodies_read": 176,
+      "mesh_oriented_edge_checks": 176,
+      "walls_union_m2": 13.12068,
+      "walls_overlap_mm2": 0.0,
+      "space_union_m2": 121.446272,
+      "space_overlap_mm2": 0.0,
+      "IfcSlab_union_m2": 123.657272,
+      "IfcSlab_overlap_mm2": 0.0,
+      "IfcCovering_union_m2": 122.121272,
+      "IfcCovering_overlap_mm2": 0.0,
+      "reference_Bath_A_width_depth_mm": [
+        1700,
+        1400
+      ],
+      "door_leaves_geometry": "closed; rotation/hinge dynamics not inferred",
+      "native_host_voids": 0,
+      "dining_seats": 4,
+      "active_source_furnishings": 43,
+      "unmatched_bodies": [],
+      "table_chair_plan_overlap_mm2": {
+        "desk/study_chair": 25000.0,
+        "table4/chair4_0": 75000.0,
+        "table4/chair4_1": 75000.0,
+        "table4/chair4_2": 75000.0,
+        "table4/chair4_3": 75000.0,
+        "child_desk/child_chair": 225000.0
+      },
+      "geometry_and_mapping_passed": true,
+      "closed_state_physical_pairs": 13203,
+      "closed_state_positive_intersections_mm3": {
+        "child_desk / child_chair": 24000.0
+      },
+      "physical_overlap_test_passed": false,
+      "reproduces_expected_clash_pattern": true,
+      "seat_to_NE_desk_leg_signed_x_gap_mm": -10.0,
+      "back_to_desktop_horizontal_gap_mm": 0.0,
+      "file": "176furnish-R105-4p.ifc",
+      "sha256": "6d305b8ed6580b9da8997d3f468113c5fc2d021857b425d84c18c91e71391b94",
+      "checks": 1690,
+      "errors": [],
+      "passed": false
+    },
+    {
+      "ifcopenshell_validation_messages": 0,
+      "metres_per_model_unit": 0.001,
+      "unique_global_ids": 552,
+      "body_counts": {
+        "IfcAudioVisualAppliance": 1,
+        "IfcBuildingElementProxy": 26,
+        "IfcCovering": 13,
+        "IfcDoor": 8,
+        "IfcElectricAppliance": 4,
+        "IfcFurniture": 36,
+        "IfcLightFixture": 1,
+        "IfcSanitaryTerminal": 7,
+        "IfcSlab": 22,
+        "IfcSpace": 13,
+        "IfcWall": 39,
+        "IfcWindow": 8
+      },
+      "bodies_read": 178,
+      "mesh_oriented_edge_checks": 178,
+      "walls_union_m2": 13.12068,
+      "walls_overlap_mm2": 0.0,
+      "space_union_m2": 121.446272,
+      "space_overlap_mm2": 0.0,
+      "IfcSlab_union_m2": 123.657272,
+      "IfcSlab_overlap_mm2": 0.0,
+      "IfcCovering_union_m2": 122.121272,
+      "IfcCovering_overlap_mm2": 0.0,
+      "reference_Bath_A_width_depth_mm": [
+        1700,
+        1400
+      ],
+      "door_leaves_geometry": "closed; rotation/hinge dynamics not inferred",
+      "native_host_voids": 0,
+      "dining_seats": 6,
+      "active_source_furnishings": 45,
+      "unmatched_bodies": [],
+      "table_chair_plan_overlap_mm2": {
+        "desk/study_chair": 25000.0,
+        "table6/chair6_0": 75000.0,
+        "table6/chair6_1": 75000.0,
+        "table6/chair6_2": 75000.0,
+        "table6/chair6_3": 75000.0,
+        "table6/chair6_4": 75000.0,
+        "table6/chair6_5": 75000.0,
+        "child_desk/child_chair": 225000.0
+      },
+      "geometry_and_mapping_passed": true,
+      "closed_state_physical_pairs": 13530,
+      "closed_state_positive_intersections_mm3": {
+        "child_desk / child_chair": 24000.0
+      },
+      "physical_overlap_test_passed": false,
+      "reproduces_expected_clash_pattern": true,
+      "seat_to_NE_desk_leg_signed_x_gap_mm": -10.0,
+      "back_to_desktop_horizontal_gap_mm": 0.0,
+      "file": "176furnish-R105-6p.ifc",
+      "sha256": "3972a446b7942739a99d4c7c536db571c2cdb36e95a994b1811bafc7d2bc7c4f",
+      "checks": 1712,
+      "errors": [],
+      "passed": false
+    }
+  ],
+  "alternative_comparison": {
+    "common_bodies": 171,
+    "changed_product_guids": [],
+    "changed_envelopes_or_volumes": [],
+    "passed": true
+  }
+}

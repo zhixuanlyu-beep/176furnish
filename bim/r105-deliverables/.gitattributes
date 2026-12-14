@@ -1,0 +1,5 @@
+*.pdf -text -diff
+*.png -text -diff
+*.jpg -text -diff
+*.blend -text -diff
+*.npz -text -diff

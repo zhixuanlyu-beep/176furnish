@@ -1,0 +1,24 @@
+{
+  "mesh_counts_by_IFC_class": {
+    "IfcWall": 39,
+    "IfcDoor": 8,
+    "IfcBuildingElementProxy": 8,
+    "IfcWindow": 8,
+    "IfcSlab": 22,
+    "IfcFurniture": 34,
+    "IfcAudioVisualAppliance": 1,
+    "IfcElectricAppliance": 4,
+    "IfcSanitaryTerminal": 7
+  },
+  "purpose": "presentation only; walls, doors, windows and tall reference proxies clipped at 1.38 m; never saved to IFC",
+  "min_m": [
+    -4.4120001792907715,
+    -6.961999893188477,
+    -0.11999999731779099
+  ],
+  "max_m": [
+    6.860000133514404,
+    10.196999549865723,
+    2.799999952316284
+  ]
+}

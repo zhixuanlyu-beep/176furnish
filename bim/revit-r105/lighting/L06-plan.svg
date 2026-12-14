@@ -1,0 +1,476 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="420mm" viewBox="0 0 1485 2100">
+<rect x="0" y="0" width="1485" height="2100" fill="#fff"/>
+<text x="64" y="47" font-size="18" fill="#006760" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="start">176FURNISH    /    R10.5   +   L06</text>
+<text x="62" y="98" font-size="39" fill="#18354a" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="start">无主灯点位校核图</text>
+<text x="1422" y="48" font-size="18" fill="#18354a" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="end">灯光对位   /   EL–01</text>
+<text x="1422" y="87" font-size="20" fill="#18354a" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="400" text-anchor="end">12 区   ·   32 个调光组   ·   67 个光学参考点</text>
+<line x1="64" y1="121" x2="1421" y2="121" stroke="#b1c3c8" stroke-width="2"/>
+<rect x="760.0" y="184.3" width="522.0" height="381.0" rx="0" fill="#f8fafb" stroke="none" stroke-width="1"/>
+<rect x="578.0" y="336.3" width="182.0" height="217.0" rx="0" fill="#f8fafb" stroke="none" stroke-width="1"/>
+<rect x="578.0" y="184.3" width="170.0" height="140.0" rx="0" fill="#f8fafb" stroke="none" stroke-width="1"/>
+<rect x="684.0" y="565.3" width="333.6" height="330.3" rx="0" fill="#f8fafb" stroke="none" stroke-width="1"/>
+<rect x="279.0" y="565.3" width="393.0" height="330.3" rx="0" fill="#f8fafb" stroke="none" stroke-width="1"/>
+<rect x="279.0" y="907.6" width="251.0" height="159.4" rx="0" fill="#f8fafb" stroke="none" stroke-width="1"/>
+<rect x="542.0" y="1055.0" width="238.0" height="125.0" rx="0" fill="#f8fafb" stroke="none" stroke-width="1"/>
+<rect x="542.0" y="907.6" width="238.0" height="135.4" rx="0" fill="#f8fafb" stroke="none" stroke-width="1"/>
+<rect x="792.0" y="907.6" width="225.6" height="272.4" rx="0" fill="#f8fafb" stroke="none" stroke-width="1"/>
+<rect x="780.0" y="1055.0" width="12.0" height="125.0" rx="0" fill="#f8fafb" stroke="none" stroke-width="1"/>
+<rect x="202.8" y="1067.0" width="339.2" height="627.0" rx="0" fill="#f8fafb" stroke="none" stroke-width="1"/>
+<rect x="542.0" y="1180.0" width="66.0" height="514.0" rx="0" fill="#f8fafb" stroke="none" stroke-width="1"/>
+<rect x="530.0" y="1055.0" width="12.0" height="12.0" rx="0" fill="#f8fafb" stroke="none" stroke-width="1"/>
+<rect x="620.0" y="1180.0" width="397.6" height="299.8" rx="0" fill="#f8fafb" stroke="none" stroke-width="1"/>
+<rect x="608.0" y="1192.0" width="12.0" height="269.8" rx="0" fill="#f8fafb" stroke="none" stroke-width="1"/>
+<rect x="620.0" y="1491.8" width="397.6" height="314.4" rx="0" fill="#f8fafb" stroke="none" stroke-width="1"/>
+<rect x="202.8" y="1706.0" width="300.5" height="109.0" rx="0" fill="#f8fafb" stroke="none" stroke-width="1"/>
+<rect x="1029.6" y="907.6" width="99.7" height="272.4" rx="0" fill="#f8fafb" stroke="none" stroke-width="1"/>
+<rect x="992.0" y="222.3" width="180.0" height="200.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="694.0" y="575.3" width="200.0" height="120.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="717.6" y="1506.2" width="150.0" height="200.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="744.0" y="835.6" width="150.0" height="60.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="957.6" y="1515.0" width="60.0" height="240.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="212.8" y="1265.0" width="95.0" height="270.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="500.0" y="1255.0" width="8.0" height="245.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="392.0" y="565.3" width="170.0" height="70.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="279.0" y="645.0" width="65.0" height="100.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="282.0" y="867.6" width="90.0" height="40.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="870.0" y="1404.8" width="97.5" height="75.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="810.0" y="1419.8" width="60.0" height="60.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="630.0" y="1419.8" width="180.0" height="60.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="850.0" y="1202.5" width="160.0" height="75.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="690.0" y="1195.0" width="160.0" height="75.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="792.0" y="907.6" width="68.0" height="60.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="860.0" y="907.6" width="80.0" height="60.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="940.0" y="907.6" width="77.6" height="60.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="673.0" y="187.0" width="70.0" height="43.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="592.0" y="195.0" width="40.0" height="65.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="737.0" y="980.0" width="43.0" height="60.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="665.0" y="912.6" width="40.0" height="65.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="542.0" y="907.6" width="90.0" height="135.4" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="1041.6" y="931.0" width="75.0" height="65.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="279.0" y="745.0" width="45.0" height="117.6" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="222.0" y="1547.0" width="45.0" height="45.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="250.0" y="1605.0" width="35.0" height="35.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="578.0" y="336.3" width="170.0" height="60.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="897.6" y="835.6" width="120.0" height="60.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="355.0" y="763.0" width="35.0" height="35.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="945.0" y="222.3" width="35.0" height="35.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="1184.0" y="222.3" width="35.0" height="35.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="724.0" y="1493.8" width="40.0" height="12.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="760.0" y="184.3" width="60.0" height="54.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="748.0" y="336.3" width="12.0" height="60.0" rx="0" fill="#eef2f4" stroke="#cfdbdf" stroke-width="1.2"/>
+<rect x="1282.0" y="172.3" width="24.0" height="405.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="554.0" y="160.3" width="752.0" height="24.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="668.0" y="553.3" width="423.0" height="12.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="1242.0" y="553.3" width="40.0" height="12.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="554.0" y="172.3001" width="24.0" height="380.99989999999997" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="1017.6" y="565.3" width="24.0" height="74.7" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="1017.6" y="795.0" width="24.0" height="100.6" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="672.0" y="565.3" width="12.0" height="203.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="672.0" y="858.3" width="12.0" height="37.3" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="608.0" y="1479.8" width="433.6" height="12.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="1017.6" y="1180.0" width="24.0" height="55.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="1017.6" y="1400.0" width="24.0" height="79.8" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="608.0" y="1461.8" width="12.0" height="30.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="1017.6" y="1491.8" width="24.0" height="326.4" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="620.0" y="1806.2" width="112.0" height="12.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="896.0" y="1806.2" width="121.6" height="12.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="608.0" y="1581.8" width="12.0" height="236.4" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="503.3" y="1718.0" width="12.0" height="109.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="202.8" y="1694.0" width="60.0" height="12.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="462.8" y="1694.0" width="145.2" height="24.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="1129.3" y="895.6" width="12.0" height="18.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="1129.3" y="1168.0" width="12.0" height="24.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="1017.6" y="907.6" width="12.0" height="147.4" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="1017.6" y="1140.0" width="12.0" height="40.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="780.0" y="907.6" width="12.0" height="147.4" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="530.0" y="895.6" width="487.6" height="12.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="542.0" y="1043.0" width="98.0" height="12.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="720.0" y="1043.0" width="60.0" height="12.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="530.0" y="907.6" width="12.0" height="147.4" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="255.0" y="995.6" width="24.0" height="59.4" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="178.8" y="1043.0" width="100.2" height="24.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="255.0" y="541.3" width="323.0" height="24.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="255.0" y="565.3" width="24.0" height="342.3" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="178.8" y="1067.0" width="24.0" height="760.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="748.0" y="172.3" width="12.0" height="66.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="748.0" y="314.3" width="12.0" height="22.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="578.0" y="324.3" width="170.0" height="12.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="279.0" y="895.6" width="3.0" height="12.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="372.0" y="895.6" width="8.0" height="12.0" rx="0" fill="#80929b" stroke="none" stroke-width="1"/>
+<rect x="325.0" y="1668.5" width="140.0" height="3.5" rx="0" fill="#f7e8da" stroke="#cf8959" stroke-width="1.3"/>
+<rect x="1258.0" y="455.0" width="24.0" height="80.0" rx="0" fill="#f7e8da" stroke="#cf8959" stroke-width="1.3"/>
+<rect x="993.6" y="805.0" width="24.0" height="80.0" rx="0" fill="#f7e8da" stroke="#cf8959" stroke-width="1.3"/>
+<rect x="917.6" y="1782.2" width="85.0" height="24.0" rx="0" fill="#f7e8da" stroke="#cf8959" stroke-width="1.3"/>
+<rect x="480.0" y="565.3" width="85.0" height="24.0" rx="0" fill="#f7e8da" stroke="#cf8959" stroke-width="1.3"/>
+<rect x="776.0" y="983.0" width="4.0" height="54.0" rx="0" fill="#bacbd2" stroke="none" stroke-width="1"/>
+<circle cx="75" cy="225" r="7" fill="#174f8f" stroke="none" stroke-width="1"/>
+<text x="96" y="231" font-size="18" fill="#18354a" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="600" text-anchor="start">44   顶侧参考点</text>
+<circle cx="75" cy="262" r="7" fill="#006760" stroke="none" stroke-width="1"/>
+<text x="96" y="268" font-size="18" fill="#18354a" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="600" text-anchor="start">19   局部参考点</text>
+<circle cx="75" cy="299" r="7" fill="#7e4899" stroke="none" stroke-width="1"/>
+<text x="96" y="305" font-size="18" fill="#18354a" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="600" text-anchor="start">4   镜前参考点</text>
+<circle cx="75" cy="336" r="7" fill="#fff" stroke="#526c77" stroke-width="2.2"/>
+<text x="96" y="342" font-size="17" fill="#526c77" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="400" text-anchor="start">空心：本场景关闭</text>
+<circle cx="75" cy="374" r="10" fill="none" stroke="#be4b1a" stroke-width="2"/>
+<text x="96" y="380" font-size="17" fill="#526c77" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="400" text-anchor="start">橙圈：需联合复核</text>
+<rect x="65" y="404" width="20" height="15" rx="0" fill="#f7e8da" stroke="#cf8959" stroke-width="1.2"/>
+<text x="96" y="418" font-size="17" fill="#526c77" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="400" text-anchor="start">空调平面投影</text>
+<text x="75" y="503" font-size="18" fill="#18354a" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">N</text>
+<line x1="75" y1="521" x2="75" y2="606" stroke="#18354a" stroke-width="2"/>
+<path d="M 75 513 L 65 542 L 75 536 L 85 542 Z" fill="#18354a"/>
+<text x="116" y="598" font-size="17" fill="#18354a" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="400" text-anchor="start">北</text>
+<circle cx="771.5" cy="1040.0" r="11.7" fill="none" stroke="#be4b1a" stroke-width="2.1"/>
+<circle cx="926.0" cy="1772.0" r="11.7" fill="none" stroke="#be4b1a" stroke-width="2.1"/>
+<circle cx="991.5" cy="868.0" r="11.7" fill="none" stroke="#be4b1a" stroke-width="2.1"/>
+<circle cx="524.0" cy="604.0" r="11.7" fill="none" stroke="#be4b1a" stroke-width="2.1"/>
+<g data-key="AR1-01">
+<circle cx="960.0" cy="196.5" r="5.4" fill="#fff" stroke="#006760" stroke-width="2.15"/>
+<rect x="969.0" y="187.0" width="56.300000000000004" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="997.15" y="201.3" font-size="14.3" fill="#006760" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">AR1-01</text>
+</g>
+<g data-key="AR2-01">
+<circle cx="1202.0" cy="196.5" r="5.4" fill="#fff" stroke="#006760" stroke-width="2.15"/>
+<rect x="1136.6999999999998" y="187.0" width="56.300000000000004" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1164.85" y="201.3" font-size="14.3" fill="#006760" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">AR2-01</text>
+</g>
+<g data-key="BM1-01">
+<circle cx="669.0" cy="199.0" r="5.4" fill="#7e4899" stroke="#7e4899" stroke-width="2.15"/>
+<rect x="603.7" y="189.5" width="56.300000000000004" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="631.85" y="203.8" font-size="14.3" fill="#7e4899" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">BM1-01</text>
+</g>
+<g data-key="BM1-02">
+<circle cx="739.0" cy="199.0" r="5.4" fill="#7e4899" stroke="#7e4899" stroke-width="2.15"/>
+<rect x="748.0" y="189.5" width="56.300000000000004" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="776.15" y="203.8" font-size="14.3" fill="#7e4899" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">BM1-02</text>
+</g>
+<g data-key="BM2-01">
+<circle cx="771.5" cy="1040.0" r="5.4" fill="#7e4899" stroke="#7e4899" stroke-width="2.15"/>
+<rect x="743.35" y="1055.0" width="56.300000000000004" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="771.5" y="1069.3" font-size="14.3" fill="#7e4899" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">BM2-01</text>
+</g>
+<g data-key="BM2-02">
+<circle cx="771.5" cy="977.0" r="5.4" fill="#7e4899" stroke="#7e4899" stroke-width="2.15"/>
+<rect x="780.5" y="967.5" width="56.300000000000004" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="808.65" y="981.8" font-size="14.3" fill="#7e4899" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">BM2-02</text>
+</g>
+<g data-key="BN2-01">
+<circle cx="727.0" cy="1008.0" r="5.4" fill="#fff" stroke="#006760" stroke-width="2.15"/>
+<rect x="698.85" y="1017.0" width="56.300000000000004" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="727.0" y="1031.3" font-size="14.3" fill="#006760" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">BN2-01</text>
+</g>
+<g data-key="AN-01">
+<circle cx="618.0" cy="495.0" r="5.4" fill="#fff" stroke="#006760" stroke-width="2.15"/>
+<rect x="627.0" y="485.5" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="650.875" y="499.8" font-size="14.3" fill="#006760" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">AN-01</text>
+</g>
+<g data-key="BP-01">
+<circle cx="659.0" cy="1004.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="602.25" y="994.5" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="626.125" y="1008.8" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">BP-01</text>
+</g>
+<g data-key="BP-02">
+<circle cx="720.0" cy="953.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="696.125" y="925.0" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="720.0" y="939.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">BP-02</text>
+</g>
+<g data-key="BR-01">
+<circle cx="689.5" cy="625.3" r="5.4" fill="#fff" stroke="#006760" stroke-width="2.15"/>
+<rect x="698.5" y="615.8" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="722.375" y="630.0999999999999" font-size="14.3" fill="#006760" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">BR-01</text>
+</g>
+<g data-key="BS-01">
+<circle cx="586.5" cy="974.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="529.75" y="964.5" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="553.625" y="978.8" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">BS-01</text>
+</g>
+<g data-key="BT-01">
+<circle cx="922.0" cy="868.0" r="5.4" fill="#006760" stroke="#006760" stroke-width="2.15"/>
+<rect x="898.125" y="840.0" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="922.0" y="854.3" font-size="14.3" fill="#006760" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">BT-01</text>
+</g>
+<g data-key="BT-02">
+<circle cx="991.5" cy="868.0" r="5.4" fill="#006760" stroke="#006760" stroke-width="2.15"/>
+<rect x="967.625" y="834.0" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="991.5" y="848.3" font-size="14.3" fill="#006760" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">BT-02</text>
+</g>
+<g data-key="CI-01">
+<circle cx="889.0" cy="1237.5" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="865.125" y="1209.5" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="889.0" y="1223.8" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">CI-01</text>
+</g>
+<g data-key="CI-02">
+<circle cx="971.0" cy="1237.5" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="947.125" y="1209.5" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="971.0" y="1223.8" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">CI-02</text>
+</g>
+<g data-key="CT-01">
+<circle cx="718.0" cy="1232.5" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="694.125" y="1204.5" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="718.0" y="1218.8" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">CT-01</text>
+</g>
+<g data-key="CT-02">
+<circle cx="814.0" cy="1232.5" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="790.125" y="1204.5" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="814.0" y="1218.8" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">CT-02</text>
+</g>
+<g data-key="DR-01">
+<circle cx="884.0" cy="1498.5" r="5.4" fill="#fff" stroke="#006760" stroke-width="2.15"/>
+<rect x="860.125" y="1470.5" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="884.0" y="1484.8" font-size="14.3" fill="#006760" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">DR-01</text>
+</g>
+<g data-key="FT-02">
+<circle cx="524.0" cy="604.0" r="5.4" fill="#006760" stroke="#006760" stroke-width="2.15"/>
+<rect x="461.25" y="594.5" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="485.125" y="608.8" font-size="14.3" fill="#006760" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">FT-02</text>
+</g>
+<g data-key="LB-02">
+<circle cx="1082.0" cy="1031.0" r="3.6" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="1091.0" y="1021.5" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1114.875" y="1035.8" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">LB-02</text>
+</g>
+<g data-key="LR-01">
+<circle cx="267.5" cy="1622.5" r="3.6" fill="#006760" stroke="#006760" stroke-width="2.15"/>
+<rect x="276.5" y="1613.0" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="300.375" y="1627.3" font-size="14.3" fill="#006760" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">LR-01</text>
+</g>
+<g data-key="LT-01">
+<circle cx="1079.0" cy="1022.0" r="3.6" fill="#006760" stroke="#006760" stroke-width="2.15"/>
+<rect x="1022.25" y="1012.5" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1046.125" y="1026.8" font-size="14.3" fill="#006760" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">LT-01</text>
+</g>
+<g data-key="A-05">
+<circle cx="964.0" cy="247.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="944.4" y="256.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="964.0" y="270.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">A-05</text>
+</g>
+<g data-key="C-01">
+<circle cx="706.0" cy="1280.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="686.4" y="1289.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="706.0" y="1303.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">C-01</text>
+</g>
+<g data-key="C-02">
+<circle cx="929.0" cy="1280.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="909.4" y="1289.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="929.0" y="1303.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">C-02</text>
+</g>
+<g data-key="D-02">
+<circle cx="926.0" cy="1527.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="906.4" y="1536.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="926.0" y="1550.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">D-02</text>
+</g>
+<g data-key="D-03">
+<circle cx="926.0" cy="1772.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="906.4" y="1738.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="926.0" y="1752.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">D-03</text>
+</g>
+<g data-key="F-04">
+<circle cx="574.0" cy="648.5" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="554.4" y="620.5" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="574.0" y="634.8" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">F-04</text>
+</g>
+<g data-key="L-01">
+<circle cx="258.0" cy="1632.0" r="3.6" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="209.8" y="1622.5" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="229.4" y="1636.8" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">L-01</text>
+</g>
+<g data-key="BN1-01">
+<circle cx="706.5" cy="240.0" r="5.4" fill="#fff" stroke="#006760" stroke-width="2.15"/>
+<rect x="678.35" y="212.0" width="56.300000000000004" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="706.5" y="226.3" font-size="14.3" fill="#006760" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">BN1-01</text>
+</g>
+<g data-key="AW-01">
+<circle cx="705.0" cy="435.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="681.125" y="407.0" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="705.0" y="421.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">AW-01</text>
+</g>
+<g data-key="BA-01">
+<circle cx="659.0" cy="278.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="635.125" y="250.0" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="659.0" y="264.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">BA-01</text>
+</g>
+<g data-key="CC-01">
+<circle cx="672.0" cy="1442.0" r="5.4" fill="#006760" stroke="#006760" stroke-width="2.15"/>
+<rect x="648.125" y="1414.0" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="672.0" y="1428.3" font-size="14.3" fill="#006760" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">CC-01</text>
+</g>
+<g data-key="CC-02">
+<circle cx="760.0" cy="1442.0" r="5.4" fill="#006760" stroke="#006760" stroke-width="2.15"/>
+<rect x="736.125" y="1414.0" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="760.0" y="1428.3" font-size="14.3" fill="#006760" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">CC-02</text>
+</g>
+<g data-key="FT-01">
+<circle cx="428.0" cy="604.0" r="5.4" fill="#006760" stroke="#006760" stroke-width="2.15"/>
+<rect x="404.125" y="576.0" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="428.0" y="590.3" font-size="14.3" fill="#006760" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">FT-01</text>
+</g>
+<g data-key="HS-01">
+<circle cx="328.5" cy="914.0" r="5.4" fill="#006760" stroke="#006760" stroke-width="2.15"/>
+<rect x="304.625" y="886.0" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="328.5" y="900.3" font-size="14.3" fill="#006760" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">HS-01</text>
+</g>
+<g data-key="KT-01">
+<circle cx="826.0" cy="944.0" r="5.4" fill="#006760" stroke="#006760" stroke-width="2.15"/>
+<rect x="802.125" y="916.0" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="826.0" y="930.3" font-size="14.3" fill="#006760" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">KT-01</text>
+</g>
+<g data-key="KT-02">
+<circle cx="899.0" cy="949.0" r="5.4" fill="#006760" stroke="#006760" stroke-width="2.15"/>
+<rect x="875.125" y="921.0" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="899.0" y="935.3" font-size="14.3" fill="#006760" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">KT-02</text>
+</g>
+<g data-key="KT-03">
+<circle cx="977.0" cy="949.0" r="5.4" fill="#006760" stroke="#006760" stroke-width="2.15"/>
+<rect x="953.125" y="921.0" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="977.0" y="935.3" font-size="14.3" fill="#006760" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">KT-03</text>
+</g>
+<g data-key="LA-01">
+<circle cx="299.0" cy="1760.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="275.125" y="1732.0" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="299.0" y="1746.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">LA-01</text>
+</g>
+<g data-key="LA-02">
+<circle cx="440.0" cy="1759.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="416.125" y="1731.0" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="440.0" y="1745.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">LA-02</text>
+</g>
+<g data-key="LB-01">
+<circle cx="1075.0" cy="1099.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="1051.125" y="1071.0" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1075.0" y="1085.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">LB-01</text>
+</g>
+<g data-key="LB-03">
+<circle cx="1116.0" cy="936.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="1092.125" y="908.0" width="47.75" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1116.0" y="922.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">LB-03</text>
+</g>
+<g data-key="A-01">
+<circle cx="822.0" cy="514.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="802.4" y="486.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="822.0" y="500.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">A-01</text>
+</g>
+<g data-key="A-02">
+<circle cx="1213.0" cy="516.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="1193.4" y="488.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1213.0" y="502.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">A-02</text>
+</g>
+<g data-key="A-03">
+<circle cx="821.0" cy="257.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="801.4" y="229.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="821.0" y="243.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">A-03</text>
+</g>
+<g data-key="A-04">
+<circle cx="1228.0" cy="257.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="1208.4" y="229.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1228.0" y="243.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">A-04</text>
+</g>
+<g data-key="B-01">
+<circle cx="758.0" cy="779.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="738.4" y="751.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="758.0" y="765.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">B-01</text>
+</g>
+<g data-key="B-02">
+<circle cx="916.0" cy="739.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="896.4" y="711.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="916.0" y="725.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">B-02</text>
+</g>
+<g data-key="B-03">
+<circle cx="871.0" cy="648.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="851.4" y="620.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="871.0" y="634.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">B-03</text>
+</g>
+<g data-key="C-03">
+<circle cx="814.0" cy="1400.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="794.4" y="1372.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="814.0" y="1386.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">C-03</text>
+</g>
+<g data-key="D-01">
+<circle cx="693.0" cy="1613.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="673.4" y="1585.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="693.0" y="1599.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">D-01</text>
+</g>
+<g data-key="F-01">
+<circle cx="377.5" cy="813.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="357.9" y="785.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="377.5" y="799.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">F-01</text>
+</g>
+<g data-key="F-02">
+<circle cx="574.0" cy="813.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="554.4" y="785.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="574.0" y="799.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">F-02</text>
+</g>
+<g data-key="F-03">
+<circle cx="377.5" cy="648.5" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="357.9" y="620.5" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="377.5" y="634.8" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">F-03</text>
+</g>
+<g data-key="H-01">
+<circle cx="331.0" cy="980.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="311.4" y="952.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="331.0" y="966.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">H-01</text>
+</g>
+<g data-key="H-02">
+<circle cx="456.0" cy="990.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="436.4" y="962.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="456.0" y="976.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">H-02</text>
+</g>
+<g data-key="H-03">
+<circle cx="576.0" cy="1108.5" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="556.4" y="1080.5" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="576.0" y="1094.8" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">H-03</text>
+</g>
+<g data-key="H-04">
+<circle cx="691.0" cy="1109.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="671.4" y="1081.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="691.0" y="1095.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">H-04</text>
+</g>
+<g data-key="K-01">
+<circle cx="852.0" cy="1065.0" r="5.4" fill="#fff" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="832.4" y="1037.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="852.0" y="1051.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">K-01</text>
+</g>
+<g data-key="K-02">
+<circle cx="961.0" cy="1054.0" r="5.4" fill="#fff" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="941.4" y="1026.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="961.0" y="1040.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">K-02</text>
+</g>
+<g data-key="L-02">
+<circle cx="552.5" cy="1629.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="532.9" y="1601.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="552.5" y="1615.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">L-02</text>
+</g>
+<g data-key="L-03">
+<circle cx="255.0" cy="1395.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="235.4" y="1367.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="255.0" y="1381.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">L-03</text>
+</g>
+<g data-key="L-04">
+<circle cx="565.5" cy="1389.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="545.9" y="1361.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="565.5" y="1375.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">L-04</text>
+</g>
+<g data-key="L-05">
+<circle cx="260.0" cy="1126.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="240.4" y="1098.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="260.0" y="1112.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">L-05</text>
+</g>
+<g data-key="L-06">
+<circle cx="562.0" cy="1241.0" r="5.4" fill="#174f8f" stroke="#174f8f" stroke-width="2.15"/>
+<rect x="542.4" y="1213.0" width="39.2" height="19" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="562.0" y="1227.3" font-size="14.3" fill="#174f8f" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="middle">L-06</text>
+</g>
+<line x1="65" y1="1867" x2="1420" y2="1867" stroke="#b1c3c8" stroke-width="2"/>
+<text x="65" y="1905" font-size="21" fill="#be4b1a" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="start">01   公卫南侧镜灯  /  BM2-01</text>
+<text x="65" y="1941" font-size="17" fill="#18354a" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="400" text-anchor="start">72 mm 参考发光面越过南墙 6 mm。保留中心线，</text>
+<text x="65" y="1970" font-size="17" fill="#18354a" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="400" text-anchor="start">先核总宽 40 mm 的样件，两侧投影名义各余 10 mm。</text>
+<text x="748" y="1905" font-size="21" fill="#be4b1a" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="700" text-anchor="start">02   先查高度，再判定碰撞</text>
+<text x="748" y="1941" font-size="17" fill="#18354a" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="400" text-anchor="start">D-03、BT-02、FT-02 的光学圆盘与空调投影重叠。</text>
+<text x="748" y="1970" font-size="17" fill="#18354a" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="400" text-anchor="start">需核实际机身、检修口、灯体和安装标高，不能据此移灯。</text>
+<text x="65" y="2045" font-size="16" fill="#526c77" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="400" text-anchor="start">A3 原尺寸 1:50   ·   坐标 mm   ·   示意符号不代表灯体尺寸、开孔或采购数量</text>
+<rect x="1165" y="2027" width="50" height="8" rx="0" fill="#18354a" stroke="none" stroke-width="1"/>
+<rect x="1215" y="2027" width="50" height="8" rx="0" fill="#cad5da" stroke="none" stroke-width="1"/>
+<rect x="1265" y="2027" width="50" height="8" rx="0" fill="#18354a" stroke="none" stroke-width="1"/>
+<rect x="1315" y="2027" width="50" height="8" rx="0" fill="#cad5da" stroke="none" stroke-width="1"/>
+<text x="1165" y="2058" font-size="14" fill="#526c77" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="400" text-anchor="middle">0</text>
+<text x="1265" y="2058" font-size="14" fill="#526c77" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="400" text-anchor="middle">1</text>
+<text x="1365" y="2058" font-size="14" fill="#526c77" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" font-weight="400" text-anchor="middle">2 m</text>
+</svg>

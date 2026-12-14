@@ -1,0 +1,30 @@
+{
+  "glb_sha256": "618912acdd721b10758a8fad1fe5aef0563ad6e55ac78f46f5b3726138760350",
+  "projection_sha256": "d954fcc776f8794b56881b5de83d9da89f7b5ad35b36633b2d6dc8c21b6bb878",
+  "projected_intersection_mm2": {
+    "polygon_mm": 367.998736,
+    "elevation_xz_mm": 275.464224,
+    "elevation_yz_mm": 2400.0
+  },
+  "world_point_mm": [
+    3871.0,
+    3354.0,
+    350.0
+  ],
+  "original_member_tests": {
+    "child_chair_seat": {
+      "triangles": 188,
+      "winding": 1.0,
+      "min_face_plane_slack_mm": 4.83,
+      "interior": true
+    },
+    "child_desk_leg3": {
+      "triangles": 188,
+      "winding": 1.0,
+      "min_face_plane_slack_mm": 5.0001,
+      "interior": true
+    }
+  },
+  "shared_interior_point_found": true,
+  "note": "The GLB has rounded geometry. The IFC rectangular intersection volume must not be assigned to this GLB."
+}
