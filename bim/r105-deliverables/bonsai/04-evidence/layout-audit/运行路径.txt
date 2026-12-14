@@ -1,0 +1,2 @@
+在交付包根目录运行。建议在独立 Python 环境安装报告列出的依赖版本。
+python3 04-evidence/layout-audit/audit.py 04-evidence/source/layout.json 01-main/176furnish-R105-4p-C01-Bonsai.ifc 02-comparisons/176furnish-R105-4p-Bonsai.ifc 02-comparisons/176furnish-R105-6p-Bonsai.ifc > check.json

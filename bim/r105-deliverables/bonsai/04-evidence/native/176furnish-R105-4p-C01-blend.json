@@ -1,0 +1,3571 @@
+{
+  "action": "blend",
+  "option": "4p-C01",
+  "blender": "4.5.17 LTS",
+  "blender_build": "2f5ec98689b8",
+  "bonsai": "0.9.0-post1-py311",
+  "ifcopenshell": "0.9.0.post1",
+  "python": "3.11.15",
+  "source_commit": "80eb279d219868b8c735a52b4d278f24b1179052",
+  "layout_commit": "b488a214c7655681e50efed061445afb90de3705",
+  "sibling_ifc": "176furnish-R105-4p-C01-Bonsai.ifc",
+  "reopened_blend_sha256": "2218738ab30a8f802a8ad73dc5f45a46e34f94e295b75baba690b99ba7116e27",
+  "relocated": true,
+  "reopened_mesh_records_match": true,
+  "schema": "IFC4",
+  "represented_products": 176,
+  "linked_meshes": 176,
+  "objects": 180,
+  "visible_meshes": 150,
+  "unique_root_ids": 546,
+  "classes": {
+    "IfcAudioVisualAppliance": 1,
+    "IfcBuildingElementProxy": 26,
+    "IfcCovering": 13,
+    "IfcDoor": 8,
+    "IfcElectricAppliance": 4,
+    "IfcFurniture": 34,
+    "IfcLightFixture": 1,
+    "IfcSanitaryTerminal": 7,
+    "IfcSlab": 22,
+    "IfcSpace": 13,
+    "IfcWall": 39,
+    "IfcWindow": 8
+  },
+  "concept_masks_m2": 121.446272,
+  "max_bbox_delta_mm": 0.000732422,
+  "max_volume_delta_m3": 5.419821e-06,
+  "world_bounds_mm": [
+    -4412.0,
+    -6962.0,
+    -120.0,
+    6860.0,
+    10197.0,
+    2920.0
+  ],
+  "products": [
+    {
+      "guid": "0wZYGH9cvTzeWl0nolvdJs",
+      "ifc_class": "IfcFurniture",
+      "name": "A_bedside_east",
+      "ifc_bbox_mm": [
+        5640.0,
+        9227.0,
+        30.0,
+        5990.0,
+        9577.0,
+        550.0
+      ],
+      "mesh_aabb_delta_mm": 0.000617981,
+      "ifc_volume_m3": 0.0085525,
+      "mesh_volume_delta_m3": 1.1544e-08,
+      "faces": 60,
+      "triangles": 60,
+      "source": "furniture/A_bedside_east",
+      "visible": true
+    },
+    {
+      "guid": "1$wspbDTfQuPayZTpalNlQ",
+      "ifc_class": "IfcFurniture",
+      "name": "A_bedside_west",
+      "ifc_bbox_mm": [
+        3250.0,
+        9227.0,
+        30.0,
+        3600.0,
+        9577.0,
+        550.0
+      ],
+      "mesh_aabb_delta_mm": 0.000617981,
+      "ifc_volume_m3": 0.0085525,
+      "mesh_volume_delta_m3": 6.576e-09,
+      "faces": 60,
+      "triangles": 60,
+      "source": "furniture/A_bedside_west",
+      "visible": true
+    },
+    {
+      "guid": "3ikJiIixPRxvlpFWFmPoaU",
+      "ifc_class": "IfcDoor",
+      "name": "A_door",
+      "ifc_bbox_mm": [
+        -375.0,
+        6189.5,
+        15.0,
+        435.0,
+        6224.5,
+        2015.0
+      ],
+      "mesh_aabb_delta_mm": 0.000297546,
+      "ifc_volume_m3": 0.0567,
+      "mesh_volume_delta_m3": 2.44042e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/A_door",
+      "visible": true
+    },
+    {
+      "guid": "1TEKFxkYbLIO7Kro_1LvAa",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "A_door_header",
+      "ifc_bbox_mm": [
+        -420.0,
+        6147.0,
+        2100.0,
+        480.0,
+        6267.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000278473,
+      "ifc_volume_m3": 0.0756,
+      "mesh_volume_delta_m3": 6.8951e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/A_door",
+      "visible": true
+    },
+    {
+      "guid": "3e1aVcrsjH5gCcBmSFDtA9",
+      "ifc_class": "IfcWindow",
+      "name": "A_window",
+      "ifc_bbox_mm": [
+        4710.0,
+        6187.0,
+        900.0,
+        6220.0,
+        6227.0,
+        2400.0
+      ],
+      "mesh_aabb_delta_mm": 0.000267029,
+      "ifc_volume_m3": 0.0906,
+      "mesh_volume_delta_m3": 6.547e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/A_window",
+      "visible": true
+    },
+    {
+      "guid": "3gYPYw7tzV791MJOXxpvmC",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "A_window_header",
+      "ifc_bbox_mm": [
+        4710.0,
+        6147.0,
+        2400.0,
+        6220.0,
+        6267.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000278473,
+      "ifc_volume_m3": 0.07248,
+      "mesh_volume_delta_m3": 4.0855e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/A_window",
+      "visible": true
+    },
+    {
+      "guid": "2XYTY7VzfQGASWamzpqF33",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "A_window_sill",
+      "ifc_bbox_mm": [
+        4710.0,
+        6147.0,
+        0.0,
+        6220.0,
+        6267.0,
+        900.0
+      ],
+      "mesh_aabb_delta_mm": 0.000278473,
+      "ifc_volume_m3": 0.16308,
+      "mesh_volume_delta_m3": 1.35126e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/A_window",
+      "visible": true
+    },
+    {
+      "guid": "2gNpdxVIPHsBa45010CYb$",
+      "ifc_class": "IfcWindow",
+      "name": "B_bay",
+      "ifc_bbox_mm": [
+        3976.0,
+        3850.0,
+        450.0,
+        4726.0,
+        5400.0,
+        2250.0
+      ],
+      "mesh_aabb_delta_mm": 0.00038147,
+      "ifc_volume_m3": 0.21384,
+      "mesh_volume_delta_m3": 2.51956e-07,
+      "faces": 76,
+      "triangles": 76,
+      "source": "openings/B_bay",
+      "visible": true
+    },
+    {
+      "guid": "2vKhBT_JXMAO8MtNoaWdde",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "B_bay_header",
+      "ifc_bbox_mm": [
+        3976.0,
+        3850.0,
+        2250.0,
+        4726.0,
+        5400.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.00038147,
+      "ifc_volume_m3": 0.639375,
+      "mesh_volume_delta_m3": 3.76701e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/B_bay",
+      "visible": true
+    },
+    {
+      "guid": "0H_Fnk5GrItQV3Sx1nWtGw",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "B_bay_sill",
+      "ifc_bbox_mm": [
+        3976.0,
+        3850.0,
+        0.0,
+        4726.0,
+        5400.0,
+        450.0
+      ],
+      "mesh_aabb_delta_mm": 0.00038147,
+      "ifc_volume_m3": 0.523125,
+      "mesh_volume_delta_m3": 2.76715e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/B_bay",
+      "visible": true
+    },
+    {
+      "guid": "24GG_CaOPOOA0LSi_G99Fn",
+      "ifc_class": "IfcDoor",
+      "name": "B_door",
+      "ifc_bbox_mm": [
+        562.5,
+        3262.0,
+        15.0,
+        597.5,
+        4072.0,
+        2015.0
+      ],
+      "mesh_aabb_delta_mm": 0.000104904,
+      "ifc_volume_m3": 0.0567,
+      "mesh_volume_delta_m3": 4.1464e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/B_door",
+      "visible": true
+    },
+    {
+      "guid": "0fRP1_YZ9IZefPsl1AqLRR",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "B_door_header",
+      "ifc_bbox_mm": [
+        520.0,
+        3217.0,
+        2100.0,
+        640.0,
+        4117.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000102997,
+      "ifc_volume_m3": 0.0756,
+      "mesh_volume_delta_m3": 1.6165e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/B_door",
+      "visible": true
+    },
+    {
+      "guid": "2MBcCNcuPJkxbjix1bKExE",
+      "ifc_class": "IfcSpace",
+      "name": "Balcony_A",
+      "ifc_bbox_mm": [
+        -4172.0,
+        -6350.0,
+        0.0,
+        -1167.0,
+        -5260.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000247955,
+      "ifc_volume_m3": 9.03518,
+      "mesh_volume_delta_m3": 9.97827e-07,
+      "faces": 20,
+      "triangles": 20,
+      "source": "rooms/Balcony_A",
+      "visible": false
+    },
+    {
+      "guid": "1Reby1KcnMM99zZ4h7DJ05",
+      "ifc_class": "IfcCovering",
+      "name": "Balcony_A_ceiling",
+      "ifc_bbox_mm": [
+        -4172.0,
+        -6350.0,
+        2800.0,
+        -1167.0,
+        -5260.0,
+        2920.0
+      ],
+      "mesh_aabb_delta_mm": 0.000247955,
+      "ifc_volume_m3": 0.393054,
+      "mesh_volume_delta_m3": 3.04854e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Balcony_A",
+      "visible": false
+    },
+    {
+      "guid": "20ljX4B31Hve3dn7rG7Qsx",
+      "ifc_class": "IfcSlab",
+      "name": "Balcony_A_floor",
+      "ifc_bbox_mm": [
+        -4172.0,
+        -6350.0,
+        -120.0,
+        -1167.0,
+        -5260.0,
+        0.0
+      ],
+      "mesh_aabb_delta_mm": 0.000247955,
+      "ifc_volume_m3": 0.393054,
+      "mesh_volume_delta_m3": 6.1207e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Balcony_A",
+      "visible": true
+    },
+    {
+      "guid": "1wf_PwvaLVtwz3X_SqqxMC",
+      "ifc_class": "IfcSpace",
+      "name": "Balcony_B",
+      "ifc_bbox_mm": [
+        4096.0,
+        0.0,
+        0.0,
+        5093.0,
+        2724.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000411987,
+      "ifc_volume_m3": 7.6043184,
+      "mesh_volume_delta_m3": 1.465046e-06,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Balcony_B",
+      "visible": false
+    },
+    {
+      "guid": "072vV5kijPURHNZhF2nBZH",
+      "ifc_class": "IfcCovering",
+      "name": "Balcony_B_ceiling",
+      "ifc_bbox_mm": [
+        4096.0,
+        0.0,
+        2800.0,
+        5093.0,
+        2724.0,
+        2920.0
+      ],
+      "mesh_aabb_delta_mm": 0.000411987,
+      "ifc_volume_m3": 0.32589936,
+      "mesh_volume_delta_m3": 2.42464e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Balcony_B",
+      "visible": false
+    },
+    {
+      "guid": "2jmCH8sDzOuRL3VF7k2UkO",
+      "ifc_class": "IfcSlab",
+      "name": "Balcony_B_floor",
+      "ifc_bbox_mm": [
+        4096.0,
+        0.0,
+        -120.0,
+        5093.0,
+        2724.0,
+        0.0
+      ],
+      "mesh_aabb_delta_mm": 0.000411987,
+      "ifc_volume_m3": 0.32589936,
+      "mesh_volume_delta_m3": 6.1053e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Balcony_B",
+      "visible": true
+    },
+    {
+      "guid": "3Xe14h$dvRjhuIfkanLaxy",
+      "ifc_class": "IfcSpace",
+      "name": "Bath_A",
+      "ifc_bbox_mm": [
+        -420.0,
+        8557.0,
+        0.0,
+        1280.0,
+        9957.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000221252,
+      "ifc_volume_m3": 6.664,
+      "mesh_volume_delta_m3": 1.625538e-06,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Bath_A",
+      "visible": false
+    },
+    {
+      "guid": "2_FQ5BSwrUJPFi_oS9oS6i",
+      "ifc_class": "IfcSanitaryTerminal",
+      "name": "Bath_A_basin",
+      "ifc_bbox_mm": [
+        530.0,
+        9500.0,
+        100.0,
+        1230.0,
+        9930.0,
+        850.0
+      ],
+      "mesh_aabb_delta_mm": 0.000305176,
+      "ifc_volume_m3": 0.20839,
+      "mesh_volume_delta_m3": 1.65221e-07,
+      "faces": 60,
+      "triangles": 60,
+      "source": "furniture/Bath_A_basin",
+      "visible": true
+    },
+    {
+      "guid": "3zlkDdB3POpfHTRxC90HGe",
+      "ifc_class": "IfcCovering",
+      "name": "Bath_A_ceiling",
+      "ifc_bbox_mm": [
+        -420.0,
+        8557.0,
+        2800.0,
+        1280.0,
+        9957.0,
+        2920.0
+      ],
+      "mesh_aabb_delta_mm": 0.000221252,
+      "ifc_volume_m3": 0.2856,
+      "mesh_volume_delta_m3": 3.37171e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Bath_A",
+      "visible": false
+    },
+    {
+      "guid": "2jja1Ju0zRjRPj8v8X7XDP",
+      "ifc_class": "IfcSlab",
+      "name": "Bath_A_floor",
+      "ifc_bbox_mm": [
+        -420.0,
+        8557.0,
+        -120.0,
+        1280.0,
+        9957.0,
+        0.0
+      ],
+      "mesh_aabb_delta_mm": 0.000221252,
+      "ifc_volume_m3": 0.2856,
+      "mesh_volume_delta_m3": 7.1186e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Bath_A",
+      "visible": true
+    },
+    {
+      "guid": "1Pq7PWLunLWxwhBcV_0Pmx",
+      "ifc_class": "IfcSanitaryTerminal",
+      "name": "Bath_A_wc",
+      "ifc_bbox_mm": [
+        -280.0,
+        9200.0,
+        75.0,
+        120.0,
+        9850.0,
+        750.0
+      ],
+      "mesh_aabb_delta_mm": 0.000572205,
+      "ifc_volume_m3": 0.12,
+      "mesh_volume_delta_m3": 5.2214e-08,
+      "faces": 24,
+      "triangles": 24,
+      "source": "furniture/Bath_A_wc",
+      "visible": true
+    },
+    {
+      "guid": "3Y3ptpJ3DRQAkN3Zig6gno",
+      "ifc_class": "IfcSpace",
+      "name": "Bath_Public",
+      "ifc_bbox_mm": [
+        -780.0,
+        1370.0,
+        0.0,
+        1600.0,
+        2724.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000143051,
+      "ifc_volume_m3": 9.023056,
+      "mesh_volume_delta_m3": 9.5903e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Bath_Public",
+      "visible": false
+    },
+    {
+      "guid": "246xCAZR1TCxVahsJtYO1Z",
+      "ifc_class": "IfcSanitaryTerminal",
+      "name": "Bath_Public_basin",
+      "ifc_bbox_mm": [
+        1170.0,
+        1400.0,
+        100.0,
+        1600.0,
+        2000.0,
+        850.0
+      ],
+      "mesh_aabb_delta_mm": 9.5367e-05,
+      "ifc_volume_m3": 0.17894,
+      "mesh_volume_delta_m3": 1.0906e-08,
+      "faces": 60,
+      "triangles": 60,
+      "source": "furniture/Bath_Public_basin",
+      "visible": true
+    },
+    {
+      "guid": "2oN8XztFjIDvx9s6IfZfSK",
+      "ifc_class": "IfcCovering",
+      "name": "Bath_Public_ceiling",
+      "ifc_bbox_mm": [
+        -780.0,
+        1370.0,
+        2800.0,
+        1600.0,
+        2724.0,
+        2920.0
+      ],
+      "mesh_aabb_delta_mm": 0.000162125,
+      "ifc_volume_m3": 0.3867024,
+      "mesh_volume_delta_m3": 3.58093e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Bath_Public",
+      "visible": false
+    },
+    {
+      "guid": "3gYqpY85bGwf9nJmlnekNu",
+      "ifc_class": "IfcSlab",
+      "name": "Bath_Public_floor",
+      "ifc_bbox_mm": [
+        -780.0,
+        1370.0,
+        -120.0,
+        1600.0,
+        2724.0,
+        0.0
+      ],
+      "mesh_aabb_delta_mm": 0.000143051,
+      "ifc_volume_m3": 0.3867024,
+      "mesh_volume_delta_m3": 2.052e-09,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Bath_Public",
+      "visible": true
+    },
+    {
+      "guid": "1pULXVqWLIJv54OWmPkpwp",
+      "ifc_class": "IfcSanitaryTerminal",
+      "name": "Bath_Public_wc",
+      "ifc_bbox_mm": [
+        450.0,
+        2024.0,
+        75.0,
+        850.0,
+        2674.0,
+        750.0
+      ],
+      "mesh_aabb_delta_mm": 0.000213623,
+      "ifc_volume_m3": 0.12,
+      "mesh_volume_delta_m3": 9.894e-09,
+      "faces": 24,
+      "triangles": 24,
+      "source": "furniture/Bath_Public_wc",
+      "visible": true
+    },
+    {
+      "guid": "0Kbt99EUrODBrPFzjPXgeF",
+      "ifc_class": "IfcSpace",
+      "name": "Bedroom_A",
+      "ifc_bbox_mm": [
+        -420.0,
+        6267.0,
+        0.0,
+        6620.0,
+        9957.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000732422,
+      "ifc_volume_m3": 64.99136,
+      "mesh_volume_delta_m3": 5.419821e-06,
+      "faces": 20,
+      "triangles": 20,
+      "source": "rooms/Bedroom_A",
+      "visible": false
+    },
+    {
+      "guid": "3tz1olhtvPzPtyNI9enpvx",
+      "ifc_class": "IfcCovering",
+      "name": "Bedroom_A_ceiling",
+      "ifc_bbox_mm": [
+        -420.0,
+        6147.0,
+        2800.0,
+        6620.0,
+        9957.0,
+        2920.0
+      ],
+      "mesh_aabb_delta_mm": 0.000221252,
+      "ifc_volume_m3": 2.860512,
+      "mesh_volume_delta_m3": 2.717541e-06,
+      "faces": 28,
+      "triangles": 28,
+      "source": "rooms/Bedroom_A",
+      "visible": false
+    },
+    {
+      "guid": "1LqS9vGBnUlRFdrShqtZVk",
+      "ifc_class": "IfcSlab",
+      "name": "Bedroom_A_floor",
+      "ifc_bbox_mm": [
+        -420.0,
+        6147.0,
+        -120.0,
+        6620.0,
+        9957.0,
+        0.0
+      ],
+      "mesh_aabb_delta_mm": 0.000221252,
+      "ifc_volume_m3": 2.860512,
+      "mesh_volume_delta_m3": 5.3482e-08,
+      "faces": 28,
+      "triangles": 28,
+      "source": "rooms/Bedroom_A",
+      "visible": true
+    },
+    {
+      "guid": "3XQw27JQPIo8FlYGjwpbOl",
+      "ifc_class": "IfcSpace",
+      "name": "Bedroom_B",
+      "ifc_bbox_mm": [
+        640.0,
+        2844.0,
+        0.0,
+        3976.0,
+        6147.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000312805,
+      "ifc_volume_m3": 30.8526624,
+      "mesh_volume_delta_m3": 3.2162e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Bedroom_B",
+      "visible": false
+    },
+    {
+      "guid": "2abvWU6XDVZuLNJdKqQ1K3",
+      "ifc_class": "IfcCovering",
+      "name": "Bedroom_B_ceiling",
+      "ifc_bbox_mm": [
+        640.0,
+        2844.0,
+        2800.0,
+        3976.0,
+        6147.0,
+        2920.0
+      ],
+      "mesh_aabb_delta_mm": 0.000312805,
+      "ifc_volume_m3": 1.32225696,
+      "mesh_volume_delta_m3": 1.237106e-06,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Bedroom_B",
+      "visible": false
+    },
+    {
+      "guid": "3JIw2414rJpAenPfOdPrRF",
+      "ifc_class": "IfcSlab",
+      "name": "Bedroom_B_floor",
+      "ifc_bbox_mm": [
+        640.0,
+        2844.0,
+        -120.0,
+        3976.0,
+        6147.0,
+        0.0
+      ],
+      "mesh_aabb_delta_mm": 0.000312805,
+      "ifc_volume_m3": 1.32225696,
+      "mesh_volume_delta_m3": 5.658e-09,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Bedroom_B",
+      "visible": true
+    },
+    {
+      "guid": "39OpRPUcrKjhnabYmnvIdT",
+      "ifc_class": "IfcSpace",
+      "name": "Bedroom_D",
+      "ifc_bbox_mm": [
+        0.0,
+        -6262.0,
+        0.0,
+        3976.0,
+        -3118.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 8.3923e-05,
+      "ifc_volume_m3": 35.0015232,
+      "mesh_volume_delta_m3": 6.19742e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Bedroom_D",
+      "visible": false
+    },
+    {
+      "guid": "0G5WioZTzI$gpymjBtbYA_",
+      "ifc_class": "IfcCovering",
+      "name": "Bedroom_D_ceiling",
+      "ifc_bbox_mm": [
+        0.0,
+        -6262.0,
+        2800.0,
+        3976.0,
+        -3118.0,
+        2920.0
+      ],
+      "mesh_aabb_delta_mm": 0.000162125,
+      "ifc_volume_m3": 1.50006528,
+      "mesh_volume_delta_m3": 1.378467e-06,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Bedroom_D",
+      "visible": false
+    },
+    {
+      "guid": "28TOZmBVjVgxigJkd1g6Zb",
+      "ifc_class": "IfcSlab",
+      "name": "Bedroom_D_floor",
+      "ifc_bbox_mm": [
+        0.0,
+        -6262.0,
+        -120.0,
+        3976.0,
+        -3118.0,
+        0.0
+      ],
+      "mesh_aabb_delta_mm": 8.3923e-05,
+      "ifc_volume_m3": 1.50006528,
+      "mesh_volume_delta_m3": 1.8577e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Bedroom_D",
+      "visible": true
+    },
+    {
+      "guid": "2mMQJxMUbP4AAhsXXU3atD",
+      "ifc_class": "IfcSpace",
+      "name": "C_Prep_Dining",
+      "ifc_bbox_mm": [
+        -120.0,
+        -2998.0,
+        0.0,
+        3976.0,
+        0.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.00030899,
+      "ifc_volume_m3": 34.2826624,
+      "mesh_volume_delta_m3": 9.33844e-07,
+      "faces": 28,
+      "triangles": 28,
+      "source": "rooms/C_Prep_Dining",
+      "visible": false
+    },
+    {
+      "guid": "2FHvgrGm5Nf8t0RrT_28Uk",
+      "ifc_class": "IfcCovering",
+      "name": "C_Prep_Dining_ceiling",
+      "ifc_bbox_mm": [
+        -120.0,
+        -2998.0,
+        2800.0,
+        3976.0,
+        0.0,
+        2920.0
+      ],
+      "mesh_aabb_delta_mm": 0.00030899,
+      "ifc_volume_m3": 1.46925696,
+      "mesh_volume_delta_m3": 1.33615e-06,
+      "faces": 28,
+      "triangles": 28,
+      "source": "rooms/C_Prep_Dining",
+      "visible": false
+    },
+    {
+      "guid": "1Rb8EbRBbHlOCPjvKOL8MO",
+      "ifc_class": "IfcSlab",
+      "name": "C_Prep_Dining_floor",
+      "ifc_bbox_mm": [
+        -120.0,
+        -2998.0,
+        -120.0,
+        3976.0,
+        0.0,
+        0.0
+      ],
+      "mesh_aabb_delta_mm": 0.00030899,
+      "ifc_volume_m3": 1.46925696,
+      "mesh_volume_delta_m3": 3.2203e-08,
+      "faces": 28,
+      "triangles": 28,
+      "source": "rooms/C_Prep_Dining",
+      "visible": true
+    },
+    {
+      "guid": "0MUSg7SKnLyf2xRoZinhDx",
+      "ifc_class": "IfcWindow",
+      "name": "C_bay",
+      "ifc_bbox_mm": [
+        3976.0,
+        -2200.0,
+        450.0,
+        4726.0,
+        -550.0,
+        2250.0
+      ],
+      "mesh_aabb_delta_mm": 0.000167847,
+      "ifc_volume_m3": 0.22104,
+      "mesh_volume_delta_m3": 2.39892e-07,
+      "faces": 76,
+      "triangles": 76,
+      "source": "openings/C_bay",
+      "visible": true
+    },
+    {
+      "guid": "3iQna6mrPItg9IMEL$APbE",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "C_bay_header",
+      "ifc_bbox_mm": [
+        3976.0,
+        -2200.0,
+        2250.0,
+        4726.0,
+        -550.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000167847,
+      "ifc_volume_m3": 0.680625,
+      "mesh_volume_delta_m3": 2.85208e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/C_bay",
+      "visible": true
+    },
+    {
+      "guid": "0vaZn15X9M687KYqcm$Seb",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "C_bay_sill",
+      "ifc_bbox_mm": [
+        3976.0,
+        -2200.0,
+        0.0,
+        4726.0,
+        -550.0,
+        450.0
+      ],
+      "mesh_aabb_delta_mm": 0.000167847,
+      "ifc_volume_m3": 0.556875,
+      "mesh_volume_delta_m3": 1.99825e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/C_bay",
+      "visible": true
+    },
+    {
+      "guid": "3rhUNFFsvUBgcB7sTpcaUP",
+      "ifc_class": "IfcWindow",
+      "name": "D_bay",
+      "ifc_bbox_mm": [
+        1120.0,
+        -6962.0,
+        450.0,
+        2760.0,
+        -6262.0,
+        2250.0
+      ],
+      "mesh_aabb_delta_mm": 0.000106812,
+      "ifc_volume_m3": 0.21312,
+      "mesh_volume_delta_m3": 2.24838e-07,
+      "faces": 76,
+      "triangles": 76,
+      "source": "openings/D_bay",
+      "visible": true
+    },
+    {
+      "guid": "3_DvtYyRDTm8q27xYexxCu",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "D_bay_header",
+      "ifc_bbox_mm": [
+        1120.0,
+        -6962.0,
+        2250.0,
+        2760.0,
+        -6262.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000106812,
+      "ifc_volume_m3": 0.6314,
+      "mesh_volume_delta_m3": 2.32291e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/D_bay",
+      "visible": true
+    },
+    {
+      "guid": "35DmTdWXnRuvT8$GipWFoh",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "D_bay_sill",
+      "ifc_bbox_mm": [
+        1120.0,
+        -6962.0,
+        0.0,
+        2760.0,
+        -6262.0,
+        450.0
+      ],
+      "mesh_aabb_delta_mm": 0.000106812,
+      "ifc_volume_m3": 0.5166,
+      "mesh_volume_delta_m3": 1.58954e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/D_bay",
+      "visible": true
+    },
+    {
+      "guid": "2X6$7QQnrGSQ0nlMbhLCNs",
+      "ifc_class": "IfcFurniture",
+      "name": "D_bedside",
+      "ifc_bbox_mm": [
+        1040.0,
+        -3258.0,
+        650.0,
+        1440.0,
+        -3138.0,
+        690.0
+      ],
+      "mesh_aabb_delta_mm": 0.000102997,
+      "ifc_volume_m3": 0.00192,
+      "mesh_volume_delta_m3": 9.16e-10,
+      "faces": 12,
+      "triangles": 12,
+      "source": "furniture/D_bedside",
+      "visible": true
+    },
+    {
+      "guid": "31pRJqYiLHTvmusSLQwVS$",
+      "ifc_class": "IfcDoor",
+      "name": "D_door",
+      "ifc_bbox_mm": [
+        -77.5,
+        -3973.0,
+        15.0,
+        -42.5,
+        -3163.0,
+        2015.0
+      ],
+      "mesh_aabb_delta_mm": 0.000106812,
+      "ifc_volume_m3": 0.0567,
+      "mesh_volume_delta_m3": 7.8e-10,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/D_door",
+      "visible": true
+    },
+    {
+      "guid": "063AwmVcLGDvbvpvgeRVJv",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "D_door_header",
+      "ifc_bbox_mm": [
+        -120.0,
+        -4018.0,
+        2100.0,
+        0.0,
+        -3118.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000125885,
+      "ifc_volume_m3": 0.0756,
+      "mesh_volume_delta_m3": 1.1471e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/D_door",
+      "visible": true
+    },
+    {
+      "guid": "2xwCj40K5NQRQlTT9ufoYw",
+      "ifc_class": "IfcSpace",
+      "name": "Hall_1",
+      "ifc_bbox_mm": [
+        -3410.0,
+        1130.0,
+        0.0,
+        -900.0,
+        2724.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 9.5367e-05,
+      "ifc_volume_m3": 11.202632,
+      "mesh_volume_delta_m3": 3.6069e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Hall",
+      "visible": false
+    },
+    {
+      "guid": "1VgWutMRTGJBt3BgJm8USJ",
+      "ifc_class": "IfcCovering",
+      "name": "Hall_1_ceiling",
+      "ifc_bbox_mm": [
+        -3410.0,
+        1130.0,
+        2800.0,
+        -900.0,
+        2724.0,
+        2920.0
+      ],
+      "mesh_aabb_delta_mm": 0.000162125,
+      "ifc_volume_m3": 0.4801128,
+      "mesh_volume_delta_m3": 4.65153e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Hall",
+      "visible": false
+    },
+    {
+      "guid": "2ocHC_0SzNtO0Q118l40QL",
+      "ifc_class": "IfcSlab",
+      "name": "Hall_1_floor",
+      "ifc_bbox_mm": [
+        -3410.0,
+        1130.0,
+        -120.0,
+        -900.0,
+        2724.0,
+        0.0
+      ],
+      "mesh_aabb_delta_mm": 9.5367e-05,
+      "ifc_volume_m3": 0.4801128,
+      "mesh_volume_delta_m3": 1.8013e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Hall",
+      "visible": true
+    },
+    {
+      "guid": "0To$63Y9jIXOHjUl9dLEQD",
+      "ifc_class": "IfcSpace",
+      "name": "Hall_2",
+      "ifc_bbox_mm": [
+        -780.0,
+        0.0,
+        0.0,
+        1600.0,
+        1250.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000143051,
+      "ifc_volume_m3": 8.33,
+      "mesh_volume_delta_m3": 2.58684e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Hall",
+      "visible": false
+    },
+    {
+      "guid": "0ufQ2cuITNj9SKxaEI7YBu",
+      "ifc_class": "IfcCovering",
+      "name": "Hall_2_ceiling",
+      "ifc_bbox_mm": [
+        -780.0,
+        0.0,
+        2800.0,
+        1600.0,
+        1250.0,
+        2920.0
+      ],
+      "mesh_aabb_delta_mm": 0.000162125,
+      "ifc_volume_m3": 0.357,
+      "mesh_volume_delta_m3": 3.23296e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Hall",
+      "visible": false
+    },
+    {
+      "guid": "1QuzSfAinP4f8i_P3Gg5L2",
+      "ifc_class": "IfcSlab",
+      "name": "Hall_2_floor",
+      "ifc_bbox_mm": [
+        -780.0,
+        0.0,
+        -120.0,
+        1600.0,
+        1250.0,
+        0.0
+      ],
+      "mesh_aabb_delta_mm": 0.000143051,
+      "ifc_volume_m3": 0.357,
+      "mesh_volume_delta_m3": 9.187e-09,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Hall",
+      "visible": true
+    },
+    {
+      "guid": "0e0xbqXDjG6B_Ro06EuwBJ",
+      "ifc_class": "IfcSpace",
+      "name": "Kitchen",
+      "ifc_bbox_mm": [
+        1600.0,
+        0.0,
+        0.0,
+        3976.0,
+        2724.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000167847,
+      "ifc_volume_m3": 17.6269632,
+      "mesh_volume_delta_m3": 1.926492e-06,
+      "faces": 20,
+      "triangles": 20,
+      "source": "rooms/Kitchen",
+      "visible": false
+    },
+    {
+      "guid": "0CX2jksBTUhwWhYKfsjSzs",
+      "ifc_class": "IfcCovering",
+      "name": "Kitchen_ceiling",
+      "ifc_bbox_mm": [
+        1600.0,
+        0.0,
+        2800.0,
+        3976.0,
+        2724.0,
+        2920.0
+      ],
+      "mesh_aabb_delta_mm": 0.000167847,
+      "ifc_volume_m3": 0.75544128,
+      "mesh_volume_delta_m3": 7.90144e-07,
+      "faces": 20,
+      "triangles": 20,
+      "source": "rooms/Kitchen",
+      "visible": false
+    },
+    {
+      "guid": "1MbXShj$vJ8eAG0anaMaLi",
+      "ifc_class": "IfcSlab",
+      "name": "Kitchen_floor",
+      "ifc_bbox_mm": [
+        1600.0,
+        0.0,
+        -120.0,
+        3976.0,
+        2724.0,
+        0.0
+      ],
+      "mesh_aabb_delta_mm": 0.000167847,
+      "ifc_volume_m3": 0.75544128,
+      "mesh_volume_delta_m3": 8.6584e-08,
+      "faces": 20,
+      "triangles": 20,
+      "source": "rooms/Kitchen",
+      "visible": true
+    },
+    {
+      "guid": "1W0jcoFKfQk9sE9O8WLn_u",
+      "ifc_class": "IfcSpace",
+      "name": "Living",
+      "ifc_bbox_mm": [
+        -4172.0,
+        -5140.0,
+        0.0,
+        -120.0,
+        1250.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000133514,
+      "ifc_volume_m3": 69.088992,
+      "mesh_volume_delta_m3": 1.149288e-06,
+      "faces": 28,
+      "triangles": 28,
+      "source": "rooms/Living",
+      "visible": false
+    },
+    {
+      "guid": "1NhJ4CULXJ2upjiyiZjdKs",
+      "ifc_class": "IfcCovering",
+      "name": "Living_ceiling",
+      "ifc_bbox_mm": [
+        -4172.0,
+        -5140.0,
+        2800.0,
+        -120.0,
+        1250.0,
+        2920.0
+      ],
+      "mesh_aabb_delta_mm": 0.000162125,
+      "ifc_volume_m3": 2.9609568,
+      "mesh_volume_delta_m3": 2.822619e-06,
+      "faces": 28,
+      "triangles": 28,
+      "source": "rooms/Living",
+      "visible": false
+    },
+    {
+      "guid": "0jIrz7Bp9ID9prlENdUhEg",
+      "ifc_class": "IfcSlab",
+      "name": "Living_floor",
+      "ifc_bbox_mm": [
+        -4172.0,
+        -5140.0,
+        -120.0,
+        -120.0,
+        1250.0,
+        0.0
+      ],
+      "mesh_aabb_delta_mm": 0.000133514,
+      "ifc_volume_m3": 2.9609568,
+      "mesh_volume_delta_m3": 6.5013e-08,
+      "faces": 28,
+      "triangles": 28,
+      "source": "rooms/Living",
+      "visible": true
+    },
+    {
+      "guid": "3XeKwqQOfOR8dDRpyJSRGN",
+      "ifc_class": "IfcSpace",
+      "name": "Study",
+      "ifc_bbox_mm": [
+        -3410.0,
+        2844.0,
+        0.0,
+        520.0,
+        6147.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000312805,
+      "ifc_volume_m3": 36.346212,
+      "mesh_volume_delta_m3": 2.328145e-06,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Study",
+      "visible": false
+    },
+    {
+      "guid": "0DptBEcZ9PPQ4uRgIGv97t",
+      "ifc_class": "IfcCovering",
+      "name": "Study_ceiling",
+      "ifc_bbox_mm": [
+        -3410.0,
+        2844.0,
+        2800.0,
+        520.0,
+        6147.0,
+        2920.0
+      ],
+      "mesh_aabb_delta_mm": 0.000312805,
+      "ifc_volume_m3": 1.5576948,
+      "mesh_volume_delta_m3": 1.359229e-06,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Study",
+      "visible": false
+    },
+    {
+      "guid": "2zYb8qvhPM5B7_4YPL0DDF",
+      "ifc_class": "IfcSlab",
+      "name": "Study_floor",
+      "ifc_bbox_mm": [
+        -3410.0,
+        2844.0,
+        -120.0,
+        520.0,
+        6147.0,
+        0.0
+      ],
+      "mesh_aabb_delta_mm": 0.000312805,
+      "ifc_volume_m3": 1.5576948,
+      "mesh_volume_delta_m3": 9.1488e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "rooms/Study",
+      "visible": true
+    },
+    {
+      "guid": "2B9IhKc9LUvPNUIs$Xeck2",
+      "ifc_class": "IfcSlab",
+      "name": "Threshold_01",
+      "ifc_bbox_mm": [
+        -3650.0,
+        1844.0,
+        -120.0,
+        -3410.0,
+        2724.0,
+        0.0
+      ],
+      "mesh_aabb_delta_mm": 9.5367e-05,
+      "ifc_volume_m3": 0.025344,
+      "mesh_volume_delta_m3": 3.03e-10,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings + details_3d.py",
+      "visible": true
+    },
+    {
+      "guid": "2Rb0jgHeDGIPf1kdkEKfg_",
+      "ifc_class": "IfcSlab",
+      "name": "Threshold_02",
+      "ifc_bbox_mm": [
+        -3572.0,
+        -5260.0,
+        -120.0,
+        -1572.0,
+        -5140.0,
+        0.0
+      ],
+      "mesh_aabb_delta_mm": 0.000343323,
+      "ifc_volume_m3": 0.0288,
+      "mesh_volume_delta_m3": 2.811e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings + details_3d.py",
+      "visible": true
+    },
+    {
+      "guid": "0s9wTJAIvLRug_yJNyPFZl",
+      "ifc_class": "IfcSlab",
+      "name": "Threshold_03",
+      "ifc_bbox_mm": [
+        -3410.0,
+        2724.0,
+        -120.0,
+        520.0,
+        2844.0,
+        0.0
+      ],
+      "mesh_aabb_delta_mm": 0.000137329,
+      "ifc_volume_m3": 0.056592,
+      "mesh_volume_delta_m3": 5.4274e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings + details_3d.py",
+      "visible": true
+    },
+    {
+      "guid": "095zwOEbrH7h4PKdK1l7Ox",
+      "ifc_class": "IfcSlab",
+      "name": "Threshold_04",
+      "ifc_bbox_mm": [
+        -420.0,
+        6147.0,
+        -120.0,
+        480.0,
+        6267.0,
+        0.0
+      ],
+      "mesh_aabb_delta_mm": 0.000278473,
+      "ifc_volume_m3": 0.01296,
+      "mesh_volume_delta_m3": 1.2993e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings + details_3d.py",
+      "visible": true
+    },
+    {
+      "guid": "2vzvCYoGDPkuscnBUuX3Ax",
+      "ifc_class": "IfcSlab",
+      "name": "Threshold_05",
+      "ifc_bbox_mm": [
+        -120.0,
+        -4018.0,
+        -120.0,
+        0.0,
+        -3118.0,
+        0.0
+      ],
+      "mesh_aabb_delta_mm": 0.000125885,
+      "ifc_volume_m3": 0.01296,
+      "mesh_volume_delta_m3": 7.94e-10,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings + details_3d.py",
+      "visible": true
+    },
+    {
+      "guid": "0wlCC7jP9KCPkUSWrZyWnt",
+      "ifc_class": "IfcSlab",
+      "name": "Threshold_06",
+      "ifc_bbox_mm": [
+        200.0,
+        1250.0,
+        -120.0,
+        1000.0,
+        1370.0,
+        0.0
+      ],
+      "mesh_aabb_delta_mm": 4.768e-06,
+      "ifc_volume_m3": 0.01152,
+      "mesh_volume_delta_m3": 1.57e-10,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings + details_3d.py",
+      "visible": true
+    },
+    {
+      "guid": "0DUF1T$CDHZP70pt4LyTJh",
+      "ifc_class": "IfcSlab",
+      "name": "Threshold_07",
+      "ifc_bbox_mm": [
+        520.0,
+        3217.0,
+        -120.0,
+        640.0,
+        4117.0,
+        0.0
+      ],
+      "mesh_aabb_delta_mm": 0.000102997,
+      "ifc_volume_m3": 0.01296,
+      "mesh_volume_delta_m3": 1.599e-09,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings + details_3d.py",
+      "visible": true
+    },
+    {
+      "guid": "0s7wzQMeTGMwmnNhlCnx2C",
+      "ifc_class": "IfcSlab",
+      "name": "Threshold_08",
+      "ifc_bbox_mm": [
+        1280.0,
+        8657.0,
+        -120.0,
+        1400.0,
+        9417.0,
+        0.0
+      ],
+      "mesh_aabb_delta_mm": 0.000411987,
+      "ifc_volume_m3": 0.010944,
+      "mesh_volume_delta_m3": 3.486e-09,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings + details_3d.py",
+      "visible": true
+    },
+    {
+      "guid": "2T1M_qiRnHBOc86nwxhU9Q",
+      "ifc_class": "IfcSlab",
+      "name": "Threshold_09",
+      "ifc_bbox_mm": [
+        3976.0,
+        400.0,
+        -120.0,
+        4096.0,
+        1250.0,
+        0.0
+      ],
+      "mesh_aabb_delta_mm": 0.00019455,
+      "ifc_volume_m3": 0.01224,
+      "mesh_volume_delta_m3": 1.2286e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings + details_3d.py",
+      "visible": true
+    },
+    {
+      "guid": "1SHg$f7BTScOZn8LGWelmy",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "balconyA_connection_header",
+      "ifc_bbox_mm": [
+        -3572.0,
+        -5260.0,
+        2100.0,
+        -1572.0,
+        -5140.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000343323,
+      "ifc_volume_m3": 0.168,
+      "mesh_volume_delta_m3": 1.48773e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/balconyA_connection",
+      "visible": true
+    },
+    {
+      "guid": "0JpsGtlurQz9hUJdAs5ODd",
+      "ifc_class": "IfcWindow",
+      "name": "balconyA_south",
+      "ifc_bbox_mm": [
+        -4172.0,
+        -6430.0,
+        900.0,
+        -1167.0,
+        -6390.0,
+        2400.0
+      ],
+      "mesh_aabb_delta_mm": 0.000183105,
+      "ifc_volume_m3": 0.1803,
+      "mesh_volume_delta_m3": 1.50752e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/balconyA_south",
+      "visible": true
+    },
+    {
+      "guid": "09HTU27ALNpgzXNyYXyi4F",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "balconyA_south_header",
+      "ifc_bbox_mm": [
+        -4172.0,
+        -6470.0,
+        2400.0,
+        -1167.0,
+        -6350.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000209808,
+      "ifc_volume_m3": 0.14424,
+      "mesh_volume_delta_m3": 9.7675e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/balconyA_south",
+      "visible": true
+    },
+    {
+      "guid": "0m9WqviG5JoBlZJLykXifT",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "balconyA_south_sill",
+      "ifc_bbox_mm": [
+        -4172.0,
+        -6470.0,
+        0.0,
+        -1167.0,
+        -6350.0,
+        900.0
+      ],
+      "mesh_aabb_delta_mm": 0.000209808,
+      "ifc_volume_m3": 0.32454,
+      "mesh_volume_delta_m3": 3.05743e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/balconyA_south",
+      "visible": true
+    },
+    {
+      "guid": "2r62VKLo5OoQbS6_bSyauT",
+      "ifc_class": "IfcDoor",
+      "name": "balconyB_door",
+      "ifc_bbox_mm": [
+        4018.5,
+        445.0,
+        15.0,
+        4053.5,
+        1205.0,
+        2015.0
+      ],
+      "mesh_aabb_delta_mm": 0.000301361,
+      "ifc_volume_m3": 0.0532,
+      "mesh_volume_delta_m3": 2.33974e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/balconyB_door",
+      "visible": true
+    },
+    {
+      "guid": "17FF1q72nT19w5xmb5mxyP",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "balconyB_door_header",
+      "ifc_bbox_mm": [
+        3976.0,
+        400.0,
+        2100.0,
+        4096.0,
+        1250.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.00019455,
+      "ifc_volume_m3": 0.0714,
+      "mesh_volume_delta_m3": 7.813e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/balconyB_door",
+      "visible": true
+    },
+    {
+      "guid": "10B3GoAmPPx93Y6bC7MAjm",
+      "ifc_class": "IfcWindow",
+      "name": "balconyB_east",
+      "ifc_bbox_mm": [
+        5133.0,
+        120.0,
+        900.0,
+        5173.0,
+        2664.0,
+        2400.0
+      ],
+      "mesh_aabb_delta_mm": 0.000204086,
+      "ifc_volume_m3": 0.15264,
+      "mesh_volume_delta_m3": 1.45522e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/balconyB_east",
+      "visible": true
+    },
+    {
+      "guid": "20S1YC0izQePbHvtcoqW_S",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "balconyB_east_header",
+      "ifc_bbox_mm": [
+        5093.0,
+        120.0,
+        2400.0,
+        5213.0,
+        2664.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000204086,
+      "ifc_volume_m3": 0.122112,
+      "mesh_volume_delta_m3": 9.7009e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/balconyB_east",
+      "visible": true
+    },
+    {
+      "guid": "2Qqe5wNm9KjBgkirNfJ_9$",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "balconyB_east_sill",
+      "ifc_bbox_mm": [
+        5093.0,
+        120.0,
+        0.0,
+        5213.0,
+        2664.0,
+        900.0
+      ],
+      "mesh_aabb_delta_mm": 0.000204086,
+      "ifc_volume_m3": 0.274752,
+      "mesh_volume_delta_m3": 2.91054e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/balconyB_east",
+      "visible": true
+    },
+    {
+      "guid": "3LWNv5p5LHdhzS0HaBgqkG",
+      "ifc_class": "IfcWindow",
+      "name": "balconyB_north",
+      "ifc_bbox_mm": [
+        4216.0,
+        2764.0,
+        900.0,
+        5093.0,
+        2804.0,
+        2400.0
+      ],
+      "mesh_aabb_delta_mm": 9.9182e-05,
+      "ifc_volume_m3": 0.05262,
+      "mesh_volume_delta_m3": 5.4698e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/balconyB_north",
+      "visible": true
+    },
+    {
+      "guid": "0yVF_qBcHG99iMTzWTjwi3",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "balconyB_north_header",
+      "ifc_bbox_mm": [
+        4216.0,
+        2724.0,
+        2400.0,
+        5093.0,
+        2844.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000190735,
+      "ifc_volume_m3": 0.042096,
+      "mesh_volume_delta_m3": 3.7067e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/balconyB_north",
+      "visible": true
+    },
+    {
+      "guid": "0KePBZVgPTC9$qSg69hHXz",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "balconyB_north_sill",
+      "ifc_bbox_mm": [
+        4216.0,
+        2724.0,
+        0.0,
+        5093.0,
+        2844.0,
+        900.0
+      ],
+      "mesh_aabb_delta_mm": 0.000137329,
+      "ifc_volume_m3": 0.094716,
+      "mesh_volume_delta_m3": 1.08493e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/balconyB_north",
+      "visible": true
+    },
+    {
+      "guid": "0x5m5hwoXR5wcnma7xIGGS",
+      "ifc_class": "IfcWindow",
+      "name": "balconyB_south",
+      "ifc_bbox_mm": [
+        4216.0,
+        -80.0,
+        900.0,
+        5093.0,
+        -40.0,
+        2400.0
+      ],
+      "mesh_aabb_delta_mm": 9.5367e-05,
+      "ifc_volume_m3": 0.05262,
+      "mesh_volume_delta_m3": 5.692e-09,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/balconyB_south",
+      "visible": true
+    },
+    {
+      "guid": "0V6c69xh5RNQnxVoqs9wfS",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "balconyB_south_header",
+      "ifc_bbox_mm": [
+        4216.0,
+        -120.0,
+        2400.0,
+        5093.0,
+        0.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000190735,
+      "ifc_volume_m3": 0.042096,
+      "mesh_volume_delta_m3": 2.138e-09,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/balconyB_south",
+      "visible": true
+    },
+    {
+      "guid": "00lALAE9nGVxMqXn1sWrGA",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "balconyB_south_sill",
+      "ifc_bbox_mm": [
+        4216.0,
+        -120.0,
+        0.0,
+        5093.0,
+        0.0,
+        900.0
+      ],
+      "mesh_aabb_delta_mm": 8.0109e-05,
+      "ifc_volume_m3": 0.094716,
+      "mesh_volume_delta_m3": 2.0282e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/balconyB_south",
+      "visible": true
+    },
+    {
+      "guid": "266Lx4onfM0uEG$MHJPg6b",
+      "ifc_class": "IfcDoor",
+      "name": "bath_door",
+      "ifc_bbox_mm": [
+        150.0,
+        1195.0,
+        15.0,
+        1050.0,
+        1230.0,
+        2015.0
+      ],
+      "mesh_aabb_delta_mm": 0.000104904,
+      "ifc_volume_m3": 0.063,
+      "mesh_volume_delta_m3": 6.0522e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/bath_door",
+      "visible": true
+    },
+    {
+      "guid": "3PbO202YHL6922cUZLKuxV",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "bath_door_header",
+      "ifc_bbox_mm": [
+        200.0,
+        1250.0,
+        2100.0,
+        1000.0,
+        1370.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 9.5367e-05,
+      "ifc_volume_m3": 0.0672,
+      "mesh_volume_delta_m3": 6.998e-09,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/bath_door",
+      "visible": true
+    },
+    {
+      "guid": "0ZKORNv$5GGg1858SLJpTb",
+      "ifc_class": "IfcFurniture",
+      "name": "bedA",
+      "ifc_bbox_mm": [
+        3720.0,
+        7577.0,
+        100.0,
+        5520.0,
+        9577.0,
+        1050.0
+      ],
+      "mesh_aabb_delta_mm": 0.000335693,
+      "ifc_volume_m3": 1.692,
+      "mesh_volume_delta_m3": 4.70757e-07,
+      "faces": 36,
+      "triangles": 36,
+      "source": "furniture/bedA",
+      "visible": true
+    },
+    {
+      "guid": "3d93LnMsnU6AoP3FpQCghy",
+      "ifc_class": "IfcFurniture",
+      "name": "bedB",
+      "ifc_bbox_mm": [
+        740.0,
+        4847.0,
+        100.0,
+        2740.0,
+        6047.0,
+        1050.0
+      ],
+      "mesh_aabb_delta_mm": 0.00012207,
+      "ifc_volume_m3": 1.128,
+      "mesh_volume_delta_m3": 1.69992e-07,
+      "faces": 36,
+      "triangles": 36,
+      "source": "furniture/bedB",
+      "visible": true
+    },
+    {
+      "guid": "3TU6hfvlDNBxRwa5jST1eU",
+      "ifc_class": "IfcFurniture",
+      "name": "bedD",
+      "ifc_bbox_mm": [
+        976.0,
+        -5262.0,
+        100.0,
+        2476.0,
+        -3262.0,
+        1050.0
+      ],
+      "mesh_aabb_delta_mm": 8.3923e-05,
+      "ifc_volume_m3": 1.41,
+      "mesh_volume_delta_m3": 2.2948e-08,
+      "faces": 36,
+      "triangles": 36,
+      "source": "furniture/bedD",
+      "visible": true
+    },
+    {
+      "guid": "26iN1ne_XQ6xNEuOlbe4QT",
+      "ifc_class": "IfcElectricAppliance",
+      "name": "built_in_microwave",
+      "ifc_bbox_mm": [
+        1900.0,
+        -2998.0,
+        1200.0,
+        2500.0,
+        -2398.0,
+        1580.0
+      ],
+      "mesh_aabb_delta_mm": 0.000236511,
+      "ifc_volume_m3": 0.1368,
+      "mesh_volume_delta_m3": 3.6335e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "appliances/built_in_microwave",
+      "visible": true
+    },
+    {
+      "guid": "3gqOwi$OnIYunclfRF04pV",
+      "ifc_class": "IfcFurniture",
+      "name": "chair4_0",
+      "ifc_bbox_mm": [
+        850.0,
+        -300.0,
+        30.0,
+        1350.0,
+        150.0,
+        800.0
+      ],
+      "mesh_aabb_delta_mm": 4.7684e-05,
+      "ifc_volume_m3": 0.024554,
+      "mesh_volume_delta_m3": 1.0979e-08,
+      "faces": 72,
+      "triangles": 72,
+      "source": "furniture/chair4_0",
+      "visible": true
+    },
+    {
+      "guid": "3R_qfx9iHTLPz3Do4VfTm9",
+      "ifc_class": "IfcFurniture",
+      "name": "chair4_1",
+      "ifc_bbox_mm": [
+        1650.0,
+        -300.0,
+        30.0,
+        2150.0,
+        150.0,
+        800.0
+      ],
+      "mesh_aabb_delta_mm": 9.5367e-05,
+      "ifc_volume_m3": 0.024554,
+      "mesh_volume_delta_m3": 7.391e-09,
+      "faces": 72,
+      "triangles": 72,
+      "source": "furniture/chair4_1",
+      "visible": true
+    },
+    {
+      "guid": "0K3vEShhnO3xUmsehMHbWi",
+      "ifc_class": "IfcFurniture",
+      "name": "chair4_2",
+      "ifc_bbox_mm": [
+        850.0,
+        -1200.0,
+        30.0,
+        1350.0,
+        -750.0,
+        800.0
+      ],
+      "mesh_aabb_delta_mm": 5.9605e-05,
+      "ifc_volume_m3": 0.024554,
+      "mesh_volume_delta_m3": 1.834e-08,
+      "faces": 72,
+      "triangles": 72,
+      "source": "furniture/chair4_2",
+      "visible": true
+    },
+    {
+      "guid": "0nK1GhqjTVjRnW2HCoxfsD",
+      "ifc_class": "IfcFurniture",
+      "name": "chair4_3",
+      "ifc_bbox_mm": [
+        1650.0,
+        -1200.0,
+        30.0,
+        2150.0,
+        -750.0,
+        800.0
+      ],
+      "mesh_aabb_delta_mm": 9.5367e-05,
+      "ifc_volume_m3": 0.024554,
+      "mesh_volume_delta_m3": 1.4752e-08,
+      "faces": 72,
+      "triangles": 72,
+      "source": "furniture/chair4_3",
+      "visible": true
+    },
+    {
+      "guid": "2RCqZh3arVoOv1cwuoz9zC",
+      "ifc_class": "IfcFurniture",
+      "name": "child_chair",
+      "ifc_bbox_mm": [
+        3356.0,
+        2994.0,
+        30.0,
+        3856.0,
+        3494.0,
+        800.0
+      ],
+      "mesh_aabb_delta_mm": 5.3406e-05,
+      "ifc_volume_m3": 0.027356,
+      "mesh_volume_delta_m3": 3.009e-09,
+      "faces": 72,
+      "triangles": 72,
+      "source": "furniture/child_chair",
+      "visible": true
+    },
+    {
+      "guid": "3upDq02NTO18lLWwgB$FNK",
+      "ifc_class": "IfcFurniture",
+      "name": "child_desk",
+      "ifc_bbox_mm": [
+        2776.0,
+        2844.0,
+        30.0,
+        3976.0,
+        3444.0,
+        750.0
+      ],
+      "mesh_aabb_delta_mm": 0.000244141,
+      "ifc_volume_m3": 0.03672,
+      "mesh_volume_delta_m3": 1.2686e-08,
+      "faces": 60,
+      "triangles": 60,
+      "source": "furniture/child_desk",
+      "visible": true
+    },
+    {
+      "guid": "230rzivALIl8o3UUuUR7Cw",
+      "ifc_class": "IfcFurniture",
+      "name": "coffee",
+      "ifc_bbox_mm": [
+        100.0,
+        -2998.0,
+        0.0,
+        1900.0,
+        -2398.0,
+        900.0
+      ],
+      "mesh_aabb_delta_mm": 0.000236511,
+      "ifc_volume_m3": 0.972,
+      "mesh_volume_delta_m3": 1.92314e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "furniture/coffee",
+      "visible": true
+    },
+    {
+      "guid": "2InhqEwezUlPv8NwGYa6T8",
+      "ifc_class": "IfcElectricAppliance",
+      "name": "combi_steam_oven",
+      "ifc_bbox_mm": [
+        1900.0,
+        -2998.0,
+        650.0,
+        2500.0,
+        -2398.0,
+        1100.0
+      ],
+      "mesh_aabb_delta_mm": 0.000236511,
+      "ifc_volume_m3": 0.162,
+      "mesh_volume_delta_m3": 1.9312e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "appliances/combi_steam_oven",
+      "visible": true
+    },
+    {
+      "guid": "1UkQdXaY5Lo8fCRWAUK8x8",
+      "ifc_class": "IfcFurniture",
+      "name": "desk",
+      "ifc_bbox_mm": [
+        -2280.0,
+        5447.0,
+        30.0,
+        -580.0,
+        6147.0,
+        750.0
+      ],
+      "mesh_aabb_delta_mm": 0.000164032,
+      "ifc_volume_m3": 0.05787,
+      "mesh_volume_delta_m3": 1.571e-09,
+      "faces": 60,
+      "triangles": 60,
+      "source": "furniture/desk",
+      "visible": true
+    },
+    {
+      "guid": "020QD1LWvQhhqrCgbKPA6U",
+      "ifc_class": "IfcDoor",
+      "name": "entry",
+      "ifc_bbox_mm": [
+        -3547.5,
+        1889.0,
+        15.0,
+        -3512.5,
+        2679.0,
+        2015.0
+      ],
+      "mesh_aabb_delta_mm": 0.000190735,
+      "ifc_volume_m3": 0.0553,
+      "mesh_volume_delta_m3": 1.44197e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/entry",
+      "visible": true
+    },
+    {
+      "guid": "0inTbVlsnROfpE102OEu7Q",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "entry_header",
+      "ifc_bbox_mm": [
+        -3650.0,
+        1844.0,
+        2100.0,
+        -3410.0,
+        2724.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 9.5367e-05,
+      "ifc_volume_m3": 0.14784,
+      "mesh_volume_delta_m3": 1.5144e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/entry",
+      "visible": true
+    },
+    {
+      "guid": "3jhpBPkB9RZAtwgOip85S0",
+      "ifc_class": "IfcFurniture",
+      "name": "entry_wardrobe",
+      "ifc_bbox_mm": [
+        -420.0,
+        7837.0,
+        0.0,
+        1280.0,
+        8437.0,
+        2400.0
+      ],
+      "mesh_aabb_delta_mm": 0.000274658,
+      "ifc_volume_m3": 2.448,
+      "mesh_volume_delta_m3": 1.765251e-06,
+      "faces": 12,
+      "triangles": 12,
+      "source": "furniture/entry_wardrobe",
+      "visible": true
+    },
+    {
+      "guid": "39cs7kwf9H1RpdI8S1ugFB",
+      "ifc_class": "IfcDoor",
+      "name": "family_entry",
+      "ifc_bbox_mm": [
+        -2380.0,
+        2846.5,
+        15.0,
+        -920.0,
+        2871.5,
+        2015.0
+      ],
+      "mesh_aabb_delta_mm": 0.000114441,
+      "ifc_volume_m3": 0.07275,
+      "mesh_volume_delta_m3": 2.83493e-07,
+      "faces": 24,
+      "triangles": 24,
+      "source": "openings/family_entry",
+      "visible": true
+    },
+    {
+      "guid": "3L9btcw0fGE9PTavb1ObWi",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "family_entry_header",
+      "ifc_bbox_mm": [
+        -2400.0,
+        2724.0,
+        2100.0,
+        -900.0,
+        2844.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000137329,
+      "ifc_volume_m3": 0.126,
+      "mesh_volume_delta_m3": 1.1158e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/family_entry",
+      "visible": true
+    },
+    {
+      "guid": "2d$1CQ9gfNpxEm9pk5oLni",
+      "ifc_class": "IfcFurniture",
+      "name": "family_reading_chair",
+      "ifc_bbox_mm": [
+        -2060.0,
+        4200.0,
+        30.0,
+        -1310.0,
+        5050.0,
+        800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000286102,
+      "ifc_volume_m3": 0.056151,
+      "mesh_volume_delta_m3": 2.2736e-08,
+      "faces": 72,
+      "triangles": 72,
+      "source": "furniture/family_reading_chair",
+      "visible": true
+    },
+    {
+      "guid": "1nZpjfE5HKEfnIuNA7$XTz",
+      "ifc_class": "IfcFurniture",
+      "name": "family_side_table",
+      "ifc_bbox_mm": [
+        -2650.0,
+        3820.0,
+        30.0,
+        -2300.0,
+        4170.0,
+        500.0
+      ],
+      "mesh_aabb_delta_mm": 0.000190735,
+      "ifc_volume_m3": 0.0082325,
+      "mesh_volume_delta_m3": 5.955e-09,
+      "faces": 60,
+      "triangles": 60,
+      "source": "furniture/family_side_table",
+      "visible": true
+    },
+    {
+      "guid": "1uY9vbEfHSSekJvJT0HA37",
+      "ifc_class": "IfcLightFixture",
+      "name": "floor_lamp",
+      "ifc_bbox_mm": [
+        -3700.0,
+        -4600.0,
+        10.0,
+        -3350.0,
+        -4250.0,
+        1580.0
+      ],
+      "mesh_aabb_delta_mm": 0.000143051,
+      "ifc_volume_m3": 0.04113924,
+      "mesh_volume_delta_m3": 2.1937e-08,
+      "faces": 36,
+      "triangles": 36,
+      "source": "furniture/floor_lamp",
+      "visible": true
+    },
+    {
+      "guid": "3OA9fndmbQ6Og2KeG_FpIy",
+      "ifc_class": "IfcElectricAppliance",
+      "name": "fridge",
+      "ifc_bbox_mm": [
+        2500.0,
+        -2998.0,
+        0.0,
+        3475.0,
+        -2248.0,
+        2200.0
+      ],
+      "mesh_aabb_delta_mm": 9.5367e-05,
+      "ifc_volume_m3": 1.60875,
+      "mesh_volume_delta_m3": 1.22488e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "furniture/fridge",
+      "visible": true
+    },
+    {
+      "guid": "1ftFnR6G5Rl8tb6kvG3R3n",
+      "ifc_class": "IfcFurniture",
+      "name": "hob",
+      "ifc_bbox_mm": [
+        1720.0,
+        2124.0,
+        0.0,
+        2400.0,
+        2724.0,
+        850.0
+      ],
+      "mesh_aabb_delta_mm": 9.5367e-05,
+      "ifc_volume_m3": 0.3468,
+      "mesh_volume_delta_m3": 1.1349e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "furniture/hob",
+      "visible": true
+    },
+    {
+      "guid": "3gLB6j0jnTfgKSNCEWW9Cf",
+      "ifc_class": "IfcFurniture",
+      "name": "island",
+      "ifc_bbox_mm": [
+        2300.0,
+        -975.0,
+        0.0,
+        3900.0,
+        -225.0,
+        850.0
+      ],
+      "mesh_aabb_delta_mm": 9.5367e-05,
+      "ifc_volume_m3": 1.00227072,
+      "mesh_volume_delta_m3": 1.10928e-07,
+      "faces": 108,
+      "triangles": 108,
+      "source": "furniture/island",
+      "visible": true
+    },
+    {
+      "guid": "3i31vYTAjQrxSeuGNCpLug",
+      "ifc_class": "IfcSanitaryTerminal",
+      "name": "island_sink",
+      "ifc_bbox_mm": [
+        3478.0,
+        -672.0,
+        675.0,
+        3782.0,
+        -348.0,
+        854.0
+      ],
+      "mesh_aabb_delta_mm": 0.000173569,
+      "ifc_volume_m3": 0.002639808,
+      "mesh_volume_delta_m3": 1.1829e-08,
+      "faces": 60,
+      "triangles": 60,
+      "source": "appliances/island_sink",
+      "visible": true
+    },
+    {
+      "guid": "176DwIiVnIdR1C01jEF4ag",
+      "ifc_class": "IfcSanitaryTerminal",
+      "name": "kitchen_sink",
+      "ifc_bbox_mm": [
+        3358.0,
+        2258.0,
+        675.0,
+        3802.0,
+        2582.0,
+        854.0
+      ],
+      "mesh_aabb_delta_mm": 0.000221252,
+      "ifc_volume_m3": 0.003471968,
+      "mesh_volume_delta_m3": 2.7449e-08,
+      "faces": 60,
+      "triangles": 60,
+      "source": "details_3d.py/kitchen_sink",
+      "visible": true
+    },
+    {
+      "guid": "0yibUQSHXIegH0YYD_IZ8D",
+      "ifc_class": "IfcElectricAppliance",
+      "name": "laundry",
+      "ifc_bbox_mm": [
+        4216.0,
+        1840.0,
+        60.0,
+        4966.0,
+        2490.0,
+        1760.0
+      ],
+      "mesh_aabb_delta_mm": 8.0109e-05,
+      "ifc_volume_m3": 0.819,
+      "mesh_volume_delta_m3": 5.3795e-08,
+      "faces": 24,
+      "triangles": 24,
+      "source": "furniture/laundry",
+      "visible": true
+    },
+    {
+      "guid": "0NFL2ZtsDOBAUtt9NQh4$8",
+      "ifc_class": "IfcFurniture",
+      "name": "lounge_chair",
+      "ifc_bbox_mm": [
+        -2100.0,
+        -4750.0,
+        30.0,
+        -1300.0,
+        -3900.0,
+        800.0
+      ],
+      "mesh_aabb_delta_mm": 9.5367e-05,
+      "ifc_volume_m3": 0.058701,
+      "mesh_volume_delta_m3": 1.8868e-08,
+      "faces": 72,
+      "triangles": 72,
+      "source": "furniture/lounge_chair",
+      "visible": true
+    },
+    {
+      "guid": "3Rxjb7p9nGguw5d8oM4uV_",
+      "ifc_class": "IfcDoor",
+      "name": "master_bath_door",
+      "ifc_bbox_mm": [
+        1322.5,
+        8702.0,
+        15.0,
+        1357.5,
+        9372.0,
+        2015.0
+      ],
+      "mesh_aabb_delta_mm": 0.000335693,
+      "ifc_volume_m3": 0.0469,
+      "mesh_volume_delta_m3": 3.6919e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/master_bath_door",
+      "visible": true
+    },
+    {
+      "guid": "1DhMSo2lTKueMvJrCk53sW",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "master_bath_door_header",
+      "ifc_bbox_mm": [
+        1280.0,
+        8657.0,
+        2100.0,
+        1400.0,
+        9417.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000411987,
+      "ifc_volume_m3": 0.06384,
+      "mesh_volume_delta_m3": 2.6112e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "openings/master_bath_door",
+      "visible": true
+    },
+    {
+      "guid": "3QYL8wBQHJ8u0BrLynKR0$",
+      "ifc_class": "IfcFurniture",
+      "name": "master_filler",
+      "ifc_bbox_mm": [
+        1280.0,
+        7837.0,
+        0.0,
+        1400.0,
+        8437.0,
+        2400.0
+      ],
+      "mesh_aabb_delta_mm": 0.000274658,
+      "ifc_volume_m3": 0.1728,
+      "mesh_volume_delta_m3": 1.23596e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "furniture/master_filler",
+      "visible": true
+    },
+    {
+      "guid": "2cenLMHQjHxwLFMRgdyETm",
+      "ifc_class": "IfcFurniture",
+      "name": "master_narrow",
+      "ifc_bbox_mm": [
+        1400.0,
+        9417.0,
+        0.0,
+        2000.0,
+        9957.0,
+        2400.0
+      ],
+      "mesh_aabb_delta_mm": 0.000221252,
+      "ifc_volume_m3": 0.7776,
+      "mesh_volume_delta_m3": 6.866e-09,
+      "faces": 12,
+      "triangles": 12,
+      "source": "furniture/master_narrow",
+      "visible": true
+    },
+    {
+      "guid": "2WcYC9e7PHXeVmp9UPtbNS",
+      "ifc_class": "IfcFurniture",
+      "name": "prep",
+      "ifc_bbox_mm": [
+        2400.0,
+        2124.0,
+        0.0,
+        3200.0,
+        2724.0,
+        850.0
+      ],
+      "mesh_aabb_delta_mm": 9.5367e-05,
+      "ifc_volume_m3": 0.408,
+      "mesh_volume_delta_m3": 7.7724e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "furniture/prep",
+      "visible": true
+    },
+    {
+      "guid": "11mBbk52fMUBlAd7C9qI3p",
+      "ifc_class": "IfcAudioVisualAppliance",
+      "name": "screen",
+      "ifc_bbox_mm": [
+        -1200.0,
+        -3200.0,
+        2200.0,
+        -1120.0,
+        -750.0,
+        2280.0
+      ],
+      "mesh_aabb_delta_mm": 4.7684e-05,
+      "ifc_volume_m3": 0.01568,
+      "mesh_volume_delta_m3": 6.237e-09,
+      "faces": 12,
+      "triangles": 12,
+      "source": "furniture/screen",
+      "visible": true
+    },
+    {
+      "guid": "0Amewy73XVvQ5qtkZGly3o",
+      "ifc_class": "IfcFurniture",
+      "name": "shoe",
+      "ifc_bbox_mm": [
+        -3380.0,
+        2724.0,
+        0.0,
+        -2480.0,
+        3124.0,
+        2400.0
+      ],
+      "mesh_aabb_delta_mm": 0.000114441,
+      "ifc_volume_m3": 0.75816,
+      "mesh_volume_delta_m3": 3.43461e-07,
+      "faces": 60,
+      "triangles": 60,
+      "source": "furniture/shoe",
+      "visible": true
+    },
+    {
+      "guid": "0tIjMswNrR$AjW6fNLIxJF",
+      "ifc_class": "IfcBuildingElementProxy",
+      "name": "shoe_infill",
+      "ifc_bbox_mm": [
+        -3380.0,
+        2724.0,
+        2400.0,
+        -2480.0,
+        3124.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000190735,
+      "ifc_volume_m3": 0.144,
+      "mesh_volume_delta_m3": 8.3923e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "shoe_storage/ceiling_infill",
+      "visible": true
+    },
+    {
+      "guid": "2CvCLgjIXOqxH8_DVzc91b",
+      "ifc_class": "IfcWall",
+      "name": "shoe_wall_door_return",
+      "ifc_bbox_mm": [
+        -2480.0,
+        2724.0,
+        0.0,
+        -2400.0,
+        2844.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000137329,
+      "ifc_volume_m3": 0.02688,
+      "mesh_volume_delta_m3": 5.1727e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/shoe_wall_door_return",
+      "visible": true
+    },
+    {
+      "guid": "2AYhPZnmHP7eNpW_J9B6af",
+      "ifc_class": "IfcWall",
+      "name": "shoe_wall_west_return",
+      "ifc_bbox_mm": [
+        -3410.0,
+        2724.0,
+        0.0,
+        -3380.0,
+        2844.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000137329,
+      "ifc_volume_m3": 0.01008,
+      "mesh_volume_delta_m3": 1.9398e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/shoe_wall_west_return",
+      "visible": true
+    },
+    {
+      "guid": "1dk8fEt9jNkOnjgS5vHQ_Q",
+      "ifc_class": "IfcSanitaryTerminal",
+      "name": "shower_public",
+      "ifc_bbox_mm": [
+        -780.0,
+        1370.0,
+        10.0,
+        120.0,
+        2724.0,
+        2100.0
+      ],
+      "mesh_aabb_delta_mm": 9.5367e-05,
+      "ifc_volume_m3": 0.0822615,
+      "mesh_volume_delta_m3": 3.6873e-08,
+      "faces": 24,
+      "triangles": 24,
+      "source": "furniture/shower_public",
+      "visible": true
+    },
+    {
+      "guid": "041HUAH0DQvAcIVDaxKcAX",
+      "ifc_class": "IfcFurniture",
+      "name": "side_table",
+      "ifc_bbox_mm": [
+        -3980.0,
+        -4120.0,
+        30.0,
+        -3530.0,
+        -3670.0,
+        500.0
+      ],
+      "mesh_aabb_delta_mm": 0.000162125,
+      "ifc_volume_m3": 0.0118325,
+      "mesh_volume_delta_m3": 1.0389e-08,
+      "faces": 60,
+      "triangles": 60,
+      "source": "furniture/side_table",
+      "visible": true
+    },
+    {
+      "guid": "0S3AaYBs9UGwM$IlWVe$xf",
+      "ifc_class": "IfcFurniture",
+      "name": "sink",
+      "ifc_bbox_mm": [
+        3200.0,
+        2124.0,
+        0.0,
+        3976.0,
+        2724.0,
+        850.0
+      ],
+      "mesh_aabb_delta_mm": 7.2479e-05,
+      "ifc_volume_m3": 0.36986592,
+      "mesh_volume_delta_m3": 3.2042e-08,
+      "faces": 108,
+      "triangles": 108,
+      "source": "furniture/sink",
+      "visible": true
+    },
+    {
+      "guid": "3POaM6Bj9IFhzEGaNxcJFm",
+      "ifc_class": "IfcFurniture",
+      "name": "sofa",
+      "ifc_bbox_mm": [
+        -4072.0,
+        -3550.0,
+        120.0,
+        -3122.0,
+        -850.0,
+        850.0
+      ],
+      "mesh_aabb_delta_mm": 9.5367e-05,
+      "ifc_volume_m3": 1.195572,
+      "mesh_volume_delta_m3": 1.43519e-07,
+      "faces": 84,
+      "triangles": 84,
+      "source": "furniture/sofa",
+      "visible": true
+    },
+    {
+      "guid": "06pkXs4IzSAg9q2M4Ubf8B",
+      "ifc_class": "IfcFurniture",
+      "name": "study_chair",
+      "ifc_bbox_mm": [
+        -1180.0,
+        4997.0,
+        30.0,
+        -680.0,
+        5497.0,
+        800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000217438,
+      "ifc_volume_m3": 0.026054,
+      "mesh_volume_delta_m3": 2.3056e-08,
+      "faces": 72,
+      "triangles": 72,
+      "source": "furniture/study_chair",
+      "visible": true
+    },
+    {
+      "guid": "3Yt44I$_fOJg3IhODYTLeq",
+      "ifc_class": "IfcFurniture",
+      "name": "study_shallow",
+      "ifc_bbox_mm": [
+        -3410.0,
+        3174.0,
+        0.0,
+        -2960.0,
+        4350.0,
+        2300.0
+      ],
+      "mesh_aabb_delta_mm": 9.5367e-05,
+      "ifc_volume_m3": 1.21716,
+      "mesh_volume_delta_m3": 2.0628e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "furniture/study_shallow",
+      "visible": true
+    },
+    {
+      "guid": "16hmDLzsnIuRs2TO2DkYxZ",
+      "ifc_class": "IfcFurniture",
+      "name": "study_storage",
+      "ifc_bbox_mm": [
+        -3410.0,
+        4350.0,
+        0.0,
+        -2760.0,
+        5350.0,
+        2300.0
+      ],
+      "mesh_aabb_delta_mm": 0.000228882,
+      "ifc_volume_m3": 1.495,
+      "mesh_volume_delta_m3": 3.60012e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "furniture/study_storage",
+      "visible": true
+    },
+    {
+      "guid": "0wbKUkJkzSdxP_cb3XJnpU",
+      "ifc_class": "IfcFurniture",
+      "name": "table4",
+      "ifc_bbox_mm": [
+        700.0,
+        -900.0,
+        30.0,
+        2300.0,
+        -150.0,
+        750.0
+      ],
+      "mesh_aabb_delta_mm": 4.7684e-05,
+      "ifc_volume_m3": 0.06963,
+      "mesh_volume_delta_m3": 3.8477e-08,
+      "faces": 48,
+      "triangles": 48,
+      "source": "furniture/table4",
+      "visible": true
+    },
+    {
+      "guid": "1fNdJX4B1L8AL4iTkkuBbN",
+      "ifc_class": "IfcFurniture",
+      "name": "tower",
+      "ifc_bbox_mm": [
+        1900.0,
+        -2998.0,
+        0.0,
+        2500.0,
+        -2398.0,
+        2200.0
+      ],
+      "mesh_aabb_delta_mm": 0.000236511,
+      "ifc_volume_m3": 0.4932,
+      "mesh_volume_delta_m3": 1.38903e-07,
+      "faces": 36,
+      "triangles": 36,
+      "source": "furniture/tower",
+      "visible": true
+    },
+    {
+      "guid": "0aIlqlQ3fNl8kDtEtFpe$H",
+      "ifc_class": "IfcWall",
+      "name": "wall_A_east_0",
+      "ifc_bbox_mm": [
+        6620.0,
+        6027.0,
+        0.0,
+        6860.0,
+        9957.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000343323,
+      "ifc_volume_m3": 2.64096,
+      "mesh_volume_delta_m3": 2.678947e-06,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_A_east_0",
+      "visible": true
+    },
+    {
+      "guid": "0qL8KPAHbR9R$Wmoilc_TG",
+      "ifc_class": "IfcWall",
+      "name": "wall_A_north_0",
+      "ifc_bbox_mm": [
+        -660.0,
+        9957.0,
+        0.0,
+        6860.0,
+        10197.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000450134,
+      "ifc_volume_m3": 5.05344,
+      "mesh_volume_delta_m3": 4.79805e-06,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_A_north_0",
+      "visible": true
+    },
+    {
+      "guid": "2nYT6DYxrIyesKatgRIt7D",
+      "ifc_class": "IfcWall",
+      "name": "wall_A_south1_0",
+      "ifc_bbox_mm": [
+        480.0,
+        6147.0,
+        0.0,
+        4710.0,
+        6267.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000278473,
+      "ifc_volume_m3": 1.42128,
+      "mesh_volume_delta_m3": 1.36322e-06,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_A_south1_0",
+      "visible": true
+    },
+    {
+      "guid": "2urjJ3glPHeO0ZAKjl9Pt0",
+      "ifc_class": "IfcWall",
+      "name": "wall_A_south2_0",
+      "ifc_bbox_mm": [
+        6220.0,
+        6147.0,
+        0.0,
+        6620.0,
+        6267.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000278473,
+      "ifc_volume_m3": 0.1344,
+      "mesh_volume_delta_m3": 9.8419e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_A_south2_0",
+      "visible": true
+    },
+    {
+      "guid": "0wdtiXisbMsBRp_1Ezqrd2",
+      "ifc_class": "IfcWall",
+      "name": "wall_A_west_0",
+      "ifc_bbox_mm": [
+        -660.0,
+        6267.0,
+        0.0,
+        -420.0,
+        9957.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000732422,
+      "ifc_volume_m3": 2.47968,
+      "mesh_volume_delta_m3": 4.15192e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_A_west_0",
+      "visible": true
+    },
+    {
+      "guid": "2ZBIgUqu5JePXrFSX3eNFe",
+      "ifc_class": "IfcWall",
+      "name": "wall_B_east1_0",
+      "ifc_bbox_mm": [
+        3976.0,
+        5400.0,
+        0.0,
+        4216.0,
+        6147.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000312805,
+      "ifc_volume_m3": 0.501984,
+      "mesh_volume_delta_m3": 1.57516e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_B_east1_0",
+      "visible": true
+    },
+    {
+      "guid": "0jIaAF8X1G58TtUIzjw1Qq",
+      "ifc_class": "IfcWall",
+      "name": "wall_B_east2_0",
+      "ifc_bbox_mm": [
+        3976.0,
+        2844.0,
+        0.0,
+        4216.0,
+        3850.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000143051,
+      "ifc_volume_m3": 0.676032,
+      "mesh_volume_delta_m3": 4.3549e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_B_east2_0",
+      "visible": true
+    },
+    {
+      "guid": "0Qfg_2LajNoBipkE$awsyC",
+      "ifc_class": "IfcWall",
+      "name": "wall_B_west1_0",
+      "ifc_bbox_mm": [
+        520.0,
+        4117.0,
+        0.0,
+        640.0,
+        6147.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000312805,
+      "ifc_volume_m3": 0.68208,
+      "mesh_volume_delta_m3": 8.5983e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_B_west1_0",
+      "visible": true
+    },
+    {
+      "guid": "1bjCGHmzzHqebktg9jKkfz",
+      "ifc_class": "IfcWall",
+      "name": "wall_B_west2_0",
+      "ifc_bbox_mm": [
+        520.0,
+        2844.0,
+        0.0,
+        640.0,
+        3217.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000101089,
+      "ifc_volume_m3": 0.125328,
+      "mesh_volume_delta_m3": 2.8557e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_B_west2_0",
+      "visible": true
+    },
+    {
+      "guid": "0MYUbztsLT98a1UHFz$cw5",
+      "ifc_class": "IfcWall",
+      "name": "wall_CD_0",
+      "ifc_bbox_mm": [
+        -120.0,
+        -3118.0,
+        0.0,
+        4216.0,
+        -2998.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000144958,
+      "ifc_volume_m3": 1.456896,
+      "mesh_volume_delta_m3": 1.3882e-06,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_CD_0",
+      "visible": true
+    },
+    {
+      "guid": "1XWGi3dEvMrwXVsg$K_ydD",
+      "ifc_class": "IfcWall",
+      "name": "wall_C_east1_0",
+      "ifc_bbox_mm": [
+        3976.0,
+        -550.0,
+        0.0,
+        4216.0,
+        0.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 8.0109e-05,
+      "ifc_volume_m3": 0.3696,
+      "mesh_volume_delta_m3": 1.6403e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_C_east1_0",
+      "visible": true
+    },
+    {
+      "guid": "3nozKtsUDH1P7tM3ygZLLV",
+      "ifc_class": "IfcWall",
+      "name": "wall_C_east2_0",
+      "ifc_bbox_mm": [
+        3976.0,
+        -2998.0,
+        0.0,
+        4216.0,
+        -2200.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000190735,
+      "ifc_volume_m3": 0.536256,
+      "mesh_volume_delta_m3": 7.7545e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_C_east2_0",
+      "visible": true
+    },
+    {
+      "guid": "02VrcAl3rQGQIeHxWaCnDO",
+      "ifc_class": "IfcWall",
+      "name": "wall_C_west_end_0",
+      "ifc_bbox_mm": [
+        -120.0,
+        -2998.0,
+        0.0,
+        0.0,
+        -2818.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000160217,
+      "ifc_volume_m3": 0.06048,
+      "mesh_volume_delta_m3": 2.0049e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_C_west_end_0",
+      "visible": true
+    },
+    {
+      "guid": "37Eg1iHKzIkvZ9KCdGWXtp",
+      "ifc_class": "IfcWall",
+      "name": "wall_D_east_0",
+      "ifc_bbox_mm": [
+        3976.0,
+        -6382.0,
+        0.0,
+        4216.0,
+        -3118.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 8.0109e-05,
+      "ifc_volume_m3": 2.193408,
+      "mesh_volume_delta_m3": 8.789e-09,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_D_east_0",
+      "visible": true
+    },
+    {
+      "guid": "1UeUQmhgbSgBPlG4PfUGmj",
+      "ifc_class": "IfcWall",
+      "name": "wall_D_south1_0",
+      "ifc_bbox_mm": [
+        0.0,
+        -6382.0,
+        0.0,
+        1120.0,
+        -6262.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 8.3923e-05,
+      "ifc_volume_m3": 0.37632,
+      "mesh_volume_delta_m3": 3.63693e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_D_south1_0",
+      "visible": true
+    },
+    {
+      "guid": "3_YmsYiILTwPbWfJVjdeX9",
+      "ifc_class": "IfcWall",
+      "name": "wall_D_south2_0",
+      "ifc_bbox_mm": [
+        2760.0,
+        -6382.0,
+        0.0,
+        3976.0,
+        -6262.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000167847,
+      "ifc_volume_m3": 0.408576,
+      "mesh_volume_delta_m3": 4.49799e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_D_south2_0",
+      "visible": true
+    },
+    {
+      "guid": "1RA0yKQHjMFhl5f5B59ORz",
+      "ifc_class": "IfcWall",
+      "name": "wall_D_west2_0",
+      "ifc_bbox_mm": [
+        -120.0,
+        -6382.0,
+        0.0,
+        0.0,
+        -4018.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000350952,
+      "ifc_volume_m3": 0.794304,
+      "mesh_volume_delta_m3": 7.6385e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_D_west2_0",
+      "visible": true
+    },
+    {
+      "guid": "1zt0zP5VzOOgSXvsaiexQ3",
+      "ifc_class": "IfcWall",
+      "name": "wall_balconyA_east_0",
+      "ifc_bbox_mm": [
+        -1167.0,
+        -6470.0,
+        0.0,
+        -1047.0,
+        -5380.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000362396,
+      "ifc_volume_m3": 0.36624,
+      "mesh_volume_delta_m3": 5.9586e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_balconyA_east_0",
+      "visible": true
+    },
+    {
+      "guid": "3tGRS1OjPPhA3aJvW98VVX",
+      "ifc_class": "IfcWall",
+      "name": "wall_balconyA_head1_0",
+      "ifc_bbox_mm": [
+        -4172.0,
+        -5260.0,
+        0.0,
+        -3572.0,
+        -5140.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000343323,
+      "ifc_volume_m3": 0.2016,
+      "mesh_volume_delta_m3": 2.27737e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_balconyA_head1_0",
+      "visible": true
+    },
+    {
+      "guid": "1QmvNo$OPQnQjg5o7yJdnt",
+      "ifc_class": "IfcWall",
+      "name": "wall_balconyA_head2_0",
+      "ifc_bbox_mm": [
+        -1572.0,
+        -5380.0,
+        0.0,
+        -120.0,
+        -5140.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000343323,
+      "ifc_volume_m3": 0.975744,
+      "mesh_volume_delta_m3": 9.32419e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_balconyA_head2_0",
+      "visible": true
+    },
+    {
+      "guid": "1q6qKqng5Raf6IDAqq4IzZ",
+      "ifc_class": "IfcWall",
+      "name": "wall_balconyB_NE_0",
+      "ifc_bbox_mm": [
+        5093.0,
+        2664.0,
+        0.0,
+        5213.0,
+        2844.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000179291,
+      "ifc_volume_m3": 0.06048,
+      "mesh_volume_delta_m3": 3.6278e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_balconyB_NE_0",
+      "visible": true
+    },
+    {
+      "guid": "3J2_aRSHzSaguLHgsjnLDI",
+      "ifc_class": "IfcWall",
+      "name": "wall_balconyB_SE_0",
+      "ifc_bbox_mm": [
+        5093.0,
+        -120.0,
+        0.0,
+        5213.0,
+        120.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000179291,
+      "ifc_volume_m3": 0.08064,
+      "mesh_volume_delta_m3": 8.008e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_balconyB_SE_0",
+      "visible": true
+    },
+    {
+      "guid": "34PtMGULnJWvKRl22KwA3W",
+      "ifc_class": "IfcWall",
+      "name": "wall_balconyB_div1_0",
+      "ifc_bbox_mm": [
+        3976.0,
+        1250.0,
+        0.0,
+        4096.0,
+        2724.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.00019455,
+      "ifc_volume_m3": 0.495264,
+      "mesh_volume_delta_m3": 4.95556e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_balconyB_div1_0",
+      "visible": true
+    },
+    {
+      "guid": "0cWXfoFSjVt82PPn4VLOqg",
+      "ifc_class": "IfcWall",
+      "name": "wall_balconyB_div2_0",
+      "ifc_bbox_mm": [
+        3976.0,
+        0.0,
+        0.0,
+        4096.0,
+        400.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.00019455,
+      "ifc_volume_m3": 0.1344,
+      "mesh_volume_delta_m3": 1.38569e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_balconyB_div2_0",
+      "visible": true
+    },
+    {
+      "guid": "2ZhAhd2A5UNB$2f39TcKzs",
+      "ifc_class": "IfcWall",
+      "name": "wall_bath_east_0",
+      "ifc_bbox_mm": [
+        1600.0,
+        1250.0,
+        0.0,
+        1720.0,
+        2724.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 4.7684e-05,
+      "ifc_volume_m3": 0.495264,
+      "mesh_volume_delta_m3": 3.555e-09,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_bath_east_0",
+      "visible": true
+    },
+    {
+      "guid": "39AwcahC5LbQpDd95d8sSq",
+      "ifc_class": "IfcWall",
+      "name": "wall_bath_kitchen_north_0",
+      "ifc_bbox_mm": [
+        -900.0,
+        2724.0,
+        0.0,
+        3976.0,
+        2844.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000167847,
+      "ifc_volume_m3": 1.638336,
+      "mesh_volume_delta_m3": 1.654747e-06,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_bath_kitchen_north_0",
+      "visible": true
+    },
+    {
+      "guid": "1p$BSaheDPB8ylUju0TOrl",
+      "ifc_class": "IfcWall",
+      "name": "wall_bath_south1_0",
+      "ifc_bbox_mm": [
+        -780.0,
+        1250.0,
+        0.0,
+        200.0,
+        1370.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 4.7684e-05,
+      "ifc_volume_m3": 0.32928,
+      "mesh_volume_delta_m3": 1.3885e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_bath_south1_0",
+      "visible": true
+    },
+    {
+      "guid": "2iLkA3bRvStg$0OzjkeZG0",
+      "ifc_class": "IfcWall",
+      "name": "wall_bath_south2_0",
+      "ifc_bbox_mm": [
+        1000.0,
+        1250.0,
+        0.0,
+        1600.0,
+        1370.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 4.7684e-05,
+      "ifc_volume_m3": 0.2016,
+      "mesh_volume_delta_m3": 1.2589e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_bath_south2_0",
+      "visible": true
+    },
+    {
+      "guid": "2SxuGdW7rRK9BaD8xphedY",
+      "ifc_class": "IfcWall",
+      "name": "wall_bath_west_0",
+      "ifc_bbox_mm": [
+        -900.0,
+        1250.0,
+        0.0,
+        -780.0,
+        2724.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 4.7684e-05,
+      "ifc_volume_m3": 0.495264,
+      "mesh_volume_delta_m3": 3.555e-09,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_bath_west_0",
+      "visible": true
+    },
+    {
+      "guid": "1iYR5qRaPNwersupI5VB3t",
+      "ifc_class": "IfcWall",
+      "name": "wall_entry_lower_0",
+      "ifc_bbox_mm": [
+        -3650.0,
+        1370.0,
+        0.0,
+        -3410.0,
+        1844.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 9.5367e-05,
+      "ifc_volume_m3": 0.318528,
+      "mesh_volume_delta_m3": 8.148e-09,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_entry_lower_0",
+      "visible": true
+    },
+    {
+      "guid": "0RSqk$JZHJheb0zXYnE8hi",
+      "ifc_class": "IfcWall",
+      "name": "wall_entry_step_0",
+      "ifc_bbox_mm": [
+        -4412.0,
+        1130.0,
+        0.0,
+        -3410.0,
+        1370.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000324249,
+      "ifc_volume_m3": 0.673344,
+      "mesh_volume_delta_m3": 8.2123e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_entry_step_0",
+      "visible": true
+    },
+    {
+      "guid": "0BrIK_eenOI92y$9v6YbPG",
+      "ifc_class": "IfcWall",
+      "name": "wall_family_north_0",
+      "ifc_bbox_mm": [
+        -3650.0,
+        6147.0,
+        0.0,
+        -420.0,
+        6387.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000392914,
+      "ifc_volume_m3": 2.08992,
+      "mesh_volume_delta_m3": 2.019081e-06,
+      "faces": 20,
+      "triangles": 20,
+      "source": "walls/wall_family_north_0",
+      "visible": true
+    },
+    {
+      "guid": "14MhmjlafGff0nGnXkZzej",
+      "ifc_class": "IfcWall",
+      "name": "wall_family_west_0",
+      "ifc_bbox_mm": [
+        -3650.0,
+        2724.0,
+        0.0,
+        -3410.0,
+        6147.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000312805,
+      "ifc_volume_m3": 2.300256,
+      "mesh_volume_delta_m3": 2.77817e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_family_west_0",
+      "visible": true
+    },
+    {
+      "guid": "0jvmMD$H5T7gtygEG51ptg",
+      "ifc_class": "IfcWall",
+      "name": "wall_living_west_0",
+      "ifc_bbox_mm": [
+        -4412.0,
+        -6470.0,
+        0.0,
+        -4172.0,
+        1130.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000408173,
+      "ifc_volume_m3": 5.1072,
+      "mesh_volume_delta_m3": 5.021667e-06,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_living_west_0",
+      "visible": true
+    },
+    {
+      "guid": "2FzMg_1K9Imw0I4kW36y7L",
+      "ifc_class": "IfcWall",
+      "name": "wall_master_bath_east1_0",
+      "ifc_bbox_mm": [
+        1280.0,
+        9417.0,
+        0.0,
+        1400.0,
+        9957.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000221252,
+      "ifc_volume_m3": 0.18144,
+      "mesh_volume_delta_m3": 8.698e-09,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_master_bath_east1_0",
+      "visible": true
+    },
+    {
+      "guid": "3jkjWAE59P3espCG0Ufq1Q",
+      "ifc_class": "IfcWall",
+      "name": "wall_master_bath_east2_0",
+      "ifc_bbox_mm": [
+        1280.0,
+        8437.0,
+        0.0,
+        1400.0,
+        8657.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000541687,
+      "ifc_volume_m3": 0.07392,
+      "mesh_volume_delta_m3": 9.14e-08,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_master_bath_east2_0",
+      "visible": true
+    },
+    {
+      "guid": "2cdZ44ozbTjBM1FKWUqBt6",
+      "ifc_class": "IfcWall",
+      "name": "wall_master_bath_south_0",
+      "ifc_bbox_mm": [
+        -420.0,
+        8437.0,
+        0.0,
+        1280.0,
+        8557.0,
+        2800.0
+      ],
+      "mesh_aabb_delta_mm": 0.000274658,
+      "ifc_volume_m3": 0.5712,
+      "mesh_volume_delta_m3": 5.28431e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "walls/wall_master_bath_south_0",
+      "visible": true
+    },
+    {
+      "guid": "3PoVYYCoHPSgD19laSRr$m",
+      "ifc_class": "IfcFurniture",
+      "name": "wardrobeB",
+      "ifc_bbox_mm": [
+        1240.0,
+        2844.0,
+        0.0,
+        2740.0,
+        3444.0,
+        2400.0
+      ],
+      "mesh_aabb_delta_mm": 0.000244141,
+      "ifc_volume_m3": 2.16,
+      "mesh_volume_delta_m3": 6.00815e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "furniture/wardrobeB",
+      "visible": true
+    },
+    {
+      "guid": "3g44wTkE5Ne8ih71v4PSR_",
+      "ifc_class": "IfcFurniture",
+      "name": "wardrobeD",
+      "ifc_bbox_mm": [
+        3376.0,
+        -5750.0,
+        0.0,
+        3976.0,
+        -3350.0,
+        2400.0
+      ],
+      "mesh_aabb_delta_mm": 0.000167847,
+      "ifc_volume_m3": 3.456,
+      "mesh_volume_delta_m3": 2.74658e-07,
+      "faces": 12,
+      "triangles": 12,
+      "source": "furniture/wardrobeD",
+      "visible": true
+    }
+  ],
+  "ifc_sha256": "0a43db5f4bbc0cc2a8d1c073ec1ad1913e61be889894834b8b8a7d18f0bd0e5f",
+  "ifc_name": "176furnish-R105-4p-C01-Bonsai.ifc",
+  "step_except_FILE_NAME_sha256": "64a7e51ce9d816b195bbb6b5d46d220fc7559a29ed724db5dec00dc85a399c65"
+}

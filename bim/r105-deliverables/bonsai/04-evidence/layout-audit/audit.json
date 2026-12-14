@@ -1,0 +1,1420 @@
+{
+  "chair_test": {
+    "0,500": {},
+    "20,0": {},
+    "contact_area_mm2": 22500.0,
+    "gap_desktop_Y": 0.0,
+    "gap_leg_X": 10.0
+  },
+  "circulation": {
+    "doors": {
+      "A_door": {
+        "open_assumed": 760.0,
+        "rough": 900.0,
+        "trimmed": 810.0
+      },
+      "B_door": {
+        "open_assumed": 725.0,
+        "rough": 900.0,
+        "trimmed": 810.0
+      },
+      "D_door": {
+        "open_assumed": 725.0,
+        "rough": 900.0,
+        "trimmed": 810.0
+      },
+      "balconyB_door": {
+        "open_assumed": 675.0,
+        "rough": 850.0,
+        "trimmed": 760.0
+      },
+      "bath_door": {
+        "open_assumed": 710.0,
+        "rough": 800,
+        "trimmed": 710
+      },
+      "entry": {
+        "open_assumed": 705.0,
+        "rough": 880.0,
+        "trimmed": 790.0
+      },
+      "family_entry": {
+        "open_assumed": 1410.0,
+        "rough": 1500.0,
+        "trimmed": 1410.0
+      },
+      "master_bath_door": {
+        "open_assumed": 585.0,
+        "rough": 760,
+        "trimmed": 670
+      }
+    },
+    "routes": {
+      "A": {
+        "limit_fixed_path_mm": 652,
+        "opens": [
+          "A_door",
+          "entry",
+          "family_entry"
+        ],
+        "points": [
+          [
+            -3950,
+            2300
+          ],
+          [
+            -1950,
+            2300
+          ],
+          [
+            -1950,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            6600
+          ]
+        ],
+        "test": {
+          "600": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "620": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "650": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "900": {
+            "hits_mm2": {
+              "A_door_jamb": 7200.0,
+              "A_door_leaf": 52650.0,
+              "entry_jamb": 20160.0,
+              "entry_leaf": 97960.0,
+              "family_entry_jamb": 5400.0,
+              "family_entry_main_leaf": 72187.5,
+              "family_entry_secondary_leaf": 11125.0,
+              "family_reading_chair": 37500.0,
+              "family_side_table": 35000.0,
+              "shoe": 23400.0,
+              "shoe_wall_door_return": 2080.0,
+              "shoe_wall_west_return": 780.0,
+              "wall_A_west_0": 23490.0,
+              "wall_family_north_0": 3600.0,
+              "wall_family_west_0": 6240.0
+            },
+            "missing_mm2": 33330.0
+          }
+        }
+      },
+      "A_centered_h0": {
+        "limit_fixed_path_mm": 635,
+        "master_handle_mm": 0,
+        "opens": [
+          "master_bath_door"
+        ],
+        "points": [
+          [
+            3200,
+            8200
+          ],
+          [
+            3200,
+            8800
+          ],
+          [
+            1800,
+            8800
+          ],
+          [
+            1800,
+            9054.5
+          ],
+          [
+            950,
+            9054.5
+          ]
+        ],
+        "test": {
+          "600": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "620": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "650": {
+            "hits_mm2": {
+              "master_bath_door_jamb": 900.0,
+              "master_bath_door_leaf": 5025.0
+            },
+            "missing_mm2": 0.0
+          },
+          "900": {
+            "hits_mm2": {
+              "A_bedside_west": 8050.0,
+              "Bath_A_basin": 3150.0,
+              "master_bath_door_jamb": 10800.0,
+              "master_bath_door_leaf": 23450.0,
+              "master_filler": 4350.0,
+              "master_narrow": 52500.0,
+              "wall_master_bath_east1_0": 10500.0,
+              "wall_master_bath_east2_0": 14675.0
+            },
+            "missing_mm2": 25175.0
+          }
+        }
+      },
+      "A_centered_h15": {
+        "limit_fixed_path_mm": 620,
+        "master_handle_mm": 15,
+        "opens": [
+          "master_bath_door"
+        ],
+        "points": [
+          [
+            3200,
+            8200
+          ],
+          [
+            3200,
+            8800
+          ],
+          [
+            1800,
+            8800
+          ],
+          [
+            1800,
+            9062.0
+          ],
+          [
+            950,
+            9062.0
+          ]
+        ],
+        "test": {
+          "600": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "620": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "650": {
+            "hits_mm2": {
+              "master_bath_door_jamb": 1800.0,
+              "master_bath_door_leaf": 10050.0
+            },
+            "missing_mm2": 0.0
+          },
+          "900": {
+            "hits_mm2": {
+              "A_bedside_west": 8050.0,
+              "Bath_A_basin": 8400.0,
+              "master_bath_door_jamb": 10800.0,
+              "master_bath_door_leaf": 43550.0,
+              "master_filler": 4350.0,
+              "master_narrow": 57000.0,
+              "wall_master_bath_east1_0": 11400.0,
+              "wall_master_bath_east2_0": 14150.0
+            },
+            "missing_mm2": 25550.0
+          }
+        }
+      },
+      "A_centered_h16": {
+        "limit_fixed_path_mm": 619,
+        "master_handle_mm": 16,
+        "opens": [
+          "master_bath_door"
+        ],
+        "points": [
+          [
+            3200,
+            8200
+          ],
+          [
+            3200,
+            8800
+          ],
+          [
+            1800,
+            8800
+          ],
+          [
+            1800,
+            9062.5
+          ],
+          [
+            950,
+            9062.5
+          ]
+        ],
+        "test": {
+          "600": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "620": {
+            "hits_mm2": {
+              "master_bath_door_jamb": 60.0,
+              "master_bath_door_leaf": 335.0
+            },
+            "missing_mm2": 0.0
+          },
+          "650": {
+            "hits_mm2": {
+              "master_bath_door_jamb": 1860.0,
+              "master_bath_door_leaf": 10385.0
+            },
+            "missing_mm2": 0.0
+          },
+          "900": {
+            "hits_mm2": {
+              "A_bedside_west": 8050.0,
+              "Bath_A_basin": 8750.0,
+              "master_bath_door_jamb": 10800.0,
+              "master_bath_door_leaf": 44890.0,
+              "master_filler": 4350.0,
+              "master_narrow": 57300.0,
+              "wall_master_bath_east1_0": 11460.0,
+              "wall_master_bath_east2_0": 14115.0
+            },
+            "missing_mm2": 25575.0
+          }
+        }
+      },
+      "A_centered_h50": {
+        "limit_fixed_path_mm": 585,
+        "master_handle_mm": 50,
+        "opens": [
+          "master_bath_door"
+        ],
+        "points": [
+          [
+            3200,
+            8200
+          ],
+          [
+            3200,
+            8800
+          ],
+          [
+            1800,
+            8800
+          ],
+          [
+            1800,
+            9079.5
+          ],
+          [
+            950,
+            9079.5
+          ]
+        ],
+        "test": {
+          "600": {
+            "hits_mm2": {
+              "master_bath_door_jamb": 900.0,
+              "master_bath_door_leaf": 5025.0
+            },
+            "missing_mm2": 0.0
+          },
+          "620": {
+            "hits_mm2": {
+              "master_bath_door_jamb": 2100.0,
+              "master_bath_door_leaf": 11725.0
+            },
+            "missing_mm2": 0.0
+          },
+          "650": {
+            "hits_mm2": {
+              "master_bath_door_jamb": 3900.0,
+              "master_bath_door_leaf": 21775.0
+            },
+            "missing_mm2": 0.0
+          },
+          "900": {
+            "hits_mm2": {
+              "A_bedside_west": 8050.0,
+              "Bath_A_basin": 20650.0,
+              "master_bath_door_jamb": 10800.0,
+              "master_bath_door_leaf": 90450.0,
+              "master_filler": 4350.0,
+              "master_narrow": 67500.0,
+              "wall_master_bath_east1_0": 13500.0,
+              "wall_master_bath_east2_0": 12925.0
+            },
+            "missing_mm2": 26425.0
+          }
+        }
+      },
+      "A_night": {
+        "limit_fixed_path_mm": 584,
+        "opens": [
+          "master_bath_door"
+        ],
+        "points": [
+          [
+            3200,
+            8200
+          ],
+          [
+            3200,
+            8800
+          ],
+          [
+            1800,
+            8800
+          ],
+          [
+            1800,
+            9080
+          ],
+          [
+            950,
+            9080
+          ]
+        ],
+        "test": {
+          "600": {
+            "hits_mm2": {
+              "master_bath_door_jamb": 960.0,
+              "master_bath_door_leaf": 4690.0
+            },
+            "missing_mm2": 0.0
+          },
+          "620": {
+            "hits_mm2": {
+              "master_bath_door_jamb": 2160.0,
+              "master_bath_door_leaf": 11390.0
+            },
+            "missing_mm2": 0.0
+          },
+          "650": {
+            "hits_mm2": {
+              "master_bath_door_jamb": 3960.0,
+              "master_bath_door_leaf": 21440.0
+            },
+            "missing_mm2": 0.0
+          },
+          "900": {
+            "hits_mm2": {
+              "A_bedside_west": 8050.0,
+              "Bath_A_basin": 21000.0,
+              "master_bath_door_jamb": 10800.0,
+              "master_bath_door_leaf": 90450.0,
+              "master_filler": 4350.0,
+              "master_narrow": 67800.0,
+              "wall_master_bath_east1_0": 13560.0,
+              "wall_master_bath_east2_0": 12890.0
+            },
+            "missing_mm2": 26450.0
+          }
+        }
+      },
+      "B_child_pull": {
+        "limit_fixed_path_mm": 628,
+        "opens": [
+          "B_door",
+          "entry",
+          "family_entry"
+        ],
+        "points": [
+          [
+            -3950,
+            2300
+          ],
+          [
+            -1950,
+            2300
+          ],
+          [
+            -1950,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            3758
+          ],
+          [
+            1000,
+            3758
+          ],
+          [
+            1000,
+            3800
+          ],
+          [
+            1700,
+            3800
+          ],
+          [
+            1700,
+            4472
+          ],
+          [
+            3500,
+            4472
+          ],
+          [
+            3650,
+            4700
+          ]
+        ],
+        "state": "child_pull",
+        "test": {
+          "600": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "620": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "650": {
+            "hits_mm2": {
+              "B_door_jamb": 1320.0,
+              "wardrobeB": 935.0
+            },
+            "missing_mm2": 0.0
+          },
+          "900": {
+            "hits_mm2": {
+              "B_bay_sill": 123285.76,
+              "B_door_jamb": 5400.0,
+              "B_door_leaf": 31590.0,
+              "bedB": 111750.0,
+              "entry_jamb": 20160.0,
+              "entry_leaf": 97960.0,
+              "family_entry_jamb": 5400.0,
+              "family_entry_main_leaf": 72187.5,
+              "family_entry_secondary_leaf": 11125.0,
+              "family_reading_chair": 37500.0,
+              "family_side_table": 35000.0,
+              "shoe": 23400.0,
+              "shoe_wall_door_return": 2080.0,
+              "shoe_wall_west_return": 780.0,
+              "wall_B_west1_0": 14700.0,
+              "wall_family_west_0": 6240.0,
+              "wardrobeB": 94360.0
+            },
+            "missing_mm2": 144225.76
+          }
+        }
+      },
+      "B_child_seated": {
+        "limit_fixed_path_mm": 628,
+        "opens": [
+          "B_door",
+          "entry",
+          "family_entry"
+        ],
+        "points": [
+          [
+            -3950,
+            2300
+          ],
+          [
+            -1950,
+            2300
+          ],
+          [
+            -1950,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            3758
+          ],
+          [
+            1000,
+            3758
+          ],
+          [
+            1000,
+            3800
+          ],
+          [
+            1700,
+            3800
+          ],
+          [
+            1700,
+            4472
+          ],
+          [
+            3500,
+            4472
+          ],
+          [
+            3650,
+            4700
+          ]
+        ],
+        "state": "child_seated",
+        "test": {
+          "600": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "620": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "650": {
+            "hits_mm2": {
+              "B_door_jamb": 1320.0,
+              "wardrobeB": 935.0
+            },
+            "missing_mm2": 0.0
+          },
+          "900": {
+            "hits_mm2": {
+              "B_bay_sill": 123285.76,
+              "B_door_jamb": 5400.0,
+              "B_door_leaf": 31590.0,
+              "bedB": 111750.0,
+              "child_chair": 14987.2105,
+              "entry_jamb": 20160.0,
+              "entry_leaf": 97960.0,
+              "family_entry_jamb": 5400.0,
+              "family_entry_main_leaf": 72187.5,
+              "family_entry_secondary_leaf": 11125.0,
+              "family_reading_chair": 37500.0,
+              "family_side_table": 35000.0,
+              "shoe": 23400.0,
+              "shoe_wall_door_return": 2080.0,
+              "shoe_wall_west_return": 780.0,
+              "wall_B_west1_0": 14700.0,
+              "wall_family_west_0": 6240.0,
+              "wardrobeB": 94360.0
+            },
+            "missing_mm2": 144225.76
+          }
+        }
+      },
+      "B_legacy": {
+        "limit_fixed_path_mm": 624,
+        "opens": [
+          "B_door",
+          "entry",
+          "family_entry"
+        ],
+        "points": [
+          [
+            -3950,
+            2300
+          ],
+          [
+            -1950,
+            2300
+          ],
+          [
+            -1950,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            3760
+          ],
+          [
+            1000,
+            3760
+          ]
+        ],
+        "test": {
+          "600": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "620": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "650": {
+            "hits_mm2": {
+              "B_door_jamb": 1560.0,
+              "wardrobeB": 765.0
+            },
+            "missing_mm2": 0.0
+          },
+          "900": {
+            "hits_mm2": {
+              "B_door_jamb": 5400.0,
+              "B_door_leaf": 29970.0,
+              "entry_jamb": 20160.0,
+              "entry_leaf": 97960.0,
+              "family_entry_jamb": 5400.0,
+              "family_entry_main_leaf": 72187.5,
+              "family_entry_secondary_leaf": 11125.0,
+              "family_reading_chair": 37500.0,
+              "family_side_table": 35000.0,
+              "shoe": 23400.0,
+              "shoe_wall_door_return": 2080.0,
+              "shoe_wall_west_return": 780.0,
+              "wall_B_west1_0": 11160.0,
+              "wall_family_west_0": 6240.0,
+              "wardrobeB": 28140.0
+            },
+            "missing_mm2": 17400.0
+          }
+        }
+      },
+      "B_stored": {
+        "limit_fixed_path_mm": 628,
+        "opens": [
+          "B_door",
+          "entry",
+          "family_entry"
+        ],
+        "points": [
+          [
+            -3950,
+            2300
+          ],
+          [
+            -1950,
+            2300
+          ],
+          [
+            -1950,
+            3800
+          ],
+          [
+            0,
+            3800
+          ],
+          [
+            0,
+            3758
+          ],
+          [
+            1000,
+            3758
+          ],
+          [
+            1000,
+            3800
+          ],
+          [
+            1700,
+            3800
+          ],
+          [
+            1700,
+            4472
+          ],
+          [
+            3500,
+            4472
+          ],
+          [
+            3650,
+            4700
+          ]
+        ],
+        "state": "stored",
+        "test": {
+          "600": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "620": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "650": {
+            "hits_mm2": {
+              "B_door_jamb": 1320.0,
+              "wardrobeB": 935.0
+            },
+            "missing_mm2": 0.0
+          },
+          "900": {
+            "hits_mm2": {
+              "B_bay_sill": 123285.76,
+              "B_door_jamb": 5400.0,
+              "B_door_leaf": 31590.0,
+              "bedB": 111750.0,
+              "entry_jamb": 20160.0,
+              "entry_leaf": 97960.0,
+              "family_entry_jamb": 5400.0,
+              "family_entry_main_leaf": 72187.5,
+              "family_entry_secondary_leaf": 11125.0,
+              "family_reading_chair": 37500.0,
+              "family_side_table": 35000.0,
+              "shoe": 23400.0,
+              "shoe_wall_door_return": 2080.0,
+              "shoe_wall_west_return": 780.0,
+              "wall_B_west1_0": 14700.0,
+              "wall_family_west_0": 6240.0,
+              "wardrobeB": 94360.0
+            },
+            "missing_mm2": 144225.76
+          }
+        }
+      },
+      "Balcony_A": {
+        "limit_fixed_path_mm": 652,
+        "opens": [
+          "entry"
+        ],
+        "points": [
+          [
+            -3950,
+            2300
+          ],
+          [
+            -2650,
+            2300
+          ],
+          [
+            -2650,
+            -500
+          ],
+          [
+            -2650,
+            -4800
+          ],
+          [
+            -2700,
+            -4800
+          ],
+          [
+            -2700,
+            -5800
+          ]
+        ],
+        "test": {
+          "600": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "620": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "650": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "900": {
+            "hits_mm2": {
+              "entry_jamb": 20160.0,
+              "entry_leaf": 97960.0,
+              "family_entry_jamb": 1170.0,
+              "shoe": 23400.0,
+              "shoe_wall_door_return": 2080.0,
+              "shoe_wall_west_return": 780.0,
+              "wall_family_west_0": 6240.0
+            },
+            "missing_mm2": 6240.0
+          }
+        }
+      },
+      "Bath_Public": {
+        "limit_fixed_path_mm": 648,
+        "opens": [
+          "bath_door"
+        ],
+        "points": [
+          [
+            600,
+            800
+          ],
+          [
+            600,
+            1700
+          ],
+          [
+            -200,
+            1700
+          ]
+        ],
+        "shower": true,
+        "test": {
+          "600": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "620": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "650": {
+            "hits_mm2": {
+              "Bath_Public_wc": 400.0
+            },
+            "missing_mm2": 0.0
+          },
+          "900": {
+            "hits_mm2": {
+              "Bath_Public_wc": 50400.0,
+              "bath_door_jamb": 10800.0,
+              "shower_public": 2000.0,
+              "wall_bath_south1_0": 102000.0,
+              "wall_bath_south2_0": 6000.0
+            },
+            "missing_mm2": 108000.0
+          }
+        }
+      },
+      "D": {
+        "limit_fixed_path_mm": 636,
+        "opens": [
+          "D_door",
+          "entry"
+        ],
+        "points": [
+          [
+            -3950,
+            2300
+          ],
+          [
+            -2650,
+            2300
+          ],
+          [
+            -2650,
+            -3570
+          ],
+          [
+            500,
+            -3570
+          ]
+        ],
+        "test": {
+          "600": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "620": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "650": {
+            "hits_mm2": {
+              "D_door_leaf": 5670.0
+            },
+            "missing_mm2": 0.0
+          },
+          "900": {
+            "hits_mm2": {
+              "D_door_jamb": 10560.0,
+              "D_door_leaf": 106920.0,
+              "entry_jamb": 20160.0,
+              "entry_leaf": 97960.0,
+              "family_entry_jamb": 1170.0,
+              "lounge_chair": 96000.0,
+              "shoe": 23400.0,
+              "shoe_wall_door_return": 2080.0,
+              "shoe_wall_west_return": 780.0,
+              "wall_D_west2_0": 240.0,
+              "wall_family_west_0": 6240.0
+            },
+            "missing_mm2": 6480.0
+          }
+        }
+      },
+      "R0": {
+        "limit_fixed_path_mm": 400,
+        "opens": [
+          "balconyB_door",
+          "bath_door",
+          "entry"
+        ],
+        "points": [
+          [
+            -3950,
+            2300
+          ],
+          [
+            -3000,
+            2300
+          ],
+          [
+            -2600,
+            2300
+          ],
+          [
+            -2600,
+            200
+          ],
+          [
+            200,
+            200
+          ],
+          [
+            200,
+            875
+          ],
+          [
+            4500,
+            875
+          ]
+        ],
+        "test": {
+          "600": {
+            "hits_mm2": {},
+            "missing_mm2": 12000.0
+          },
+          "620": {
+            "hits_mm2": {},
+            "missing_mm2": 13200.0
+          },
+          "650": {
+            "hits_mm2": {
+              "bath_door_leaf": 1375.0
+            },
+            "missing_mm2": 14400.0
+          },
+          "900": {
+            "hits_mm2": {
+              "balconyB_door_jamb": 7800.0,
+              "balconyB_door_leaf": 79800.0,
+              "bath_door_jamb": 6750.0,
+              "bath_door_leaf": 14000.0,
+              "entry_jamb": 20160.0,
+              "entry_leaf": 97960.0,
+              "family_entry_jamb": 1170.0,
+              "shoe": 23400.0,
+              "shoe_wall_door_return": 2080.0,
+              "shoe_wall_west_return": 780.0,
+              "wall_balconyB_div1_0": 9000.0,
+              "wall_bath_east_0": 9000.0,
+              "wall_bath_south1_0": 33750.0,
+              "wall_bath_south2_0": 45000.0,
+              "wall_family_west_0": 6240.0
+            },
+            "missing_mm2": 117390.0
+          }
+        }
+      },
+      "R1": {
+        "limit_fixed_path_mm": 652,
+        "opens": [
+          "balconyB_door",
+          "bath_door",
+          "entry"
+        ],
+        "points": [
+          [
+            -3950,
+            2300
+          ],
+          [
+            -2600,
+            2300
+          ],
+          [
+            -2600,
+            860
+          ],
+          [
+            4500,
+            860
+          ],
+          [
+            4500,
+            875
+          ]
+        ],
+        "test": {
+          "600": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "620": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "650": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "900": {
+            "hits_mm2": {
+              "balconyB_door_jamb": 9600.0,
+              "balconyB_door_leaf": 91200.0,
+              "bath_door_jamb": 5400.0,
+              "bath_door_leaf": 31500.0,
+              "entry_jamb": 20160.0,
+              "entry_leaf": 97960.0,
+              "family_entry_jamb": 1170.0,
+              "shoe": 23400.0,
+              "shoe_wall_door_return": 2080.0,
+              "shoe_wall_west_return": 780.0,
+              "wall_balconyB_div1_0": 7890.0,
+              "wall_bath_east_0": 7200.0,
+              "wall_bath_south1_0": 58800.0,
+              "wall_bath_south2_0": 36000.0,
+              "wall_bath_west_0": 7200.0,
+              "wall_family_west_0": 6240.0
+            },
+            "missing_mm2": 123330.0
+          }
+        }
+      },
+      "R1_robot": {
+        "limit_fixed_path_mm": 220,
+        "opens": [
+          "balconyB_door",
+          "bath_door",
+          "entry"
+        ],
+        "points": [
+          [
+            -3950,
+            2300
+          ],
+          [
+            -2600,
+            2300
+          ],
+          [
+            -2600,
+            860
+          ],
+          [
+            4500,
+            860
+          ],
+          [
+            4500,
+            875
+          ]
+        ],
+        "robot": true,
+        "test": {
+          "600": {
+            "hits_mm2": {
+              "robot_station": 95760.0
+            },
+            "missing_mm2": 0.0
+          },
+          "620": {
+            "hits_mm2": {
+              "robot_station": 102800.0
+            },
+            "missing_mm2": 0.0
+          },
+          "650": {
+            "hits_mm2": {
+              "robot_station": 113735.0
+            },
+            "missing_mm2": 0.0
+          },
+          "900": {
+            "hits_mm2": {
+              "balconyB_door_jamb": 9600.0,
+              "balconyB_door_leaf": 91200.0,
+              "bath_door_jamb": 5400.0,
+              "bath_door_leaf": 31500.0,
+              "entry_jamb": 20160.0,
+              "entry_leaf": 97960.0,
+              "family_entry_jamb": 1170.0,
+              "robot_station": 204000.0,
+              "shoe": 23400.0,
+              "shoe_wall_door_return": 2080.0,
+              "shoe_wall_west_return": 780.0,
+              "wall_balconyB_div1_0": 7890.0,
+              "wall_bath_east_0": 7200.0,
+              "wall_bath_south1_0": 58800.0,
+              "wall_bath_south2_0": 36000.0,
+              "wall_bath_west_0": 7200.0,
+              "wall_family_west_0": 6240.0
+            },
+            "missing_mm2": 123330.0
+          }
+        }
+      },
+      "kitchen": {
+        "limit_fixed_path_mm": 750,
+        "opens": [
+          "balconyB_door",
+          "bath_door",
+          "entry"
+        ],
+        "points": [
+          [
+            3500,
+            1500
+          ],
+          [
+            2800,
+            1500
+          ],
+          [
+            2100,
+            1500
+          ],
+          [
+            2100,
+            875
+          ],
+          [
+            1500,
+            875
+          ]
+        ],
+        "test": {
+          "600": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "620": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "650": {
+            "hits_mm2": {},
+            "missing_mm2": 0.0
+          },
+          "900": {
+            "hits_mm2": {
+              "wall_bath_east_0": 52750.0,
+              "wall_bath_south2_0": 41250.0
+            },
+            "missing_mm2": 94000.0
+          }
+        }
+      }
+    }
+  },
+  "cross": [
+    {
+      "changed": [
+        "child_chair"
+      ],
+      "common": 176,
+      "only_first": [],
+      "only_second": []
+    },
+    {
+      "changed": [
+        "child_chair"
+      ],
+      "common": 171,
+      "only_first": [
+        "chair4_0",
+        "chair4_1",
+        "chair4_2",
+        "chair4_3",
+        "table4"
+      ],
+      "only_second": [
+        "chair6_0",
+        "chair6_1",
+        "chair6_2",
+        "chair6_3",
+        "chair6_4",
+        "chair6_5",
+        "table6"
+      ]
+    }
+  ],
+  "layout_normalized_LF_no_trailing_newline_sha256": "de7e9fc82158d5dec47c20b6b3749c7cdfae442eaefc10f825a536aeba4dc756",
+  "prism_stats": [
+    {
+      "active_layout_furniture": 43,
+      "classes": {
+        "IfcAudioVisualAppliance": 1,
+        "IfcBuildingElementProxy": 26,
+        "IfcCovering": 13,
+        "IfcDoor": 8,
+        "IfcElectricAppliance": 4,
+        "IfcFurniture": 34,
+        "IfcLightFixture": 1,
+        "IfcSanitaryTerminal": 7,
+        "IfcSlab": 22,
+        "IfcSpace": 13,
+        "IfcWall": 39,
+        "IfcWindow": 8
+      },
+      "closed_clashes_mm3": {},
+      "count": 176,
+      "door_leaves": 9,
+      "file": "176furnish-R105-4p-C01-Bonsai.ifc",
+      "offsets_xyxy_mm": {
+        "child_chair": [
+          -20.0,
+          0.0,
+          -20.0,
+          0.0
+        ]
+      },
+      "physical": 163,
+      "physical_pairs": 13203,
+      "prisms": 300,
+      "sha256": "0a43db5f4bbc0cc2a8d1c073ec1ad1913e61be889894834b8b8a7d18f0bd0e5f",
+      "space_total_m2": 121.446272,
+      "spaces_m2": {
+        "Balcony_A": 3.22685,
+        "Balcony_B": 2.715828,
+        "Bath_A": 2.38,
+        "Bath_Public": 3.22252,
+        "Bedroom_A": 23.2112,
+        "Bedroom_B": 11.018808,
+        "Bedroom_D": 12.500544,
+        "C_Prep_Dining": 12.243808,
+        "Hall": 6.97594,
+        "Kitchen": 6.295344,
+        "Living": 24.67464,
+        "Study": 12.98079
+      },
+      "wall_union_m2": 13.12068
+    },
+    {
+      "active_layout_furniture": 43,
+      "classes": {
+        "IfcAudioVisualAppliance": 1,
+        "IfcBuildingElementProxy": 26,
+        "IfcCovering": 13,
+        "IfcDoor": 8,
+        "IfcElectricAppliance": 4,
+        "IfcFurniture": 34,
+        "IfcLightFixture": 1,
+        "IfcSanitaryTerminal": 7,
+        "IfcSlab": 22,
+        "IfcSpace": 13,
+        "IfcWall": 39,
+        "IfcWindow": 8
+      },
+      "closed_clashes_mm3": {
+        "child_desk / child_chair": 24000.0
+      },
+      "count": 176,
+      "door_leaves": 9,
+      "file": "176furnish-R105-4p-Bonsai.ifc",
+      "offsets_xyxy_mm": {},
+      "physical": 163,
+      "physical_pairs": 13203,
+      "prisms": 300,
+      "sha256": "3ff1f1a685943eb30b685e9c156b88c49fe4478118c52ca78e16c456dab5bcfc",
+      "space_total_m2": 121.446272,
+      "spaces_m2": {
+        "Balcony_A": 3.22685,
+        "Balcony_B": 2.715828,
+        "Bath_A": 2.38,
+        "Bath_Public": 3.22252,
+        "Bedroom_A": 23.2112,
+        "Bedroom_B": 11.018808,
+        "Bedroom_D": 12.500544,
+        "C_Prep_Dining": 12.243808,
+        "Hall": 6.97594,
+        "Kitchen": 6.295344,
+        "Living": 24.67464,
+        "Study": 12.98079
+      },
+      "wall_union_m2": 13.12068
+    },
+    {
+      "active_layout_furniture": 45,
+      "classes": {
+        "IfcAudioVisualAppliance": 1,
+        "IfcBuildingElementProxy": 26,
+        "IfcCovering": 13,
+        "IfcDoor": 8,
+        "IfcElectricAppliance": 4,
+        "IfcFurniture": 36,
+        "IfcLightFixture": 1,
+        "IfcSanitaryTerminal": 7,
+        "IfcSlab": 22,
+        "IfcSpace": 13,
+        "IfcWall": 39,
+        "IfcWindow": 8
+      },
+      "closed_clashes_mm3": {
+        "child_desk / child_chair": 24000.0
+      },
+      "count": 178,
+      "door_leaves": 9,
+      "file": "176furnish-R105-6p-Bonsai.ifc",
+      "offsets_xyxy_mm": {},
+      "physical": 165,
+      "physical_pairs": 13530,
+      "prisms": 312,
+      "sha256": "c9e95830ada8063b8558b3b5067859ae698013124f46b6b87e55dfb69974663a",
+      "space_total_m2": 121.446272,
+      "spaces_m2": {
+        "Balcony_A": 3.22685,
+        "Balcony_B": 2.715828,
+        "Bath_A": 2.38,
+        "Bath_Public": 3.22252,
+        "Bedroom_A": 23.2112,
+        "Bedroom_B": 11.018808,
+        "Bedroom_D": 12.500544,
+        "C_Prep_Dining": 12.243808,
+        "Hall": 6.97594,
+        "Kitchen": 6.295344,
+        "Living": 24.67464,
+        "Study": 12.98079
+      },
+      "wall_union_m2": 13.12068
+    }
+  ],
+  "tower_sensitivity": [
+    {
+      "built_in_microwave": {
+        "0": 78.0,
+        "100": -22.0
+      },
+      "combi_steam_oven": {
+        "0": 48.0,
+        "100": -52.0
+      },
+      "common_X_mm": 250.0,
+      "gap_Y_mm": 1198.0,
+      "south_chair": "chair4_3"
+    },
+    {
+      "built_in_microwave": {
+        "0": 78.0,
+        "100": -22.0
+      },
+      "combi_steam_oven": {
+        "0": 48.0,
+        "100": -52.0
+      },
+      "common_X_mm": 250.0,
+      "gap_Y_mm": 1198.0,
+      "south_chair": "chair4_3"
+    },
+    {
+      "built_in_microwave": {
+        "0": 78.0,
+        "100": -22.0
+      },
+      "combi_steam_oven": {
+        "0": 48.0,
+        "100": -52.0
+      },
+      "common_X_mm": 350.0,
+      "gap_Y_mm": 1198.0,
+      "south_chair": "chair6_5"
+    }
+  ]
+}
