@@ -1,0 +1,152 @@
+{
+  "package_manifests": {
+    "bimcraft-b01/SHA256SUMS.txt": 13,
+    "bonsai-mep-c02/SHA256SUMS.txt": 31,
+    "r105-deliverables/SHA256SUMS.txt": 164,
+    "r105-deliverables/bonsai/SHA256SUMS.txt": 30,
+    "r105-deliverables/renders/SHA256SUMS.txt": 7,
+    "revit-r105/SHA256SUMS.txt": 37
+  },
+  "unchanged_architecture_layout_sha256": "43d05041bb114d46940afd5bd437956f020de4da9d7da26662963cc46629ba45",
+  "c01_ifc_DATA_rows_preserved_in_C02": 5881,
+  "B01_ifc_DATA_rows": 95709,
+  "B01_changed_IFC_points": [
+    3336,
+    5613,
+    5783
+  ],
+  "preserved_ifc_classes": {
+    "IfcWall": 39,
+    "IfcDoor": 8,
+    "IfcWindow": 8,
+    "IfcSpace": 13,
+    "IfcDistributionPort": 5520,
+    "IfcRelConnectsPorts": 2760,
+    "IfcDistributionCircuit": 35,
+    "IfcDistributionSystem": 49
+  },
+  "lighting_verified": {
+    "reference_points": 67,
+    "controls": 32,
+    "independent_scene_control_reserves": 1,
+    "C02_circuits": 35
+  },
+  "ventilation_reference": {
+    "cases": 58,
+    "max_node_error_m3h": 3.11e-08,
+    "openings_unchanged": true
+  },
+  "workflow_routes": {
+    "入户收纳": {
+      "points": [
+        [
+          -3340,
+          2300
+        ],
+        [
+          -1600,
+          2300
+        ],
+        [
+          -1600,
+          3800
+        ],
+        [
+          -300,
+          3800
+        ]
+      ],
+      "width_mm": 620,
+      "modes": "620 mm 方形；从户内侧门槛起；门 90°，换鞋凳收起，鞋柜关闭",
+      "building_furniture_min_gap_mm": 51.0,
+      "C02_0_to_2000_mm_AABB_flags": 7,
+      "status": "design-screening-only"
+    },
+    "洗烘归柜": {
+      "points": [
+        [
+          4500,
+          875
+        ],
+        [
+          2600,
+          875
+        ],
+        [
+          2600,
+          775
+        ],
+        [
+          -1610,
+          775
+        ],
+        [
+          -1610,
+          3800
+        ],
+        [
+          0,
+          3800
+        ],
+        [
+          0,
+          7350
+        ],
+        [
+          850,
+          7350
+        ],
+        [
+          850,
+          7300
+        ]
+      ],
+      "width_mm": 620,
+      "modes": "620 mm 方形；北排椅未拉出，折叠台收起，不挂晾，不占用基站候选位",
+      "building_furniture_min_gap_mm": 20.0,
+      "C02_0_to_2000_mm_AABB_flags": 3,
+      "status": "design-screening-only"
+    },
+    "客房入口": {
+      "points": [
+        [
+          -2650,
+          -3560
+        ],
+        [
+          500,
+          -3560
+        ],
+        [
+          500,
+          -4200
+        ]
+      ],
+      "width_mm": 620,
+      "modes": "620 mm 方形；幕布放下及单椅有人；止于客房 Y=−4200",
+      "building_furniture_min_gap_mm": 18.0,
+      "C02_0_to_2000_mm_AABB_flags": 0,
+      "status": "design-screening-only"
+    }
+  },
+  "same_endpoints_laundry_comparison": {
+    "length_mm": [
+      14775.0,
+      15295.0
+    ],
+    "min_building_furniture_mm": [
+      10,
+      20
+    ],
+    "C02_AABB_flags": [
+      16,
+      3
+    ]
+  },
+  "limits": [
+    "Not a construction, survey or procurement release.",
+    "Ventilation is steady wind-only research, not mechanical airflow or monitoring.",
+    "Entry and laundry working envelopes contain pre-existing MEP flags.",
+    "Use BIMCraft native for editing and B01 coordination IFC only for IFC data exchange."
+  ]
+}
