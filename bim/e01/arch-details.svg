@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1240" viewBox="0 0 1600 1240">
+<title>E01 住宅工程接口详图：洗烘、厨房、客房、客卫</title>
+<desc>按 D01 原坐标绘制的局部核验图。不同图框比例不同，非现场尺寸、施工图或开孔依据。</desc>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif}</style>
+<rect x="0.00" y="0.00" width="1600.00" height="1240.00" fill="#f3f5f3" fill-opacity="1" stroke="none" stroke-width="1.7" stroke-dasharray="none"/>
+<rect x="0.00" y="0.00" width="1600.00" height="119.00" fill="#183546" fill-opacity="1" stroke="none" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="52.00" y="49.00" font-size="31" fill="white" font-weight="700" text-anchor="start">176furnish   /   E01     建筑装修与设备检修</text>
+<text x="52.00" y="91.00" font-size="20" fill="#bcd8dc" font-weight="400" text-anchor="start">D01 协调模型摘图    ·    原始户型及预留点不动    ·    单位 mm    ·    各图独立比例</text>
+<text x="1540.00" y="71.00" font-size="24" fill="#ffcbab" font-weight="700" text-anchor="end">设计协调   /   未放行</text>
+<rect x="50.00" y="145.00" width="740.00" height="470.00" fill="white" fill-opacity="1" stroke="#cbd7d9" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="78.00" y="190.00" font-size="25" fill="#183546" font-weight="700" text-anchor="start">01   洗烘阳台  /  向北看 · X–Z 立面</text>
+<line x1="78.00" y1="210.00" x2="762.00" y2="210.00" stroke="#dce3e6" stroke-width="1.8" stroke-dasharray="none"/>
+<rect x="810.00" y="145.00" width="740.00" height="470.00" fill="white" fill-opacity="1" stroke="#cbd7d9" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="838.00" y="190.00" font-size="25" fill="#183546" font-weight="700" text-anchor="start">02   厨房北排  /  俯视 · 北向上</text>
+<line x1="838.00" y1="210.00" x2="1522.00" y2="210.00" stroke="#dce3e6" stroke-width="1.8" stroke-dasharray="none"/>
+<rect x="50.00" y="635.00" width="740.00" height="470.00" fill="white" fill-opacity="1" stroke="#cbd7d9" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="78.00" y="680.00" font-size="25" fill="#183546" font-weight="700" text-anchor="start">03   客房床柜  /  俯视 · 北向上</text>
+<line x1="78.00" y1="700.00" x2="762.00" y2="700.00" stroke="#dce3e6" stroke-width="1.8" stroke-dasharray="none"/>
+<rect x="810.00" y="635.00" width="740.00" height="470.00" fill="white" fill-opacity="1" stroke="#cbd7d9" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="838.00" y="680.00" font-size="25" fill="#183546" font-weight="700" text-anchor="start">04   客卫  /  俯视 · 北向上</text>
+<line x1="838.00" y1="700.00" x2="1522.00" y2="700.00" stroke="#dce3e6" stroke-width="1.8" stroke-dasharray="none"/>
+<rect x="145.00" y="234.20" width="120.64" height="338.80" fill="#fbfbf8" fill-opacity="1" stroke="#446174" stroke-width="1.7" stroke-dasharray="none"/>
+<rect x="159.52" y="282.60" width="106.12" height="181.50" fill="#d2efe9" fill-opacity="1" stroke="#006b66" stroke-width="1.7" stroke-dasharray="none"/>
+<rect x="159.52" y="355.20" width="90.75" height="217.80" fill="#e8eef1" fill-opacity="0.91" stroke="#446174" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="204.90" y="470.10" font-size="18" fill="#183546" font-weight="500" text-anchor="middle">洗烘</text>
+<rect x="159.52" y="288.65" width="84.70" height="60.50" fill="#ffdfcd" fill-opacity="0.95" stroke="#b73f24" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="201.87" y="324.90" font-size="18" fill="#183546" font-weight="500" text-anchor="middle">壁柜</text>
+<text x="126.00" y="579.00" font-size="16" fill="#446174" font-weight="400" text-anchor="end">0</text>
+<line x1="131.00" y1="573.00" x2="145.00" y2="573.00" stroke="#446174" stroke-width="1.8" stroke-dasharray="none"/>
+<text x="126.00" y="470.10" font-size="16" fill="#446174" font-weight="400" text-anchor="end">900</text>
+<line x1="131.00" y1="464.10" x2="145.00" y2="464.10" stroke="#446174" stroke-width="1.8" stroke-dasharray="none"/>
+<text x="126.00" y="361.20" font-size="16" fill="#446174" font-weight="400" text-anchor="end">1800</text>
+<line x1="131.00" y1="355.20" x2="145.00" y2="355.20" stroke="#446174" stroke-width="1.8" stroke-dasharray="none"/>
+<text x="126.00" y="288.60" font-size="16" fill="#446174" font-weight="400" text-anchor="end">2400</text>
+<line x1="131.00" y1="282.60" x2="145.00" y2="282.60" stroke="#446174" stroke-width="1.8" stroke-dasharray="none"/>
+<text x="126.00" y="240.20" font-size="16" fill="#446174" font-weight="400" text-anchor="end">2800</text>
+<line x1="131.00" y1="234.20" x2="145.00" y2="234.20" stroke="#446174" stroke-width="1.8" stroke-dasharray="none"/>
+<line x1="244.22" y1="318.90" x2="310.00" y2="319.00" stroke="#b73f24" stroke-width="1.8" stroke-dasharray="none"/>
+<text x="327.00" y="307.00" font-size="22" fill="#b73f24" font-weight="700" text-anchor="start">700 × 500 柜背全落在窗洞投影内</text>
+<text x="327.00" y="339.00" font-size="18" fill="#446174" font-weight="400" text-anchor="start">北窗 X4216–5093，Z900–2400。</text>
+<text x="327.00" y="369.00" font-size="18" fill="#446174" font-weight="400" text-anchor="start">柜背距窗洞内沿 34，不是贴实墙。</text>
+<text x="327.00" y="433.00" font-size="21" fill="#183546" font-weight="700" text-anchor="start">先核固定与检修，再定柜</text>
+<text x="327.00" y="465.00" font-size="18" fill="#446174" font-weight="400" text-anchor="start">禁止以玻璃、窗框或设备顶面承托。</text>
+<text x="327.00" y="497.00" font-size="18" fill="#446174" font-weight="400" text-anchor="start">阀门 CW-W-V、清扫口 SW-W-CO</text>
+<text x="327.00" y="529.00" font-size="18" fill="#446174" font-weight="400" text-anchor="start">投影在机位内，须证明能触及并拆换。</text>
+<text x="77.00" y="598.00" font-size="16" fill="#446174" font-weight="400" text-anchor="start">窗洞以绿色标示；立面投影重叠不等于实体相撞。</text>
+<rect x="865.00" y="266.20" width="189.04" height="166.80" fill="#e8eef1" fill-opacity="1" stroke="#446174" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="959.52" y="392.13" font-size="19" fill="#183546" font-weight="500" text-anchor="middle">灶台   680</text>
+<rect x="1054.04" y="266.20" width="222.40" height="166.80" fill="#e8eef1" fill-opacity="1" stroke="#446174" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="1165.24" y="392.13" font-size="19" fill="#183546" font-weight="500" text-anchor="middle">备菜   800</text>
+<rect x="1276.44" y="266.20" width="215.73" height="166.80" fill="#d2efe9" fill-opacity="1" stroke="#446174" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="1384.30" y="392.13" font-size="19" fill="#183546" font-weight="500" text-anchor="middle">水槽   776</text>
+<text x="865.00" y="251.20" font-size="16" fill="#446174" font-weight="400" text-anchor="middle">1720</text>
+<text x="1054.04" y="251.20" font-size="16" fill="#446174" font-weight="400" text-anchor="middle">2400</text>
+<text x="1276.44" y="251.20" font-size="16" fill="#446174" font-weight="400" text-anchor="middle">3200</text>
+<text x="1492.17" y="251.20" font-size="16" fill="#446174" font-weight="400" text-anchor="middle">3976</text>
+<rect x="1109.64" y="431.33" width="166.80" height="6.95" fill="#ffdfcd" fill-opacity="1" stroke="#b73f24" stroke-width="1.7" stroke-dasharray="none"/>
+<circle cx="1273.66" cy="309.01" r="6" stroke="white" stroke-width="1.5" fill="#b73f24"/>
+<line x1="1267.66" y1="309.01" x2="1231.66" y2="309.01" stroke="#b73f24" stroke-width="1.8" stroke-dasharray="none"/>
+<text x="1225.66" y="314.01" font-size="17" fill="#b73f24" font-weight="700" text-anchor="end">P05-PT-01</text>
+<circle cx="1409.88" cy="303.45" r="6" stroke="white" stroke-width="1.5" fill="#006b66"/>
+<text x="1397.88" y="309.45" font-size="16" fill="#006b66" font-weight="700" text-anchor="end">SW-K-CO</text>
+<text x="863.00" y="473.00" font-size="21" fill="#183546" font-weight="700" text-anchor="start">680 + 800 + 776 = 2256，未留端封和找方余量。</text>
+<text x="863.00" y="515.00" font-size="19" fill="#b73f24" font-weight="700" text-anchor="start">插座预留中心 X3190，仍在分界线以西 10。</text>
+<text x="863.00" y="550.00" font-size="18" fill="#446174" font-weight="400" text-anchor="start">红线只示洗碗机面板。用整机深度和插头弯折尺寸复核，</text>
+<text x="863.00" y="580.00" font-size="18" fill="#446174" font-weight="400" text-anchor="start">不可把“隔邻柜”标签当成柜内可检修的证明。</text>
+<rect x="87.00" y="746.89" width="389.65" height="308.11" fill="#fafbfa" fill-opacity="1" stroke="#446174" stroke-width="1.7" stroke-dasharray="none"/>
+<rect x="329.65" y="769.62" width="88.20" height="235.20" fill="#d2efe9" fill-opacity="1" stroke="#006b66" stroke-width="1.7" stroke-dasharray="5 4"/>
+<rect x="417.85" y="769.62" width="58.80" height="235.20" fill="#e8eef1" fill-opacity="1" stroke="#446174" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="447.25" y="893.22" font-size="18" fill="#183546" font-weight="500" text-anchor="middle">柜</text>
+<rect x="174.02" y="761.00" width="156.80" height="205.80" fill="none" fill-opacity="1" stroke="#b73f24" stroke-width="1.7" stroke-dasharray="5 3"/>
+<rect x="178.92" y="765.90" width="147.00" height="196.00" fill="#e8eef1" fill-opacity="1" stroke="#446174" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="252.42" y="869.90" font-size="18" fill="#183546" font-weight="500" text-anchor="middle">1500 × 2000</text>
+<rect x="185.20" y="746.89" width="39.20" height="11.76" fill="#ffdfcd" fill-opacity="1" stroke="#b73f24" stroke-width="1.7" stroke-dasharray="none"/>
+<circle cx="345.72" cy="750.51" r="6" stroke="white" stroke-width="1.5" fill="#b73f24"/>
+<text x="345.72" y="737.51" font-size="16" fill="#b73f24" font-weight="700" text-anchor="middle">04</text>
+<circle cx="113.46" cy="890.16" r="6" stroke="white" stroke-width="1.5" fill="#b73f24"/>
+<text x="113.46" y="876.16" font-size="16" fill="#b73f24" font-weight="700" text-anchor="middle">05</text>
+<text x="87.00" y="1087.00" font-size="16" fill="#446174" font-weight="400" text-anchor="start">绿区：柜前 900 操作带；虚线：外伸 50 的床架。</text>
+<text x="502.00" y="779.00" font-size="21" fill="#183546" font-weight="700" text-anchor="start">柜前操作余量</text>
+<text x="502.00" y="811.00" font-size="18" fill="#446174" font-weight="400" text-anchor="start">床垫至柜 938。</text>
+<text x="502.00" y="843.00" font-size="18" fill="#446174" font-weight="400" text-anchor="start">床架外伸 50 后只余</text>
+<text x="502.00" y="875.00" font-size="18" fill="#446174" font-weight="400" text-anchor="start">888，侵入操作带 12。</text>
+<text x="502.00" y="943.00" font-size="21" fill="#183546" font-weight="700" text-anchor="start">西侧还要扣插座</text>
+<text x="502.00" y="975.00" font-size="18" fill="#446174" font-weight="400" text-anchor="start">P02-PT-05 东缘 X311。</text>
+<text x="502.00" y="1007.00" font-size="18" fill="#446174" font-weight="400" text-anchor="start">至外扩床架余 577，</text>
+<text x="502.00" y="1039.00" font-size="18" fill="#446174" font-weight="400" text-anchor="start">620 方框不能照搬。</text>
+<rect x="857.00" y="754.99" width="423.64" height="241.01" fill="#fafbfa" fill-opacity="1" stroke="#446174" stroke-width="1.7" stroke-dasharray="none"/>
+<rect x="857.00" y="754.99" width="160.20" height="241.01" fill="#d2efe9" fill-opacity="1" stroke="#006b66" stroke-width="1.7" stroke-dasharray="none"/>
+<rect x="1075.94" y="763.89" width="71.20" height="115.70" fill="#e8eef1" fill-opacity="1" stroke="#446174" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="1111.54" y="827.74" font-size="18" fill="#183546" font-weight="500" text-anchor="middle">厕</text>
+<rect x="1204.10" y="883.86" width="76.54" height="106.80" fill="#e8eef1" fill-opacity="1" stroke="#446174" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="1242.37" y="943.26" font-size="18" fill="#183546" font-weight="500" text-anchor="middle">盆</text>
+<rect x="1040.34" y="883.86" width="142.40" height="106.80" fill="#ffdfcd" fill-opacity="0.6" stroke="#b73f24" stroke-width="1.7" stroke-dasharray="5 4"/>
+<text x="1111.54" y="943.26" font-size="18" fill="#183546" font-weight="500" text-anchor="middle">换衣</text>
+<circle cx="896.16" cy="798.42" r="6" stroke="white" stroke-width="1.5" fill="#006b66"/>
+<line x1="896.16" y1="798.42" x2="1017.20" y2="996.00" stroke="#006b66" stroke-width="1.8" stroke-dasharray="6 4"/>
+<circle cx="1182.74" cy="786.85" r="6" stroke="white" stroke-width="1.5" fill="#006b66"/>
+<text x="897.00" y="898.00" font-size="18" fill="#006b66" font-weight="700" text-anchor="middle">淋浴</text>
+<text x="913.00" y="948.00" font-size="15" fill="#006b66" font-weight="500" text-anchor="middle">900 × 1354</text>
+<rect x="862.34" y="1020.92" width="160.20" height="6.23" fill="#183546" fill-opacity="1" stroke="#183546" stroke-width="1.7" stroke-dasharray="none"/>
+<rect x="1031.44" y="996.00" width="142.40" height="21.36" fill="none" fill-opacity="1" stroke="#446174" stroke-width="1.7" stroke-dasharray="5 4"/>
+<text x="857.00" y="1068.00" font-size="16" fill="#446174" font-weight="400" text-anchor="start">移门西停靠</text>
+<text x="1040.00" y="1068.00" font-size="16" fill="#446174" font-weight="400" text-anchor="start">洞口 800</text>
+<text x="1311.00" y="770.00" font-size="21" fill="#183546" font-weight="700" text-anchor="start">地漏只是预留</text>
+<text x="1311.00" y="802.00" font-size="18" fill="#446174" font-weight="400" text-anchor="start">虚线 1301.7 是</text>
+<text x="1311.00" y="834.00" font-size="18" fill="#446174" font-weight="400" text-anchor="start">地漏到最远角的</text>
+<text x="1311.00" y="866.00" font-size="18" fill="#446174" font-weight="400" text-anchor="start">平面直线，不是</text>
+<text x="1311.00" y="898.00" font-size="18" fill="#446174" font-weight="400" text-anchor="start">坡长或高差。</text>
+<text x="1311.00" y="957.00" font-size="21" fill="#183546" font-weight="700" text-anchor="start">操作区共享</text>
+<text x="1311.00" y="989.00" font-size="18" fill="#446174" font-weight="400" text-anchor="start">换衣与用盆重叠</text>
+<text x="1311.00" y="1021.00" font-size="18" fill="#446174" font-weight="400" text-anchor="start">480 × 600；</text>
+<text x="1311.00" y="1053.00" font-size="18" fill="#446174" font-weight="400" text-anchor="start">单人错时使用。</text>
+<text x="52.00" y="1158.00" font-size="21" fill="#183546" font-weight="600" text-anchor="start">核验顺序：实测完成面与基层 → 取得真实产品外形及拆换图 → 放样运动和检修 → 对应专业签认。</text>
+<text x="52.00" y="1198.00" font-size="18" fill="#446174" font-weight="400" text-anchor="start">数据源：layout-D01.json、coordination-D01.json、D01 IFC 与客房路线复核。图省略无关构件，勿按图量尺或开孔。</text>
+</svg>

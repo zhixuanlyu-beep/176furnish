@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 720" role="img" aria-labelledby="title desc">
+<title id="title">E01 family hall section P3 — HOLD</title>
+<desc id="desc">D01 geometric section showing overlapping supply and return ducts intersecting the modeled head, and the 85 mm gap above the door leaf.</desc>
+<rect width="1100" height="720" fill="#f7fafc"/>
+<g font-family="sans-serif" fill="#102638">
+<text x="70" y="50" font-size="28">176furnish E01 | Family hall section P3 — HOLD</text>
+<text x="70" y="82" font-size="17">Existing D01 model at Y=2784 mm; X–Z section, concept finished floor datum</text>
+<line x1="62" y1="477" x2="730" y2="477" stroke="#c0cdd9"/>
+<line x1="62" y1="439.6" x2="730" y2="439.6" stroke="#c0cdd9"/>
+<line x1="62" y1="282.3" x2="730" y2="282.3" stroke="#c0cdd9"/>
+<line x1="62" y1="269.1" x2="730" y2="269.1" stroke="#c0cdd9"/>
+<line x1="62" y1="200.9" x2="730" y2="200.9" stroke="#c0cdd9"/>
+<line x1="62" y1="187.7" x2="730" y2="187.7" stroke="#c0cdd9"/>
+<line x1="62" y1="131.6" x2="730" y2="131.6" stroke="#c0cdd9"/>
+<rect x="70" y="131.6" width="660" height="308" fill="#a8b8ca" stroke="#6c8097" fill-opacity="0.35" stroke-width="2"/>
+<rect x="271.3" y="200.9" width="81.4" height="81.4" fill="#00a8b0" stroke="#00777e" fill-opacity="0.3" stroke-width="2"/>
+<rect x="271.3" y="187.7" width="81.4" height="81.4" fill="#e36b32" stroke="#a8431a" fill-opacity="0.3" stroke-width="2"/>
+<line x1="70" y1="477" x2="730" y2="477" stroke="#523385"/>
+<text x="743" y="138" font-size="19">Z 2800  modeled head top</text>
+<text x="170" y="165" font-size="18">Modeled solid head</text>
+<text x="375" y="210" font-size="17">EA-0098.1  return: Z 2487.5–2672.5</text>
+<text x="375" y="249" font-size="17">FA-0086.1  supply: Z 2457.5–2642.5</text>
+<text x="385" y="287" font-size="17">Overlapping envelope: 185 mm × 155 mm</text>
+<text x="743" y="445.6" font-size="18">Z 2100  head underside</text>
+<text x="743" y="483" font-size="18">Z 2015  door leaf top datum</text>
+<line x1="705" y1="477" x2="705" y2="439.6" stroke="#b43b27"/>
+<text x="626" y="463.3" font-size="17">85 mm</text>
+<text x="70" y="550" font-size="17">Section geometry only. Door-leaf line is a datum, not a width or swing depiction.</text>
+<text x="70" y="585" font-size="17">185 mm bare duct needs 100 mm more height even before insulation and installation.</text>
+<text x="70" y="620" font-size="17">Field check: actual head/beam underside, ceiling, and approved existing passage.</text>
+<text x="70" y="655" font-size="17">Do not cut, resize duct, or release installation from this diagram.</text>
+</g></svg>
