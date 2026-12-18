@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 1188 840" role="img" aria-labelledby="title desc">
+<title id="title">176furnish F01 给排水现场定位</title>
+<desc id="desc">示意显示 D01 参考墙体和 W01 主卫热水路径。标出五个待联合复测的水电冲突。全部 HOLD。</desc>
+<style>text{font-family:"Noto Sans CJK SC",sans-serif;fill:#19363a}.mono{font-family:"DejaVu Sans Mono",monospace}</style>
+<rect width="1188" height="840" fill="#f3f6f4"/>
+<rect width="1188" height="94" fill="#173f42"/>
+<text x="32.00" y="34.00" font-size="14" font-weight="700" text-anchor="start" class="mono" style="fill:#bbdcce">176FURNISH / F01 / PLUMBING</text>
+<text x="32.00" y="72.00" font-size="31" font-weight="700" text-anchor="start" class="" style="fill:#fff">给排水现场定位与会审</text>
+<rect x="914.00" y="28.00" width="242.00" height="38.00" fill="#b54d3e" rx="6"/>
+<text x="1035.00" y="53.00" font-size="16" font-weight="700" text-anchor="middle" class="" style="fill:#fff">全部 HOLD · 非施工图</text>
+<rect x="26.00" y="107.00" width="494.00" height="684.00" fill="#fff" rx="12"/>
+<text x="43.00" y="135.00" font-size="16" font-weight="700" text-anchor="start" class="" >01  平面定位 / D01 模型环境</text>
+<rect x="61.66" y="724.87" width="111.18" height="40.33" fill="#eef3ee" rx="0"/>
+<rect x="367.57" y="429.46" width="36.89" height="100.79" fill="#d9eee7" rx="0"/>
+<rect x="200.48" y="161.84" width="62.90" height="51.80" fill="#d9eee7" rx="0"/>
+<rect x="187.16" y="429.46" width="88.06" height="50.10" fill="#d9eee7" rx="0"/>
+<rect x="267.82" y="161.84" width="193.14" height="140.97" fill="#eef3ee" rx="0"/>
+<rect x="200.48" y="218.08" width="67.34" height="80.29" fill="#eef3ee" rx="0"/>
+<rect x="239.70" y="302.81" width="123.43" height="122.21" fill="#eef3ee" rx="0"/>
+<rect x="216.02" y="645.62" width="147.11" height="116.33" fill="#eef3ee" rx="0"/>
+<rect x="216.02" y="530.25" width="147.11" height="110.93" fill="#eef3ee" rx="0"/>
+<rect x="211.58" y="534.69" width="4.44" height="99.83" fill="#eef3ee" rx="0"/>
+<rect x="89.85" y="429.46" width="92.87" height="58.98" fill="#eef3ee" rx="0"/>
+<rect x="187.16" y="484.00" width="88.06" height="46.25" fill="#eef3ee" rx="0"/>
+<rect x="279.66" y="429.46" width="83.47" height="100.79" fill="#d9eee7" rx="0"/>
+<rect x="275.22" y="484.00" width="4.44" height="46.25" fill="#d9eee7" rx="0"/>
+<rect x="61.66" y="488.44" width="125.50" height="231.99" fill="#eef3ee" rx="0"/>
+<rect x="187.16" y="530.25" width="24.42" height="190.18" fill="#eef3ee" rx="0"/>
+<rect x="182.72" y="484.00" width="4.44" height="4.44" fill="#eef3ee" rx="0"/>
+<rect x="89.85" y="302.81" width="145.41" height="122.21" fill="#eef3ee" rx="0"/>
+<rect x="124.26" y="425.02" width="2.96" height="4.44" fill="#97aaa7" rx="0"/>
+<rect x="89.85" y="425.02" width="1.11" height="4.44" fill="#97aaa7" rx="0"/>
+<rect x="460.96" y="157.40" width="8.88" height="149.85" fill="#97aaa7" rx="0"/>
+<rect x="191.60" y="152.96" width="278.24" height="8.88" fill="#97aaa7" rx="0"/>
+<rect x="233.78" y="298.37" width="156.51" height="4.44" fill="#97aaa7" rx="0"/>
+<rect x="446.16" y="298.37" width="14.80" height="4.44" fill="#97aaa7" rx="0"/>
+<rect x="191.60" y="157.40" width="8.88" height="140.97" fill="#97aaa7" rx="0"/>
+<rect x="363.13" y="302.81" width="8.88" height="27.64" fill="#97aaa7" rx="0"/>
+<rect x="363.13" y="387.80" width="8.88" height="37.22" fill="#97aaa7" rx="0"/>
+<rect x="235.26" y="302.81" width="4.44" height="75.11" fill="#97aaa7" rx="0"/>
+<rect x="235.26" y="411.22" width="4.44" height="13.80" fill="#97aaa7" rx="0"/>
+<rect x="211.58" y="641.18" width="160.43" height="4.44" fill="#97aaa7" rx="0"/>
+<rect x="363.13" y="530.25" width="8.88" height="20.35" fill="#97aaa7" rx="0"/>
+<rect x="363.13" y="611.65" width="8.88" height="29.53" fill="#97aaa7" rx="0"/>
+<rect x="211.58" y="634.52" width="4.44" height="11.10" fill="#97aaa7" rx="0"/>
+<rect x="363.13" y="645.62" width="8.88" height="120.77" fill="#97aaa7" rx="0"/>
+<rect x="216.02" y="761.94" width="41.44" height="4.44" fill="#97aaa7" rx="0"/>
+<rect x="318.14" y="761.94" width="44.99" height="4.44" fill="#97aaa7" rx="0"/>
+<rect x="211.58" y="678.92" width="4.44" height="87.47" fill="#97aaa7" rx="0"/>
+<rect x="172.84" y="729.31" width="4.44" height="40.33" fill="#97aaa7" rx="0"/>
+<rect x="61.66" y="720.43" width="22.20" height="4.44" fill="#97aaa7" rx="0"/>
+<rect x="157.86" y="720.43" width="53.72" height="8.88" fill="#97aaa7" rx="0"/>
+<rect x="404.46" y="425.02" width="4.44" height="6.66" fill="#97aaa7" rx="0"/>
+<rect x="404.46" y="525.81" width="4.44" height="8.88" fill="#97aaa7" rx="0"/>
+<rect x="363.13" y="429.46" width="4.44" height="54.54" fill="#97aaa7" rx="0"/>
+<rect x="363.13" y="515.45" width="4.44" height="14.80" fill="#97aaa7" rx="0"/>
+<rect x="275.22" y="429.46" width="4.44" height="54.54" fill="#97aaa7" rx="0"/>
+<rect x="182.72" y="425.02" width="180.41" height="4.44" fill="#97aaa7" rx="0"/>
+<rect x="187.16" y="479.56" width="36.26" height="4.44" fill="#97aaa7" rx="0"/>
+<rect x="253.02" y="479.56" width="22.20" height="4.44" fill="#97aaa7" rx="0"/>
+<rect x="182.72" y="429.46" width="4.44" height="54.54" fill="#97aaa7" rx="0"/>
+<rect x="80.97" y="462.02" width="8.88" height="21.98" fill="#97aaa7" rx="0"/>
+<rect x="52.78" y="479.56" width="37.07" height="8.88" fill="#97aaa7" rx="0"/>
+<rect x="80.97" y="293.93" width="119.51" height="8.88" fill="#97aaa7" rx="0"/>
+<rect x="80.97" y="302.81" width="8.88" height="126.65" fill="#97aaa7" rx="0"/>
+<rect x="52.78" y="488.44" width="8.88" height="281.20" fill="#97aaa7" rx="0"/>
+<rect x="263.38" y="157.40" width="4.44" height="24.42" fill="#97aaa7" rx="0"/>
+<rect x="263.38" y="209.94" width="4.44" height="8.14" fill="#97aaa7" rx="0"/>
+<rect x="200.48" y="213.64" width="62.90" height="4.44" fill="#97aaa7" rx="0"/>
+<text x="389.92" y="230.18" font-size="12" font-weight="400" text-anchor="middle" class="" style="fill:#37585c">主卧</text>
+<text x="239.33" y="191.70" font-size="12" font-weight="400" text-anchor="middle" class="" style="fill:#37585c">主卫</text>
+<text x="309.26" y="350.43" font-size="12" font-weight="400" text-anchor="middle" class="" style="fill:#37585c">儿童房</text>
+<text x="148.68" y="347.84" font-size="12" font-weight="400" text-anchor="middle" class="" style="fill:#37585c">家庭厅</text>
+<text x="124.63" y="466.24" font-size="12" font-weight="400" text-anchor="middle" class="" style="fill:#37585c">玄关</text>
+<text x="218.98" y="460.32" font-size="12" font-weight="400" text-anchor="middle" class="" style="fill:#37585c">客卫</text>
+<text x="318.88" y="479.19" font-size="12" font-weight="400" text-anchor="middle" class="" style="fill:#37585c">厨房</text>
+<text x="120.93" y="626.08" font-size="12" font-weight="400" text-anchor="middle" class="" style="fill:#37585c">客厅</text>
+<text x="286.32" y="600.55" font-size="12" font-weight="400" text-anchor="middle" class="" style="fill:#37585c">备餐 / 餐厅</text>
+<text x="282.62" y="710.44" font-size="12" font-weight="400" text-anchor="middle" class="" style="fill:#37585c">客房</text>
+<text x="118.34" y="748.55" font-size="12" font-weight="400" text-anchor="middle" class="" style="fill:#37585c">休闲阳台</text>
+<text x="386.22" y="490.29" font-size="12" font-weight="400" text-anchor="middle" class="" style="fill:#37585c">洗烘</text>
+<polyline points="358.10,472.16 355.51,472.16 355.51,472.16 355.51,472.16 355.51,472.16 352.92,472.16 352.92,501.02 239.88,501.02 239.88,501.02 236.92,501.02 236.92,501.02 137.21,501.02 137.21,445.89 145.35,445.89 145.35,398.16 145.35,398.16 213.80,398.16 213.80,394.83 213.80,279.02 275.22,279.02 275.22,198.73 252.65,198.73 218.42,198.73 218.42,171.35 218.42,171.35 218.42,171.35 218.42,171.35 218.42,171.35 250.61,171.35 250.61,171.35 250.61,167.28 250.61,167.28" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="358.10,472.16 355.51,472.16 355.51,472.16 355.51,472.16 355.51,472.16 352.92,472.16 352.92,501.02 239.88,501.02 239.88,501.02 236.92,501.02 236.92,501.02 137.21,501.02 137.21,445.89 145.35,445.89 145.35,398.16 145.35,398.16 213.80,398.16 213.80,394.83 213.80,279.02 275.22,279.02 275.22,198.73 252.65,198.73 218.42,198.73 218.42,171.35 218.42,171.35 218.42,171.35 218.42,171.35 218.42,171.35 250.61,171.35 250.61,171.35 250.61,167.28 250.61,167.28" fill="none" stroke="#db762b" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="250.61,167.28 296.62,176.28" fill="none" stroke="#98400f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<circle cx="250.61" cy="167.28" r="4.5" fill="#db762b" stroke="#fff" stroke-width="2"/>
+<text x="300.62" y="180.28" font-size="11" font-weight="700" text-anchor="start" class="" style="fill:#7b3813">主卫盆</text>
+<polyline points="358.10,472.16 408.10,498.16" fill="none" stroke="#98400f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<circle cx="358.10" cy="472.16" r="4.5" fill="#db762b" stroke="#fff" stroke-width="2"/>
+<text x="412.10" y="502.16" font-size="11" font-weight="700" text-anchor="start" class="" style="fill:#7b3813">热源候选</text>
+<polyline points="350.88,435.71 397.88,408.71" fill="none" stroke="#98400f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<circle cx="350.88" cy="435.71" r="4.5" fill="#226b63" stroke="#fff" stroke-width="2"/>
+<text x="401.88" y="412.71" font-size="11" font-weight="700" text-anchor="start" class="" style="fill:#7b3813">厨房对照</text>
+<polyline points="106.87,710.07 64.87,692.07" fill="none" stroke="#a3392b" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<circle cx="106.87" cy="710.07" r="4.5" fill="#a3392b" stroke="#fff" stroke-width="2"/>
+<rect x="44.87" y="682.07" width="40.00" height="20.00" fill="#a3392b" rx="4"/>
+<text x="64.87" y="696.07" font-size="11" font-weight="700" text-anchor="middle" class="mono" style="fill:#fff">X01</text>
+<polyline points="215.28,276.06 267.28,282.06" fill="none" stroke="#a3392b" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<circle cx="215.28" cy="276.06" r="4.5" fill="#a3392b" stroke="#fff" stroke-width="2"/>
+<rect x="247.28" y="272.06" width="40.00" height="20.00" fill="#a3392b" rx="4"/>
+<text x="267.28" y="286.06" font-size="11" font-weight="700" text-anchor="middle" class="mono" style="fill:#fff">X02</text>
+<polyline points="356.99,470.68 414.99,454.68" fill="none" stroke="#a3392b" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<circle cx="356.99" cy="470.68" r="4.5" fill="#a3392b" stroke="#fff" stroke-width="2"/>
+<rect x="394.99" y="444.68" width="40.00" height="20.00" fill="#a3392b" rx="4"/>
+<text x="414.99" y="458.68" font-size="11" font-weight="700" text-anchor="middle" class="mono" style="fill:#fff">X03</text>
+<polyline points="247.47,432.57 206.47,420.57" fill="none" stroke="#a3392b" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<circle cx="247.47" cy="432.57" r="4.5" fill="#a3392b" stroke="#fff" stroke-width="2"/>
+<rect x="186.47" y="410.57" width="40.00" height="20.00" fill="#a3392b" rx="4"/>
+<text x="206.47" y="424.57" font-size="11" font-weight="700" text-anchor="middle" class="mono" style="fill:#fff">X04</text>
+<polyline points="173.84,309.73 109.84,290.73" fill="none" stroke="#a3392b" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<circle cx="173.84" cy="309.73" r="4.5" fill="#a3392b" stroke="#fff" stroke-width="2"/>
+<rect x="89.84" y="280.73" width="40.00" height="20.00" fill="#a3392b" rx="4"/>
+<text x="109.84" y="294.73" font-size="11" font-weight="700" text-anchor="middle" class="mono" style="fill:#fff">X05</text>
+<polyline points="478.00,190.00 478.00,157.00 472.00,169.00 478.00,157.00 484.00,169.00" fill="none" stroke="#173f42" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="478.00" y="153.00" font-size="12" font-weight="700" text-anchor="middle" class="mono" style="fill:#173f42">N</text>
+<polyline points="376.00,771.00 450.00,771.00" fill="none" stroke="#173f42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="459.00" y="776.00" font-size="12" font-weight="400" text-anchor="start" class="mono" style="fill:#173f42">2 m</text>
+<text x="43.00" y="777.00" font-size="11.5" font-weight="400" text-anchor="start" class="" style="fill:#37585c">X 东、Y 北 | Z 为概念完成面坐标</text>
+<rect x="534.00" y="107.00" width="628.00" height="684.00" fill="#fff" rx="12"/>
+<text x="556.00" y="135.00" font-size="18" font-weight="700" text-anchor="start" class="" >02  五处必须联合复测</text>
+<text x="556.00" y="158.00" font-size="13" font-weight="400" text-anchor="start" class="" style="fill:#577376">位置为模型最近点；负值是外接包络提示，不是现场净距。</text>
+<rect x="553.00" y="177.00" width="590.00" height="69.00" fill="#f3f7f6" rx="5"/>
+<text x="566.00" y="197.00" font-size="14" font-weight="700" text-anchor="start" class="" >FW-X01 / 客厅</text>
+<text x="1129.00" y="197.00" font-size="13" font-weight="700" text-anchor="end" class="mono" style="fill:#a3392b">-6.642 mm</text>
+<text x="566.00" y="217.00" font-size="12" font-weight="400" text-anchor="start" class="mono" style="fill:#37585c">CD-0104.1    ×    AC1-S0125.1</text>
+<text x="566.00" y="235.00" font-size="11.5" font-weight="400" text-anchor="start" class="" style="fill:#577376">涉水侧最近点 XYZ (mm)：-2950 / -4860 / 2415.19</text>
+<rect x="553.00" y="253.00" width="590.00" height="69.00" fill="#f9faf8" rx="5"/>
+<text x="566.00" y="273.00" font-size="14" font-weight="700" text-anchor="start" class="" >FW-X02 / 主卧门区</text>
+<text x="1129.00" y="273.00" font-size="13" font-weight="700" text-anchor="end" class="mono" style="fill:#a3392b">-6.642 mm</text>
+<text x="566.00" y="293.00" font-size="12" font-weight="400" text-anchor="start" class="mono" style="fill:#37585c">CW-0065.4    ×    L03-S0507.1</text>
+<text x="566.00" y="311.00" font-size="11.5" font-weight="400" text-anchor="start" class="" style="fill:#577376">涉水侧最近点 XYZ (mm)：-20 / 6870 / 2370</text>
+<rect x="553.00" y="329.00" width="590.00" height="69.00" fill="#f3f7f6" rx="5"/>
+<text x="566.00" y="349.00" font-size="14" font-weight="700" text-anchor="start" class="" >FW-X03 / 厨房</text>
+<text x="1129.00" y="349.00" font-size="13" font-weight="700" text-anchor="end" class="mono" style="fill:#a3392b">-14.142 mm</text>
+<text x="566.00" y="369.00" font-size="12" font-weight="400" text-anchor="start" class="mono" style="fill:#37585c">HW-0071.2    ×    P19-S1158.1</text>
+<text x="566.00" y="387.00" font-size="11.5" font-weight="400" text-anchor="start" class="" style="fill:#577376">涉水侧最近点 XYZ (mm)：3810 / 1610 / 2305</text>
+<rect x="553.00" y="405.00" width="590.00" height="69.00" fill="#f9faf8" rx="5"/>
+<text x="566.00" y="425.00" font-size="14" font-weight="700" text-anchor="start" class="" >FW-X04 / 客卫</text>
+<text x="1129.00" y="425.00" font-size="13" font-weight="700" text-anchor="end" class="mono" style="fill:#a3392b">-16.642 mm</text>
+<text x="566.00" y="445.00" font-size="12" font-weight="400" text-anchor="start" class="mono" style="fill:#37585c">CW-0011.1    ×    P11-S1055.1</text>
+<text x="566.00" y="463.00" font-size="11.5" font-weight="400" text-anchor="start" class="" style="fill:#577376">涉水侧最近点 XYZ (mm)：850 / 2640 / 550</text>
+<rect x="553.00" y="481.00" width="590.00" height="69.00" fill="#f3f7f6" rx="5"/>
+<text x="566.00" y="501.00" font-size="14" font-weight="700" text-anchor="start" class="" >FW-X05 / 家庭厅</text>
+<text x="1129.00" y="501.00" font-size="13" font-weight="700" text-anchor="end" class="mono" style="fill:#a3392b">-6.642 mm</text>
+<text x="566.00" y="521.00" font-size="12" font-weight="400" text-anchor="start" class="mono" style="fill:#37585c">CD-0112.1    ×    AC5-S0179.1</text>
+<text x="566.00" y="539.00" font-size="11.5" font-weight="400" text-anchor="start" class="" style="fill:#577376">涉水侧最近点 XYZ (mm)：-1140 / 5960 / 2326.26</text>
+<rect x="553.00" y="563.00" width="590.00" height="200.00" fill="#e3efe8" rx="9"/>
+<text x="569.00" y="591.00" font-size="18" font-weight="700" text-anchor="start" class="" >03  主卫热水先测，不把 W01 当缩短方案</text>
+<text x="569.00" y="620.00" font-size="14" font-weight="700" text-anchor="start" class="" style="fill:#173f42">24.851 m    热源候选至主卫盆的热水轴长（W01 与 D01 相同）</text>
+<text x="569.00" y="648.00" font-size="13" font-weight="400" text-anchor="start" class="" >主卫远端与厨房近端：各做单开、同一并用负荷，各三次。</text>
+<text x="569.00" y="674.00" font-size="13" font-weight="400" text-anchor="start" class="" >记达温时间、弃水量、实测流量、末端动压和最高温。</text>
+<text x="569.00" y="700.00" font-size="13" font-weight="400" text-anchor="start" class="" >签认阈值未确定、冷启动不可复现、夹具无法安全接入：均 HOLD。</text>
+<text x="569.00" y="734.00" font-size="11.5" font-weight="400" text-anchor="start" class="" style="fill:#37585c">索引：FW-10 / FW-11 / FW-X02 / FW-X03   |   原始户型与 D01 IFC 不改</text>
+<text x="33.00" y="819.00" font-size="12.5" font-weight="700" text-anchor="start" class="" style="fill:#37585c">F01 / D01–W01 模型定位与现场交接 · 设计协调 · 禁止用于套管开孔、安装或采购</text>
+<text x="1156.00" y="819.00" font-size="11" font-weight="700" text-anchor="end" class="mono" style="fill:#37585c">01 / 01</text>
+</svg>

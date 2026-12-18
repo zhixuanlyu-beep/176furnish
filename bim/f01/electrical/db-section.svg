@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 730" width="980" height="730" role="img">
+<title>176furnish F01 配电箱顶部出线协同剖面</title>
+<desc>DB1 模型箱体，不是实际孔位。原35路重叠，多列仅展示理论外廓内占位。</desc>
+<rect width="980" height="730" fill="#f4f7fa"/>
+<g font-family="Noto Sans CJK SC, sans-serif" fill="#123042">
+<text x="42" y="47" font-size="26" font-weight="700" fill="#123042">176furnish  /  F01 电气协同</text>
+<text x="43" y="77" font-size="16" font-weight="400" fill="#123042">DB1 顶部 XY 截面 · 模型见证 Z = 2020 mm · 仅用于会审</text>
+<text x="43" y="119" font-size="20" font-weight="700" fill="#123042">A 现状见证：130 对正交叠，另 30 对相切</text>
+<rect x="44" y="145" width="736" height="202.4" fill="#ffffff" stroke="#476c83"/>
+<rect x="246.4" y="227.8" width="36.8" height="36.8" fill="#fc9b84" stroke="#ab3734"/>
+<rect x="253.76" y="227.8" width="36.8" height="36.8" fill="#e95756" stroke="#ab3734"/>
+<rect x="261.12" y="227.8" width="36.8" height="36.8" fill="#fc9b84" stroke="#ab3734"/>
+<rect x="268.48" y="227.8" width="36.8" height="36.8" fill="#e95756" stroke="#ab3734"/>
+<rect x="275.84" y="227.8" width="36.8" height="36.8" fill="#fc9b84" stroke="#ab3734"/>
+<rect x="283.2" y="227.8" width="36.8" height="36.8" fill="#e95756" stroke="#ab3734"/>
+<rect x="290.56" y="227.8" width="36.8" height="36.8" fill="#fc9b84" stroke="#ab3734"/>
+<rect x="297.92" y="227.8" width="36.8" height="36.8" fill="#e95756" stroke="#ab3734"/>
+<rect x="305.28" y="227.8" width="36.8" height="36.8" fill="#fc9b84" stroke="#ab3734"/>
+<rect x="312.64" y="227.8" width="36.8" height="36.8" fill="#e95756" stroke="#ab3734"/>
+<rect x="320" y="227.8" width="36.8" height="36.8" fill="#fc9b84" stroke="#ab3734"/>
+<rect x="327.36" y="227.8" width="36.8" height="36.8" fill="#e95756" stroke="#ab3734"/>
+<rect x="334.72" y="227.8" width="36.8" height="36.8" fill="#fc9b84" stroke="#ab3734"/>
+<rect x="342.08" y="227.8" width="36.8" height="36.8" fill="#e95756" stroke="#ab3734"/>
+<rect x="349.44" y="227.8" width="36.8" height="36.8" fill="#fc9b84" stroke="#ab3734"/>
+<rect x="356.8" y="227.8" width="36.8" height="36.8" fill="#e95756" stroke="#ab3734"/>
+<rect x="364.16" y="227.8" width="36.8" height="36.8" fill="#fc9b84" stroke="#ab3734"/>
+<rect x="371.52" y="227.8" width="36.8" height="36.8" fill="#e95756" stroke="#ab3734"/>
+<rect x="378.88" y="227.8" width="36.8" height="36.8" fill="#fc9b84" stroke="#ab3734"/>
+<rect x="386.24" y="227.8" width="36.8" height="36.8" fill="#e95756" stroke="#ab3734"/>
+<rect x="393.6" y="227.8" width="36.8" height="36.8" fill="#fc9b84" stroke="#ab3734"/>
+<rect x="400.96" y="227.8" width="36.8" height="36.8" fill="#e95756" stroke="#ab3734"/>
+<rect x="408.32" y="227.8" width="36.8" height="36.8" fill="#fc9b84" stroke="#ab3734"/>
+<rect x="415.68" y="227.8" width="36.8" height="36.8" fill="#e95756" stroke="#ab3734"/>
+<rect x="423.04" y="227.8" width="36.8" height="36.8" fill="#fc9b84" stroke="#ab3734"/>
+<rect x="430.4" y="227.8" width="36.8" height="36.8" fill="#e95756" stroke="#ab3734"/>
+<rect x="437.76" y="227.8" width="36.8" height="36.8" fill="#fc9b84" stroke="#ab3734"/>
+<rect x="445.12" y="227.8" width="36.8" height="36.8" fill="#e95756" stroke="#ab3734"/>
+<rect x="452.48" y="227.8" width="36.8" height="36.8" fill="#fc9b84" stroke="#ab3734"/>
+<rect x="459.84" y="227.8" width="36.8" height="36.8" fill="#e95756" stroke="#ab3734"/>
+<rect x="467.2" y="227.8" width="36.8" height="36.8" fill="#fc9b84" stroke="#ab3734"/>
+<rect x="474.56" y="227.8" width="36.8" height="36.8" fill="#e95756" stroke="#ab3734"/>
+<rect x="481.92" y="227.8" width="36.8" height="36.8" fill="#fc9b84" stroke="#ab3734"/>
+<rect x="489.28" y="227.8" width="36.8" height="36.8" fill="#e95756" stroke="#ab3734"/>
+<rect x="496.64" y="227.8" width="36.8" height="36.8" fill="#fc9b84" stroke="#ab3734"/>
+<text x="59" y="177" font-size="15" font-weight="600" fill="#123042">DB1 概念外框：400 × 110 mm；不是箱内净空</text>
+<text x="158" y="297" font-size="15" font-weight="400" fill="#123042">原首段沿 X 每 4 mm 排布，35 根共占 156 × 20 mm 投影。</text>
+<text x="158" y="326" font-size="15" font-weight="400" fill="#123042">P01-S0817.1 与 P02-S0853.1 垂直重合截面为 16 × 20 mm。</text>
+<text x="806" y="186" font-size="14" font-weight="600" fill="#123042">X → 东</text>
+<text x="806" y="213" font-size="14" font-weight="600" fill="#123042">Y ↑ 北</text>
+<text x="806" y="250" font-size="14" font-weight="400" fill="#123042">同一比例</text>
+<text x="43" y="438" font-size="20" font-weight="700" fill="#123042">B 几何反例：12 列 × 3 行可以装进外框，不代表可接线</text>
+<rect x="44" y="465" width="736" height="202.4" fill="#ffffff" stroke="#476c83"/>
+<rect x="90" y="492.6" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="145.2" y="492.6" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="200.4" y="492.6" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="255.6" y="492.6" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="310.8" y="492.6" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="366" y="492.6" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="421.2" y="492.6" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="476.4" y="492.6" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="531.6" y="492.6" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="586.8" y="492.6" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="642" y="492.6" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="697.2" y="492.6" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="90" y="547.8" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="145.2" y="547.8" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="200.4" y="547.8" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="255.6" y="547.8" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="310.8" y="547.8" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="366" y="547.8" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="421.2" y="547.8" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="476.4" y="547.8" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="531.6" y="547.8" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="586.8" y="547.8" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="642" y="547.8" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="697.2" y="547.8" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="90" y="603" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="145.2" y="603" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="200.4" y="603" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="255.6" y="603" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="310.8" y="603" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="366" y="603" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="421.2" y="603" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="476.4" y="603" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="531.6" y="603" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="586.8" y="603" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="642" y="603" width="36.8" height="36.8" fill="#5d9ec3" stroke="#2c6784"/>
+<rect x="697.2" y="603" width="36.8" height="36.8" fill="#e4eaf0" stroke="#2c6784"/>
+<text x="806" y="522" font-size="19" font-weight="700" fill="#123042">350 × 80 mm</text>
+<text x="806" y="551" font-size="15" font-weight="400" fill="#123042">间距算例 10 mm</text>
+<text x="806" y="576" font-size="15" font-weight="400" fill="#123042">非规定净距</text>
+<text x="43" y="704" font-size="15" font-weight="600" fill="#a13830">不含箱内部件、引管方向、端子接线空间、散热、弯曲或后续路径；不得据此开孔。</text>
+</g></svg>

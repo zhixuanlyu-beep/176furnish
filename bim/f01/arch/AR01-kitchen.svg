@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1440 1018" role="img" aria-labelledby="sheet-title sheet-desc">
+<title id="sheet-title">厨房北排  |  备菜柜与水槽柜分界</title>
+<desc id="sheet-desc">左图为原 IFC 在 X=3200 的 Y–Z 切片；右图为盒体跨缝的 X 向区间。并非安装图。</desc>
+<style>text{font-family:"DejaVu Sans","Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif}</style>
+<rect x="0.000" y="0.000" width="1440.000" height="1018.000" fill="#f6f8f7" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-width="1.6"/>
+<rect x="0.000" y="0.000" width="1440.000" height="118.000" fill="#162f43" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="48.000" y="43.000" fill="#c9e5e5" text-anchor="start" font-size="22" font-weight="600">176furnish   /   F01   建筑专业协调</text>
+<text x="48.000" y="91.000" fill="white" text-anchor="start" font-size="34" font-weight="700">厨房北排  |  备菜柜与水槽柜分界</text>
+<text x="1394.000" y="45.000" fill="#ffcbb6" text-anchor="end" font-size="24" font-weight="700">AR01    |    HOLD</text>
+<text x="1394.000" y="88.000" fill="#dbe7eb" text-anchor="end" font-size="18" font-weight="400">单位 mm   ·   非施工图   ·   勿按图量尺</text>
+<line x1="48.000" y1="960.000" x2="1392.000" y2="960.000" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="48.000" y="991.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="500">D01/E01 冻结模型   ·   X 东、Y 北、Z 向上   ·   Z0 为模型参考完成面   ·   厂家和实测证据均待提供</text>
+<text x="1392.000" y="991.000" fill="#415d70" text-anchor="end" font-size="18" font-weight="600">F01  /  AR01</text>
+<rect x="48.000" y="145.000" width="785.000" height="645.000" fill="white" fill-opacity="1" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="73.000" y="185.000" fill="#162f43" text-anchor="start" font-size="25" font-weight="700">01  分界剖面：假设连续侧板会挡住什么</text>
+<text x="73.000" y="218.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="400">X3200，左为柜前／南，右为柜后／北。断面只画所选关键构件。</text>
+<line x1="73.000" y1="231.000" x2="808.000" y2="231.000" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<rect x="855.000" y="145.000" width="537.000" height="645.000" fill="white" fill-opacity="1" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="880.000" y="185.000" fill="#162f43" text-anchor="start" font-size="25" font-weight="700">02  插座跨缝，不能按标签下单</text>
+<text x="880.000" y="218.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="400">X 方向尺寸窗，示意 18 mm 侧板居中。</text>
+<line x1="880.000" y1="231.000" x2="1367.000" y2="231.000" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<rect x="126.000" y="258.500" width="294.000" height="416.500" fill="#eef3f5" fill-opacity="1" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<rect x="297.990" y="258.500" width="122.010" height="416.500" fill="#f9e5d8" fill-opacity="0.68" stroke="none" stroke-dasharray="none" stroke-width="1.6"/>
+<line x1="297.990" y1="258.500" x2="297.990" y2="675.000" stroke="#a23324" stroke-dasharray="6 5" stroke-width="1.6"/>
+<text x="148.000" y="281.000" fill="#415d70" text-anchor="start" font-size="17" font-weight="400">前板试算的最大范围</text>
+<text x="148.000" y="306.000" fill="#415d70" text-anchor="start" font-size="16" font-weight="400">需验证固定与检修</text>
+<line x1="117.000" y1="675.000" x2="126.000" y2="675.000" stroke="#415d70" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="113.000" y="681.000" fill="#415d70" text-anchor="end" font-size="16" font-weight="400">Z0</text>
+<line x1="117.000" y1="454.500" x2="126.000" y2="454.500" stroke="#415d70" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="113.000" y="460.500" fill="#415d70" text-anchor="end" font-size="16" font-weight="400">Z450</text>
+<line x1="117.000" y1="258.500" x2="126.000" y2="258.500" stroke="#415d70" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="113.000" y="264.500" fill="#415d70" text-anchor="end" font-size="16" font-weight="400">Z850</text>
+<ellipse cx="378.840" cy="405.500" rx="6.125" ry="6.125" fill="#d6f0ee" stroke="#096a63" stroke-width="1.6"/>
+<line x1="384.965" y1="405.500" x2="482.000" y2="341.000" stroke="#096a63" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="494.000" y="353.000" fill="#096a63" text-anchor="start" font-size="19" font-weight="700">CW-0018.1  冷水管 Ø25 模型体</text>
+<text x="494.000" y="380.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="400">Y 2627.5–2652.5   |   Z 537.5–562.5</text>
+<ellipse cx="310.240" cy="619.035" rx="12.250" ry="12.253" fill="#d6f0ee" stroke="#096a63" stroke-width="1.6"/>
+<line x1="322.490" y1="619.035" x2="482.000" y2="573.000" stroke="#096a63" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="494.000" y="585.000" fill="#096a63" text-anchor="start" font-size="19" font-weight="700">SW-0051.1  排水管 Ø50 模型体</text>
+<text x="494.000" y="612.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="400">Y 2475–2525   |   Z 89.2–139.2</text>
+<rect x="337.190" y="441.025" width="14.700" height="36.750" fill="#f9e5d8" fill-opacity="1" stroke="#a23324" stroke-dasharray="none" stroke-width="1.6"/>
+<line x1="351.890" y1="459.400" x2="482.000" y2="438.000" stroke="#a23324" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="494.000" y="450.000" fill="#a23324" text-anchor="start" font-size="19" font-weight="700">P05-PT-01  插座模型盒</text>
+<text x="494.000" y="477.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="400">Y 2555–2585   |   Z 402.5–477.5</text>
+<line x1="126.000" y1="721.000" x2="297.990" y2="721.000" stroke="#415d70" stroke-dasharray="none" stroke-width="1.6"/>
+<line x1="126.000" y1="714.000" x2="126.000" y2="728.000" stroke="#415d70" stroke-dasharray="none" stroke-width="1.6"/>
+<line x1="297.990" y1="714.000" x2="297.990" y2="728.000" stroke="#415d70" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="211.995" y="711.000" fill="#415d70" text-anchor="middle" font-size="18" font-weight="700">351   前侧名义长度</text>
+<line x1="297.990" y1="721.000" x2="420.000" y2="721.000" stroke="#a23324" stroke-dasharray="none" stroke-width="1.6"/>
+<line x1="297.990" y1="714.000" x2="297.990" y2="728.000" stroke="#a23324" stroke-dasharray="none" stroke-width="1.6"/>
+<line x1="420.000" y1="714.000" x2="420.000" y2="728.000" stroke="#a23324" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="358.995" y="711.000" fill="#a23324" text-anchor="middle" font-size="18" font-weight="700">249   后带</text>
+<text x="126.000" y="756.000" fill="#415d70" text-anchor="start" font-size="17" font-weight="400">Y2124</text>
+<text x="420.000" y="756.000" fill="#415d70" text-anchor="end" font-size="17" font-weight="400">Y2724</text>
+<line x1="1019.440" y1="285.000" x2="1019.440" y2="486.000" stroke="#c6d4da" stroke-dasharray="4 4" stroke-width="1.6"/>
+<line x1="1262.160" y1="285.000" x2="1262.160" y2="486.000" stroke="#c6d4da" stroke-dasharray="4 4" stroke-width="1.6"/>
+<rect x="1143.760" y="305.000" width="53.280" height="143.000" fill="#f9e5d8" fill-opacity="1" stroke="#a23324" stroke-dasharray="none" stroke-width="1.6"/>
+<line x1="1170.400" y1="274.000" x2="1170.400" y2="484.000" stroke="#a23324" stroke-dasharray="5 4" stroke-width="1.6"/>
+<rect x="1019.440" y="354.000" width="242.720" height="43.000" fill="#bbdce5" fill-opacity="0.93" stroke="#19708d" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="1170.400" y="291.000" fill="#a23324" text-anchor="middle" font-size="18" font-weight="700">X3200</text>
+<text x="1019.440" y="478.000" fill="#415d70" text-anchor="middle" font-size="17" font-weight="500">3149</text>
+<text x="1262.160" y="478.000" fill="#415d70" text-anchor="middle" font-size="17" font-weight="500">3231</text>
+<line x1="1019.440" y1="528.000" x2="1170.400" y2="528.000" stroke="#415d70" stroke-dasharray="none" stroke-width="1.6"/>
+<line x1="1019.440" y1="521.000" x2="1019.440" y2="535.000" stroke="#415d70" stroke-dasharray="none" stroke-width="1.6"/>
+<line x1="1170.400" y1="521.000" x2="1170.400" y2="535.000" stroke="#415d70" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="1094.920" y="518.000" fill="#415d70" text-anchor="middle" font-size="18" font-weight="700">备菜侧 51</text>
+<line x1="1170.400" y1="528.000" x2="1262.160" y2="528.000" stroke="#415d70" stroke-dasharray="none" stroke-width="1.6"/>
+<line x1="1170.400" y1="521.000" x2="1170.400" y2="535.000" stroke="#415d70" stroke-dasharray="none" stroke-width="1.6"/>
+<line x1="1262.160" y1="521.000" x2="1262.160" y2="535.000" stroke="#415d70" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="1216.280" y="518.000" fill="#415d70" text-anchor="middle" font-size="18" font-weight="700">盆柜侧 31</text>
+<text x="886.000" y="582.000" fill="#a23324" text-anchor="start" font-size="26" font-weight="700">40,500 mm³</text>
+<text x="886.000" y="619.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="400">盒体与示例侧板的模型重叠量。</text>
+<text x="886.000" y="652.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="400">留在原位不等于邻柜内可检修；</text>
+<text x="886.000" y="685.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="400">无实测板、整机、插头或拆换余量。</text>
+<text x="886.000" y="753.000" fill="#a23324" text-anchor="start" font-size="18" font-weight="700">本图不定位开孔，也不批准移点。</text>
+<rect x="48.000" y="811.000" width="1344.000" height="129.000" fill="white" fill-opacity="1" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="73.000" y="851.000" fill="#162f43" text-anchor="start" font-size="25" font-weight="700">决定：冻结北排下料，先把柜体、设备和机电合成一张剖面</text>
+<line x1="73.000" y1="867.000" x2="1367.000" y2="867.000" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="75.000" y="899.000" fill="#415d70" text-anchor="start" font-size="20" font-weight="400">核真正的侧板后缘与支承、整机安装腔及软线弯折；证明洗碗机不挪机即可安全断电，两个管路均可拆换。</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1440 1018" role="img" aria-labelledby="sheet-title sheet-desc">
+<title id="sheet-title">洗烘阳台  |  窗侧固定与整机投影</title>
+<desc id="sheet-desc">窗与柜背是 X–Z 投影；两处通段是静态几何筛查，不是完整搬运路径。</desc>
+<style>text{font-family:"DejaVu Sans","Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif}</style>
+<rect x="0.000" y="0.000" width="1440.000" height="1018.000" fill="#f6f8f7" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-width="1.6"/>
+<rect x="0.000" y="0.000" width="1440.000" height="118.000" fill="#162f43" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="48.000" y="43.000" fill="#c9e5e5" text-anchor="start" font-size="22" font-weight="600">176furnish   /   F01   建筑专业协调</text>
+<text x="48.000" y="91.000" fill="white" text-anchor="start" font-size="34" font-weight="700">洗烘阳台  |  窗侧固定与整机投影</text>
+<text x="1394.000" y="45.000" fill="#ffcbb6" text-anchor="end" font-size="24" font-weight="700">AR02    |    HOLD</text>
+<text x="1394.000" y="88.000" fill="#dbe7eb" text-anchor="end" font-size="18" font-weight="400">单位 mm   ·   非施工图   ·   勿按图量尺</text>
+<line x1="48.000" y1="960.000" x2="1392.000" y2="960.000" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="48.000" y="991.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="500">D01/E01 冻结模型   ·   X 东、Y 北、Z 向上   ·   Z0 为模型参考完成面   ·   厂家和实测证据均待提供</text>
+<text x="1392.000" y="991.000" fill="#415d70" text-anchor="end" font-size="18" font-weight="600">F01  /  AR02</text>
+<rect x="48.000" y="145.000" width="604.000" height="490.000" fill="white" fill-opacity="1" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="73.000" y="185.000" fill="#162f43" text-anchor="start" font-size="25" font-weight="700">01  北立面：柜背不能挂窗面</text>
+<text x="73.000" y="218.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="400">向北看 · IFC 窗实体与 D01 壁柜坐标。</text>
+<line x1="73.000" y1="231.000" x2="627.000" y2="231.000" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<rect x="674.000" y="145.000" width="718.000" height="490.000" fill="white" fill-opacity="1" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="699.000" y="185.000" fill="#162f43" text-anchor="start" font-size="25" font-weight="700">02  两处通段不能用同一朝向</text>
+<text x="699.000" y="218.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="400">上：Y1400 平切 X；下：门洞中横向 Y。</text>
+<line x1="699.000" y1="231.000" x2="1367.000" y2="231.000" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<rect x="108.000" y="247.200" width="125.622" height="352.800" fill="white" fill-opacity="1" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<rect x="123.120" y="297.600" width="110.502" height="189.000" fill="#d6f0ee" fill-opacity="1" stroke="#096a63" stroke-dasharray="none" stroke-width="1.6"/>
+<rect x="123.120" y="373.200" width="94.500" height="226.800" fill="#eef3f5" fill-opacity="1" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="170.370" y="494.600" fill="#415d70" text-anchor="middle" font-size="18" font-weight="700">机位</text>
+<rect x="123.120" y="303.900" width="88.200" height="63.000" fill="#f9e5d8" fill-opacity="1" stroke="#a23324" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="167.220" y="343.400" fill="#415d70" text-anchor="middle" font-size="18" font-weight="700">柜背</text>
+<line x1="102.000" y1="600.000" x2="108.000" y2="600.000" stroke="#415d70" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="98.000" y="605.000" fill="#415d70" text-anchor="end" font-size="16" font-weight="400">0</text>
+<line x1="102.000" y1="486.600" x2="108.000" y2="486.600" stroke="#415d70" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="98.000" y="491.600" fill="#415d70" text-anchor="end" font-size="16" font-weight="400">900</text>
+<line x1="102.000" y1="373.200" x2="108.000" y2="373.200" stroke="#415d70" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="98.000" y="378.200" fill="#415d70" text-anchor="end" font-size="16" font-weight="400">1800</text>
+<line x1="102.000" y1="297.600" x2="108.000" y2="297.600" stroke="#415d70" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="98.000" y="302.600" fill="#415d70" text-anchor="end" font-size="16" font-weight="400">2400</text>
+<line x1="102.000" y1="247.200" x2="108.000" y2="247.200" stroke="#415d70" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="98.000" y="252.200" fill="#415d70" text-anchor="end" font-size="16" font-weight="400">2800</text>
+<text x="273.000" y="283.000" fill="#a23324" text-anchor="start" font-size="28" font-weight="700">350,000 mm²</text>
+<text x="273.000" y="323.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="400">700 × 500 柜背完全落在窗洞上。</text>
+<text x="273.000" y="360.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="400">到洞口内沿 34，到模型窗体 74。</text>
+<text x="273.000" y="397.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="400">这个空隙不能作为承载或固定面。</text>
+<text x="273.000" y="478.000" fill="#162f43" text-anchor="start" font-size="20" font-weight="700">先保留窗扇维护路径</text>
+<text x="273.000" y="514.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="400">核启闭、取下纱窗和清洁，</text>
+<text x="273.000" y="548.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="400">确认独立基层后才重开柜深化。</text>
+<text x="733.000" y="264.000" fill="#162f43" text-anchor="start" font-size="20" font-weight="700">A   冷水管 CW-0022.1  左侧</text>
+<rect x="733.000" y="296.000" width="412.500" height="34.000" fill="#eef3f5" fill-opacity="1" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<rect x="733.000" y="296.000" width="380.325" height="34.000" fill="#d6f0ee" fill-opacity="1" stroke="#096a63" stroke-dasharray="none" stroke-width="1.6"/>
+<rect x="1113.325" y="296.000" width="13.750" height="34.000" fill="#f9e5d8" fill-opacity="1" stroke="#a23324" stroke-dasharray="none" stroke-width="1.6"/>
+<line x1="733.000" y1="369.000" x2="1113.325" y2="369.000" stroke="#096a63" stroke-dasharray="none" stroke-width="1.6"/>
+<line x1="733.000" y1="362.000" x2="733.000" y2="376.000" stroke="#096a63" stroke-dasharray="none" stroke-width="1.6"/>
+<line x1="1113.325" y1="362.000" x2="1113.325" y2="376.000" stroke="#096a63" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="923.163" y="359.000" fill="#096a63" text-anchor="middle" font-size="18" font-weight="700">691.5   左间距</text>
+<text x="1190.000" y="317.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="400">机位长边 750</text>
+<text x="733.000" y="408.000" fill="#a23324" text-anchor="start" font-size="22" font-weight="700">要满足投影：θ ≥ 86.748°</text>
+<text x="733.000" y="463.000" fill="#162f43" text-anchor="start" font-size="20" font-weight="700">B   西侧门洞  Y480–1205</text>
+<rect x="733.000" y="492.000" width="398.750" height="34.000" fill="#d6f0ee" fill-opacity="1" stroke="#096a63" stroke-dasharray="none" stroke-width="1.6"/>
+<rect x="733.000" y="496.000" width="357.500" height="26.000" fill="#bbdce5" fill-opacity="1" stroke="#19708d" stroke-dasharray="none" stroke-width="1.6"/>
+<line x1="733.000" y1="568.000" x2="1131.750" y2="568.000" stroke="#096a63" stroke-dasharray="none" stroke-width="1.6"/>
+<line x1="733.000" y1="561.000" x2="733.000" y2="575.000" stroke="#096a63" stroke-dasharray="none" stroke-width="1.6"/>
+<line x1="1131.750" y1="561.000" x2="1131.750" y2="575.000" stroke="#096a63" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="932.375" y="558.000" fill="#096a63" text-anchor="middle" font-size="18" font-weight="700">725   名义门段</text>
+<text x="1190.000" y="509.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="400">机位短边 650</text>
+<text x="733.000" y="607.000" fill="#a23324" text-anchor="start" font-size="22" font-weight="700">要满足投影：θ ≤ 6.014°</text>
+<rect x="48.000" y="658.000" width="1344.000" height="282.000" fill="white" fill-opacity="1" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="73.000" y="698.000" fill="#162f43" text-anchor="start" font-size="25" font-weight="700">03  厂家现场要带来的不是一个设备尺寸</text>
+<line x1="73.000" y1="714.000" x2="1367.000" y2="714.000" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="78.000" y="752.000" fill="#415d70" text-anchor="start" font-size="20" font-weight="400">① 分体／包装尺寸、提手及安全姿态：按实际门套、五金和管路标高重放搬运；禁止假定拆管或破坏成品。</text>
+<text x="78.000" y="791.000" fill="#415d70" text-anchor="start" font-size="20" font-weight="400">② CW-W-V、SW-W-CO、SW-W-WM-TR 完全落在控制体内：实物证明关断、清扫和拆换可完成。</text>
+<text x="78.000" y="830.000" fill="#415d70" text-anchor="start" font-size="20" font-weight="400">③ P12 / P13 盒到机位南边的 Y 间隔仅 5：需带插头、接线朝向和工具复验。</text>
+<text x="78.000" y="869.000" fill="#415d70" text-anchor="start" font-size="20" font-weight="400">④ 原 620 洗烘携篮 HOLD 不变：搬设备、取篮和主卧归柜是三次不同的见证。</text>
+</svg>

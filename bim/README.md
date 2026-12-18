@@ -10,6 +10,7 @@
 | 编辑家具布局 | [B01 BIMCraft 原生文件](bimcraft-b01/176furnish-B01.bimc)。D01 未改变家具位置，此原生文件及其直接导出的 IFC 都不是当前机电交换件。 |
 | 看系统和局部动线 | [V02 六张图及 PDF](d01/visual/README.md) · [客房入口复核](d01/layout/README.md) |
 | 工程深化与专业交接 | [E01 工程补充](e01/README.md)：专业详表、证据与现场停止点。当前 IFC 仍为 D01。 |
+| 商业设计协调会审 | [F01 交付与现场记录表](f01/README.md)：四专业复核、签认与停止点；不替代 D01 IFC，不是施工放行。 |
 | 准备现场会审 | [12 区放样表和现场卡](d01/field/README.md) · [开关与端点待核](d01/qa/README.md) · [照明与通风](d01/comfort/README.md) |
 | 查文件校验与复跑 | [D01 SHA256 清单](d01/SHA256SUMS.txt) · [主交付检查入口](verify_main.py) |
 

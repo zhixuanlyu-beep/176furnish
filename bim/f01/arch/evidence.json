@@ -1,0 +1,469 @@
+{
+  "baseline": "58d150c9b6c3ba4275ef45ae5cd4a3c2de9403e6",
+  "guest": {
+    "nominal_east_mm": 938.0,
+    "nominal_west_mm": 627.0,
+    "outlet_east_edge_x_mm": 311.0,
+    "shared_extra_budget_mm": 45.0,
+    "target_east_mm": 900,
+    "target_west_mm": 620,
+    "trials": [
+      {
+        "extension_per_side_mm": 0,
+        "passes_cross_sections": true,
+        "reserve_each_section_mm": 0,
+        "shortfall_mm": 0,
+        "translate_east_max_mm": 38.0,
+        "translate_east_min_mm": -7.0
+      },
+      {
+        "extension_per_side_mm": 0,
+        "passes_cross_sections": true,
+        "reserve_each_section_mm": 10,
+        "shortfall_mm": 0,
+        "translate_east_max_mm": 28.0,
+        "translate_east_min_mm": 3.0
+      },
+      {
+        "extension_per_side_mm": 10,
+        "passes_cross_sections": true,
+        "reserve_each_section_mm": 0,
+        "shortfall_mm": 0,
+        "translate_east_max_mm": 28.0,
+        "translate_east_min_mm": 3.0
+      },
+      {
+        "extension_per_side_mm": 10,
+        "passes_cross_sections": true,
+        "reserve_each_section_mm": 10,
+        "shortfall_mm": 0,
+        "translate_east_max_mm": 18.0,
+        "translate_east_min_mm": 13.0
+      },
+      {
+        "extension_per_side_mm": 20,
+        "passes_cross_sections": true,
+        "reserve_each_section_mm": 0,
+        "shortfall_mm": 0,
+        "translate_east_max_mm": 18.0,
+        "translate_east_min_mm": 13.0
+      },
+      {
+        "extension_per_side_mm": 20,
+        "passes_cross_sections": false,
+        "reserve_each_section_mm": 10,
+        "shortfall_mm": 15.0,
+        "translate_east_max_mm": 8.0,
+        "translate_east_min_mm": 23.0
+      },
+      {
+        "extension_per_side_mm": 22.5,
+        "passes_cross_sections": true,
+        "reserve_each_section_mm": 0,
+        "shortfall_mm": 0,
+        "translate_east_max_mm": 15.5,
+        "translate_east_min_mm": 15.5
+      },
+      {
+        "extension_per_side_mm": 22.5,
+        "passes_cross_sections": false,
+        "reserve_each_section_mm": 10,
+        "shortfall_mm": 20.0,
+        "translate_east_max_mm": 5.5,
+        "translate_east_min_mm": 25.5
+      },
+      {
+        "extension_per_side_mm": 25,
+        "passes_cross_sections": false,
+        "reserve_each_section_mm": 0,
+        "shortfall_mm": 5.0,
+        "translate_east_max_mm": 13.0,
+        "translate_east_min_mm": 18.0
+      },
+      {
+        "extension_per_side_mm": 25,
+        "passes_cross_sections": false,
+        "reserve_each_section_mm": 10,
+        "shortfall_mm": 25.0,
+        "translate_east_max_mm": 3.0,
+        "translate_east_min_mm": 28.0
+      },
+      {
+        "extension_per_side_mm": 50,
+        "passes_cross_sections": false,
+        "reserve_each_section_mm": 0,
+        "shortfall_mm": 55.0,
+        "translate_east_max_mm": -12.0,
+        "translate_east_min_mm": 43.0
+      },
+      {
+        "extension_per_side_mm": 50,
+        "passes_cross_sections": false,
+        "reserve_each_section_mm": 10,
+        "shortfall_mm": 75.0,
+        "translate_east_max_mm": -22.0,
+        "translate_east_min_mm": 53.0
+      },
+      {
+        "extension_per_side_mm": 100,
+        "passes_cross_sections": false,
+        "reserve_each_section_mm": 0,
+        "shortfall_mm": 155.0,
+        "translate_east_max_mm": -62.0,
+        "translate_east_min_mm": 93.0
+      },
+      {
+        "extension_per_side_mm": 100,
+        "passes_cross_sections": false,
+        "reserve_each_section_mm": 10,
+        "shortfall_mm": 175.0,
+        "translate_east_max_mm": -72.0,
+        "translate_east_min_mm": 103.0
+      }
+    ],
+    "wardrobe_front_x_mm": 3376.0
+  },
+  "ifc_aabbs_mm": {
+    "CW-0018.1": [
+      [
+        3050.0,
+        2627.5,
+        537.5
+      ],
+      [
+        3300.0,
+        2652.5,
+        562.5
+      ]
+    ],
+    "CW-0022.1": [
+      [
+        4787.5,
+        500.0,
+        537.5
+      ],
+      [
+        4812.5,
+        2420.0,
+        562.5
+      ]
+    ],
+    "CW-W-V": [
+      [
+        4894.0,
+        2394.0,
+        531.0
+      ],
+      [
+        4946.0,
+        2446.0,
+        569.0
+      ]
+    ],
+    "P02-PT-05": [
+      [
+        229.0,
+        -4595.0,
+        312.5
+      ],
+      [
+        311.0,
+        -4565.0,
+        387.5
+      ]
+    ],
+    "P05-PT-01": [
+      [
+        3149.0,
+        2555.0,
+        402.5
+      ],
+      [
+        3231.0,
+        2585.0,
+        477.5
+      ]
+    ],
+    "P05-S0951.1": [
+      [
+        3180.0,
+        2560.0,
+        440.0
+      ],
+      [
+        3200.0,
+        2580.0,
+        2682.0
+      ]
+    ],
+    "P12-PT-01": [
+      [
+        4834.0,
+        1805.0,
+        1092.5
+      ],
+      [
+        4916.0,
+        1835.0,
+        1167.5
+      ]
+    ],
+    "P13-PT-01": [
+      [
+        4909.0,
+        1805.0,
+        1532.5
+      ],
+      [
+        4991.0,
+        1835.0,
+        1607.5
+      ]
+    ],
+    "SW-0051.1": [
+      [
+        2929.464423,
+        2475.0,
+        78.934738
+      ],
+      [
+        3680.535577,
+        2525.0,
+        144.994262
+      ]
+    ],
+    "SW-W-CO": [
+      [
+        4756.5,
+        2406.5,
+        63.0
+      ],
+      [
+        4823.5,
+        2473.5,
+        97.0
+      ]
+    ],
+    "SW-W-WM-TR": [
+      [
+        4681.5,
+        2221.5,
+        83.0
+      ],
+      [
+        4738.5,
+        2278.5,
+        113.0
+      ]
+    ],
+    "balconyB_north": [
+      [
+        4216.0,
+        2764.0,
+        900.0
+      ],
+      [
+        5093.0,
+        2804.0,
+        2400.0
+      ]
+    ]
+  },
+  "ifc_guids": {
+    "CW-0018.1": "0DN_7h6VLL38J4Dyd5Ksaj",
+    "CW-0022.1": "13COxytLrUkxXhnLoW6HaK",
+    "CW-W-V": "09vwX$I3HMnxey7vTJdfTF",
+    "P02-PT-05": "1Y$quF6I5QJPFo05TPqUG9",
+    "P05-PT-01": "22DA3tqNzR$R9Kcr4S8_t3",
+    "P05-S0951.1": "3BAMgCn1jLYxs7ngNgbFoB",
+    "P12-PT-01": "2WMuvGHG9IP8fTGyUQT7C2",
+    "P13-PT-01": "1DrIy2QLnQMfMMnSPY5MZ6",
+    "SW-0051.1": "1r5h9yzbjN59fSU5lysjEG",
+    "SW-W-CO": "3ljCn14TzLqQpqcr7Xz0WG",
+    "SW-W-WM-TR": "0JZ90ccMfIRwRoe3vcwycA",
+    "balconyB_north": "3LWNv5p5LHdhzS0HaBgqkG"
+  },
+  "kitchen": {
+    "back_y_mm": 2724.0,
+    "example_panel_outlet_mm3": 40500.0,
+    "example_panel_thickness_mm": 18,
+    "fixed_washer_west_to_panel_left_face_mm": 531.0,
+    "front_panel_depth_upper_bounds_mm": {
+      "0": 351.0,
+      "10": 341.0,
+      "25": 326.0,
+      "50": 301.0
+    },
+    "front_y_mm": 2124.0,
+    "outlet_east_shift_to_clear_panel_only_mm": 60.0,
+    "outlet_width_in_prep_mm": 51.0,
+    "outlet_width_in_sink_mm": 31.0,
+    "rear_y_length_at_contact_mm": 249.0,
+    "seam_cut_yz_mm": {
+      "CW-0018.1": [
+        [
+          2627.5,
+          2652.5
+        ],
+        [
+          537.5,
+          562.5
+        ]
+      ],
+      "P05-PT-01": [
+        [
+          2555.0,
+          2585.0
+        ],
+        [
+          402.5,
+          477.5
+        ]
+      ],
+      "SW-0051.1": [
+        [
+          2475.0,
+          2525.0
+        ],
+        [
+          89.208701,
+          139.220179
+        ]
+      ]
+    },
+    "seam_x_mm": 3200.0,
+    "selected_objects_frontmost_y_mm": 2475.0,
+    "sink_side_seam_max_x_mm": 3140.0
+  },
+  "laundry": {
+    "cabinet_back_to_ifc_window_envelope_mm": 74.0,
+    "cabinet_back_to_window_opening_inside_edge_mm": 34.0,
+    "clear_aperture_mm": 725.0,
+    "clear_aperture_y_interval_mm": [
+      480.0,
+      1205.0
+    ],
+    "clear_left_at_pipe_mm": 691.5,
+    "clear_right_at_pipe_mm": 280.5,
+    "device_dims_mm": [
+      750.0,
+      650.0
+    ],
+    "door_screen_max_theta_deg": 6.013898,
+    "nominal_room_x_span_mm": [
+      4096.0,
+      5093.0
+    ],
+    "north_cabinet_window_projection_mm2": 350000,
+    "pipe_cut_xz_mm": [
+      [
+        4787.5,
+        4812.5
+      ],
+      [
+        537.5,
+        562.5
+      ]
+    ],
+    "pipe_cut_y_mm": 1400,
+    "pipe_screen_min_theta_deg": 86.747922,
+    "product_vs_control_volume": {
+      "CW-W-V": {
+        "gap_y_mm": 0,
+        "overlap_mm_per_axis": [
+          52.0,
+          52.0,
+          38.0
+        ],
+        "volume_mm3": 102752.0
+      },
+      "P12-PT-01": {
+        "gap_y_mm": 5.0,
+        "overlap_mm_per_axis": [
+          82.0,
+          0,
+          75.0
+        ],
+        "volume_mm3": 0.0
+      },
+      "P13-PT-01": {
+        "gap_y_mm": 5.0,
+        "overlap_mm_per_axis": [
+          57.0,
+          0,
+          75.0
+        ],
+        "volume_mm3": 0.0
+      },
+      "SW-W-CO": {
+        "gap_y_mm": 0,
+        "overlap_mm_per_axis": [
+          67.0,
+          67.0,
+          34.0
+        ],
+        "volume_mm3": 152626.0
+      },
+      "SW-W-WM-TR": {
+        "gap_y_mm": 0,
+        "overlap_mm_per_axis": [
+          57.0,
+          57.0,
+          30.0
+        ],
+        "volume_mm3": 97470.0
+      }
+    },
+    "profiles": [
+      {
+        "gap_at_door_mm": 75.0,
+        "gap_at_pipe_mm": -58.5,
+        "theta_deg": 0
+      },
+      {
+        "gap_at_door_mm": 12.106639,
+        "gap_at_pipe_mm": -112.297256,
+        "theta_deg": 5
+      },
+      {
+        "gap_at_door_mm": -212.916512,
+        "gap_at_pipe_mm": -283.019053,
+        "theta_deg": 30
+      },
+      {
+        "gap_at_door_mm": -264.949494,
+        "gap_at_pipe_mm": -298.449494,
+        "theta_deg": 45
+      },
+      {
+        "gap_at_door_mm": -249.519053,
+        "gap_at_pipe_mm": -246.416512,
+        "theta_deg": 60
+      },
+      {
+        "gap_at_door_mm": -78.797256,
+        "gap_at_pipe_mm": -21.393361,
+        "theta_deg": 85
+      },
+      {
+        "gap_at_door_mm": -25.0,
+        "gap_at_pipe_mm": 41.5,
+        "theta_deg": 90
+      }
+    ],
+    "rotation_allowance_in_room_mm": 4.528338,
+    "rotation_width_max_mm": 992.471662,
+    "same_orientation_screen_passes": false,
+    "unrotated_centre_allowed_y_mm": [
+      805.0,
+      880.0
+    ]
+  },
+  "schema": 1,
+  "scope": "Design coordination only / not field-verified",
+  "source_sha256": {
+    "bim/d01/layout-D01.json": "138a20c3a98020c6750c9c7aa54c471f490d141953058d3d56e60425aebad7b1",
+    "bim/d01/mep/176furnish-D01-MEP.ifc": "86d94a3130c0d08dc5106f37f11985327c868571daec8fd2d5c021de6b17fc66",
+    "bim/d01/mep/coordination-D01.json": "6ce77c80f4def7fb17c88d7c520ea0ba313051c841e177b6a1abf36785c9a520"
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "schema": "176-f01-hvac-witness-v1",
+  "model_sha256": "86d94a3130c0d08dc5106f37f11985327c868571daec8fd2d5c021de6b17fc66",
+  "site": {
+    "visit_date": null,
+    "datum_mm_ref": null,
+    "drawing_revision": null,
+    "instrument_log_ref": null,
+    "photo_index_ref": null,
+    "building_contact_ref": null
+  },
+  "routing": {
+    "option": null,
+    "p3_disposition_ref": null,
+    "route_sheet_ref": null,
+    "opening_permission_ref": null,
+    "structure_review_ref": null,
+    "fire_review_ref": null,
+    "overall_clashes_review_ref": null,
+    "service_clearance_ref": null,
+    "pressure_and_acoustic_basis_ref": null,
+    "continuous_protected_route": null,
+    "retains_current_eight_terminal_connections": null,
+    "sections": []
+  },
+  "exterior": {
+    "pairing_and_separation_ref": null,
+    "contamination_and_reentry_review_ref": null,
+    "stated_independent_outside_openings": null,
+    "FA": {
+      "path_ref": null,
+      "as_built_photo_ref": null,
+      "route_continuous_to_outside": null
+    },
+    "EA": {
+      "path_ref": null,
+      "as_built_photo_ref": null,
+      "route_continuous_to_outside": null
+    }
+  },
+  "transfer": {
+    "accepted_basis_ref": null,
+    "prior_duct_and_controls_release_ref": null,
+    "background_ref": null,
+    "run_config_ref": null,
+    "closed_runs": [
+      {
+        "condition": "三卧与家庭厅门关",
+        "terminals_m3h": {
+          "FA-T-A": null,
+          "FA-T-B": null,
+          "FA-T-D": null,
+          "FA-T-F": null,
+          "FA-T-L": null,
+          "EA-T-F": null,
+          "EA-T-L": null,
+          "EA-T-C": null
+        },
+        "unintended_terminal_reverse_observed": null,
+        "rooms": {
+          "A": {
+            "path_proof_ref": null,
+            "flow_direction": null,
+            "inside_minus_hall_pa": null,
+            "occupied_point_laeq_dba": null,
+            "background_laeq_dba": null,
+            "occupied_point_air_speed_mps": null,
+            "criterion_review_ref": null
+          },
+          "B": {
+            "path_proof_ref": null,
+            "flow_direction": null,
+            "inside_minus_hall_pa": null,
+            "occupied_point_laeq_dba": null,
+            "background_laeq_dba": null,
+            "occupied_point_air_speed_mps": null,
+            "criterion_review_ref": null
+          },
+          "D": {
+            "path_proof_ref": null,
+            "flow_direction": null,
+            "inside_minus_hall_pa": null,
+            "occupied_point_laeq_dba": null,
+            "background_laeq_dba": null,
+            "occupied_point_air_speed_mps": null,
+            "criterion_review_ref": null
+          },
+          "F": {
+            "path_proof_ref": null,
+            "flow_direction": null,
+            "inside_minus_hall_pa": null,
+            "occupied_point_laeq_dba": null,
+            "background_laeq_dba": null,
+            "occupied_point_air_speed_mps": null,
+            "criterion_review_ref": null
+          }
+        }
+      },
+      {
+        "condition": "三卧门关家庭厅门开",
+        "terminals_m3h": {
+          "FA-T-A": null,
+          "FA-T-B": null,
+          "FA-T-D": null,
+          "FA-T-F": null,
+          "FA-T-L": null,
+          "EA-T-F": null,
+          "EA-T-L": null,
+          "EA-T-C": null
+        },
+        "unintended_terminal_reverse_observed": null,
+        "rooms": {
+          "A": {
+            "path_proof_ref": null,
+            "flow_direction": null,
+            "inside_minus_hall_pa": null,
+            "occupied_point_laeq_dba": null,
+            "background_laeq_dba": null,
+            "occupied_point_air_speed_mps": null,
+            "criterion_review_ref": null
+          },
+          "B": {
+            "path_proof_ref": null,
+            "flow_direction": null,
+            "inside_minus_hall_pa": null,
+            "occupied_point_laeq_dba": null,
+            "background_laeq_dba": null,
+            "occupied_point_air_speed_mps": null,
+            "criterion_review_ref": null
+          },
+          "D": {
+            "path_proof_ref": null,
+            "flow_direction": null,
+            "inside_minus_hall_pa": null,
+            "occupied_point_laeq_dba": null,
+            "background_laeq_dba": null,
+            "occupied_point_air_speed_mps": null,
+            "criterion_review_ref": null
+          },
+          "F": {
+            "path_proof_ref": null,
+            "flow_direction": null,
+            "inside_minus_hall_pa": null,
+            "occupied_point_laeq_dba": null,
+            "background_laeq_dba": null,
+            "occupied_point_air_speed_mps": null,
+            "criterion_review_ref": null
+          }
+        }
+      }
+    ],
+    "open_door_baseline_ref": null,
+    "kitchen_bath_independent_condition_ref": null
+  },
+  "drainage": {
+    "CD-1-OUT": {
+      "route_approval_ref": null,
+      "receiver_ref": null,
+      "test_record_ref": null,
+      "leak_or_backflow_seen": null,
+      "elevations_mm": null,
+      "uncertainty_mm_per_point": null,
+      "surveyed_floor_ref": null,
+      "installation_state_ref": null
+    },
+    "CD-2-OUT": {
+      "route_approval_ref": null,
+      "receiver_ref": null,
+      "test_record_ref": null,
+      "leak_or_backflow_seen": null,
+      "elevations_mm": null,
+      "uncertainty_mm_per_point": null,
+      "surveyed_floor_ref": null,
+      "installation_state_ref": null
+    },
+    "CD-3-OUT": {
+      "route_approval_ref": null,
+      "receiver_ref": null,
+      "test_record_ref": null,
+      "leak_or_backflow_seen": null,
+      "elevations_mm": null,
+      "uncertainty_mm_per_point": null,
+      "surveyed_floor_ref": null,
+      "installation_state_ref": null
+    },
+    "CD-4-OUT": {
+      "route_approval_ref": null,
+      "receiver_ref": null,
+      "test_record_ref": null,
+      "leak_or_backflow_seen": null,
+      "elevations_mm": null,
+      "uncertainty_mm_per_point": null,
+      "surveyed_floor_ref": null,
+      "installation_state_ref": null
+    },
+    "CD-5-OUT": {
+      "route_approval_ref": null,
+      "receiver_ref": null,
+      "test_record_ref": null,
+      "leak_or_backflow_seen": null,
+      "elevations_mm": null,
+      "uncertainty_mm_per_point": null,
+      "surveyed_floor_ref": null,
+      "installation_state_ref": null
+    }
+  }
+}

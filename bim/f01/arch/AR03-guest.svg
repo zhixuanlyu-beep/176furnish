@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1440 1018" role="img" aria-labelledby="sheet-title sheet-desc">
+<title id="sheet-title">客房床柜  |  620 通行与 900 柜前操作</title>
+<desc id="sheet-desc">上图为 Y−4580 截面的尺寸链，下图给出对床架外伸的平移敏感性。</desc>
+<style>text{font-family:"DejaVu Sans","Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif}</style>
+<rect x="0.000" y="0.000" width="1440.000" height="1018.000" fill="#f6f8f7" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-width="1.6"/>
+<rect x="0.000" y="0.000" width="1440.000" height="118.000" fill="#162f43" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="48.000" y="43.000" fill="#c9e5e5" text-anchor="start" font-size="22" font-weight="600">176furnish   /   F01   建筑专业协调</text>
+<text x="48.000" y="91.000" fill="white" text-anchor="start" font-size="34" font-weight="700">客房床柜  |  620 通行与 900 柜前操作</text>
+<text x="1394.000" y="45.000" fill="#ffcbb6" text-anchor="end" font-size="24" font-weight="700">AR03    |    HOLD</text>
+<text x="1394.000" y="88.000" fill="#dbe7eb" text-anchor="end" font-size="18" font-weight="400">单位 mm   ·   非施工图   ·   勿按图量尺</text>
+<line x1="48.000" y1="960.000" x2="1392.000" y2="960.000" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="48.000" y="991.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="500">D01/E01 冻结模型   ·   X 东、Y 北、Z 向上   ·   Z0 为模型参考完成面   ·   厂家和实测证据均待提供</text>
+<text x="1392.000" y="991.000" fill="#415d70" text-anchor="end" font-size="18" font-weight="600">F01  /  AR03</text>
+<rect x="48.000" y="145.000" width="1344.000" height="346.000" fill="white" fill-opacity="1" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="73.000" y="185.000" fill="#162f43" text-anchor="start" font-size="25" font-weight="700">01  东西两处同时保留，预算不是每边都有</text>
+<text x="73.000" y="218.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="400">Y−4580 可同取插座与衣柜前缘两个侧段，不是完整路线。</text>
+<line x1="73.000" y1="231.000" x2="1367.000" y2="231.000" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<rect x="125.000" y="284.000" width="233.244" height="87.000" fill="#d6f0ee" fill-opacity="1" stroke="#096a63" stroke-dasharray="none" stroke-width="1.6"/>
+<rect x="358.244" y="284.000" width="558.000" height="87.000" fill="#eef3f5" fill-opacity="1" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<rect x="916.244" y="284.000" width="348.936" height="87.000" fill="#d6f0ee" fill-opacity="1" stroke="#096a63" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="125.000" y="267.000" fill="#415d70" text-anchor="start" font-size="19" font-weight="400">X311 插座东缘</text>
+<text x="1265.180" y="267.000" fill="#415d70" text-anchor="end" font-size="19" font-weight="400">X3376 柜前缘</text>
+<text x="637.244" y="337.000" fill="#162f43" text-anchor="middle" font-size="24" font-weight="700">D01 床位   1500</text>
+<line x1="125.000" y1="427.000" x2="358.244" y2="427.000" stroke="#415d70" stroke-dasharray="none" stroke-width="1.6"/>
+<line x1="125.000" y1="420.000" x2="125.000" y2="434.000" stroke="#415d70" stroke-dasharray="none" stroke-width="1.6"/>
+<line x1="358.244" y1="420.000" x2="358.244" y2="434.000" stroke="#415d70" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="241.622" y="417.000" fill="#415d70" text-anchor="middle" font-size="18" font-weight="700">627   西侧</text>
+<line x1="916.244" y1="427.000" x2="1265.180" y2="427.000" stroke="#415d70" stroke-dasharray="none" stroke-width="1.6"/>
+<line x1="916.244" y1="420.000" x2="916.244" y2="434.000" stroke="#415d70" stroke-dasharray="none" stroke-width="1.6"/>
+<line x1="1265.180" y1="420.000" x2="1265.180" y2="434.000" stroke="#415d70" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="1090.712" y="417.000" fill="#415d70" text-anchor="middle" font-size="18" font-weight="700">938   东侧</text>
+<text x="78.000" y="469.000" fill="#a23324" text-anchor="start" font-size="20" font-weight="700">扣 620 + 900 后，共余 45 给床架外伸和额外边界。两侧外伸合计超过 45，单靠床平移无法同时满足。</text>
+<rect x="48.000" y="511.000" width="836.000" height="429.000" fill="white" fill-opacity="1" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="73.000" y="551.000" fill="#162f43" text-anchor="start" font-size="25" font-weight="700">02  向东平移 ΔX 的可行区间</text>
+<text x="73.000" y="584.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="400">两侧宽度的比较；额外预留不是施工公差。</text>
+<line x1="73.000" y1="597.000" x2="859.000" y2="597.000" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="75.000" y="630.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="700">每侧外伸</text>
+<text x="278.000" y="630.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="700">允许 ΔX</text>
+<text x="577.000" y="630.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="700">余量条件</text>
+<line x1="75.000" y1="688.000" x2="854.000" y2="688.000" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="80.000" y="675.000" fill="#162f43" text-anchor="start" font-size="22" font-weight="400">0</text>
+<text x="279.000" y="675.000" fill="#096a63" text-anchor="start" font-size="22" font-weight="700">-7  至  38</text>
+<text x="577.000" y="675.000" fill="#096a63" text-anchor="start" font-size="18" font-weight="600">未计安装偏差</text>
+<line x1="75.000" y1="736.000" x2="854.000" y2="736.000" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="80.000" y="723.000" fill="#162f43" text-anchor="start" font-size="22" font-weight="400">10</text>
+<text x="279.000" y="723.000" fill="#096a63" text-anchor="start" font-size="22" font-weight="700">13  至  18</text>
+<text x="577.000" y="723.000" fill="#096a63" text-anchor="start" font-size="18" font-weight="600">每截面再留 10</text>
+<line x1="75.000" y1="784.000" x2="854.000" y2="784.000" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="80.000" y="771.000" fill="#162f43" text-anchor="start" font-size="22" font-weight="400">22.5</text>
+<text x="279.000" y="771.000" fill="#096a63" text-anchor="start" font-size="22" font-weight="700">15.5</text>
+<text x="577.000" y="771.000" fill="#096a63" text-anchor="start" font-size="18" font-weight="600">刚好相切，不能下单</text>
+<line x1="75.000" y1="832.000" x2="854.000" y2="832.000" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="80.000" y="819.000" fill="#162f43" text-anchor="start" font-size="22" font-weight="400">25</text>
+<text x="279.000" y="819.000" fill="#a23324" text-anchor="start" font-size="22" font-weight="700">无区间</text>
+<text x="577.000" y="819.000" fill="#a23324" text-anchor="start" font-size="18" font-weight="600">几何差 5</text>
+<line x1="75.000" y1="880.000" x2="854.000" y2="880.000" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="80.000" y="867.000" fill="#162f43" text-anchor="start" font-size="22" font-weight="400">50</text>
+<text x="279.000" y="867.000" fill="#a23324" text-anchor="start" font-size="22" font-weight="700">无区间</text>
+<text x="577.000" y="867.000" fill="#a23324" text-anchor="start" font-size="18" font-weight="600">几何差 55</text>
+<rect x="906.000" y="511.000" width="486.000" height="429.000" fill="white" fill-opacity="1" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="931.000" y="551.000" fill="#162f43" text-anchor="start" font-size="25" font-weight="700">03  样板复验，保留限用条件</text>
+<text x="931.000" y="584.000" fill="#415d70" text-anchor="start" font-size="18" font-weight="400">收货前要求真实床架和插座样品。</text>
+<line x1="931.000" y1="597.000" x2="1367.000" y2="597.000" stroke="#c6d4da" stroke-dasharray="none" stroke-width="1.6"/>
+<text x="938.000" y="633.000" fill="#415d70" text-anchor="start" font-size="19" font-weight="400">• 量软包、床脚和插头的突出量。</text>
+<text x="938.000" y="682.000" fill="#415d70" text-anchor="start" font-size="19" font-weight="400">• 先试 620 载物，再开柜取最大件。</text>
+<text x="938.000" y="731.000" fill="#415d70" text-anchor="start" font-size="19" font-weight="400">• 不改室内墙、门或预留点。</text>
+<text x="938.000" y="780.000" fill="#415d70" text-anchor="start" font-size="19" font-weight="400">• D01 入口 620 不延长到衣柜。</text>
+<text x="938.000" y="829.000" fill="#415d70" text-anchor="start" font-size="19" font-weight="400">• 仍须保留插座检修及使用条件。</text>
+</svg>
